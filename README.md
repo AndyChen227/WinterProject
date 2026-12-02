@@ -2,6 +2,9 @@
 
 <img src="projects/ai-pet-car/media/art/banner-repo.svg" alt="从零学 C 到 AI 宠物小车" width="100%">
 
+<a href="projects/ai-pet-car/media/art/fanart"><img src="projects/ai-pet-car/media/art/fanart/tsundere-railgun-by-eudetenis.jpg" alt="御坂美琴同人图 Tsundere Railgun，作者 EUDETENIS" width="300"></a><br>
+<sub>《<a href="https://www.deviantart.com/eudetenis/art/Tsundere-Railgun-342109631">Tsundere Railgun</a>》 · 作者 <a href="https://www.deviantart.com/eudetenis">EUDETENIS</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/3.0/">CC BY-NC-ND 3.0</a> · 原图未改动</sub>
+
 **从零学 C 语言，到能在 ESP32-S3 上用 FreeRTOS 做一台会对话的 AI 电子宠物小车。**<br>
 这个仓库记录全过程：课程笔记、练习代码、刷题和项目。
 
@@ -80,5 +83,6 @@ flowchart LR
 
 <div align="center">
 <img src="projects/ai-pet-car/media/art/mascot-star.svg" width="70"><br>
-<sub>今天也要好好学习哦 ✨</sub>
+<sub>今天也要好好学习哦 ✨</sub><br>
+<sub>首页的御坂美琴是 EUDETENIS 的同人作品，按 CC BY-NC-ND 3.0 原样转载，<a href="projects/ai-pet-car/media/art/fanart">授权说明在这里</a>；角色版权归《某科学的超电磁炮》原作者和版权方所有。</sub>
 </div>
