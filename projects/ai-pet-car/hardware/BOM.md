@@ -10,7 +10,7 @@
 
 | 💰 花多少 | 🛒 买什么 | 🧾 怎么买 | 🪛 到货后 |
 | --- | --- | --- | --- |
-| [预算](#budget) | [第一批：桌面阶段](#batch1)<br>[第二批：装车阶段](#batch2)<br>[可选：让它更像宠物](#optional)<br>[工具与耗材](#tools) | [下单前注意](#notice)<br>[建议的下单方式](#order) | [哪些要自己焊](#solder) |
+| [预算](#budget) | [第一批：桌面阶段](#batch1)<br>[电机批：L1 快结束时](#motors)<br>[第二批：装车阶段](#batch2)<br>[可选：让它更像宠物](#optional)<br>[工具与耗材](#tools) | [下单前注意](#notice)<br>[建议的下单方式](#order) | [哪些要自己焊](#solder) |
 
 <a id="budget"></a>
 
@@ -18,41 +18,40 @@
 
 | 方案 | 合计 | 含税运费按此准备 |
 | --- | --: | --: |
-| 🏫 元件 + 基础工具，焊接去学校 MILL 免费做 | 约 $400 | $453 |
-| 🏠 元件 + 基础工具 + 自己买一套焊接工具 | 约 $615 | $688 |
+| 🏫 元件 + 基础工具，焊接去学校 MILL 免费做 | 约 $398 | $451 |
+| 🏠 元件 + 基础工具 + 自己买一套焊接工具 | 约 $613 | $686 |
 
-可选传感器另加约 $33。元件分两批买，第一批到货就能开始桌面阶段（L0–L3）。
+可选传感器另加约 $33。元件分三次买：第一批到货就能开始 L0–L1；L1 快结束时买电机批，接着做 L2–L3；装车（L4）前买第二批。
 
 **钱花在哪**
 
 | 项目 | 金额 |
 | --- | --: |
-| 第一批元件 | 约 $122 |
+| 第一批元件 | 约 $55 |
+| 电机批元件 | 约 $71 |
 | 第二批元件 | 约 $155 |
-| 基础工具 | 约 $121 |
-| 🏫 **小计（焊接去 MILL）** | **约 $400** |
+| 基础工具 | 约 $117 |
+| 🏫 **小计（焊接去 MILL）** | **约 $398** |
 | 焊接工具（自己买） | 约 $215 |
-| 🏠 **小计（自己买焊接工具）** | **约 $615** |
+| 🏠 **小计（自己买焊接工具）** | **约 $613** |
 | 可选传感器 | 约 $33 |
 
 工具是一次性投入，以后做别的硬件项目还能接着用。
 
 <a id="batch1"></a>
 
-## 📦 第一批：桌面阶段（约 $122）
+## 📦 第一批：桌面阶段（约 $55）
 
 | # | 元件 | 型号 | 数量 | 单价 | 在哪买 | 用来干嘛 |
 | :-: | --- | --- | :-: | --: | --- | --- |
-| 1 | 主控板 | 乐鑫 ESP32-S3-DevKitC-1-N16R8<br><sub>模组 WROOM-1-N16R8：16 MB Flash + 8 MB PSRAM，3.3 V</sub> | 1 | $13.24 | [Mouser 356-ESP32S3DKC1N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D)<br><sub>2026-12-01 查：现货 0，可预订，预计 12-10 到货</sub> | 小车的“大脑” |
+| 1 | 主控板 | 乐鑫 ESP32-S3-DevKitC-1U-N8R8<br><sub>模组 WROOM-1U-N8R8：8 MB Flash + 8 MB PSRAM，3.3 V，外接天线</sub> | 1 | $15.00 | [DigiKey 1965-ESP32-S3-DEVKITC-1U-N8R8-ND](https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1U-N8R8/16162636) | 小车的“大脑” |
+| 1a | 天线 | Molex 146153-0100，2.4 / 5 GHz 软排天线，100 mm 线，背胶<br><sub>U.FL / I-PEX MHF1 接头，对应模组的一代天线座</sub> | 1 | $2.59 | [DigiKey WM12218-ND](https://www.digikey.com/en/products/detail/molex/1461530100/5455886) | 主控的 Wi-Fi 天线，模组出厂不带 |
 | 2 | 麦克风 | Adafruit ICS-43434 I2S MEMS 麦克风 | 1 | $8.95 | [Adafruit #6049](https://www.adafruit.com/product/6049) | 听你说话 |
 | 3 | 功放 | Adafruit MAX98357A I2S 3 W 功放 | 1 | $5.95 | [Adafruit #3006](https://www.adafruit.com/products/3006) | 推动喇叭 |
 | 4 | 喇叭 | Adafruit 带腔体喇叭 3 W 4 Ω | 1 | $3.95 | [Adafruit #3351](https://www.adafruit.com/products/3351) | 说话 |
 | 5 | 屏幕 | Waveshare 3.5" IPS 电容触摸屏，320×480（驱动 ST7796S，触摸 FT6336U，SPI + I2C），SKU 29318 | 1 | $18.99 | [Waveshare 官网](https://www.waveshare.com/3.5inch-Capacitive-Touch-LCD.htm) | 竖着装，显示动漫少女半身形象；能感应摸摸 |
-| 6 | 电机驱动 | Pololu TB6612FNG 双路电机驱动板 | 1 | $4.95 | [Pololu #713](https://www.pololu.com/product/713) | 控制两个电机 |
-| 7 | 电机 | Pololu 50:1 Micro Metal Gearmotor HP 6V，带 12 CPR 编码器（后接口） | 2 | $29.95 | [Pololu #5160](https://www.pololu.com/product/5160) | 让轮子转，编码器测转速 |
-| 8 | 编码器线 | Pololu 6 芯 JST SH 单头线 30 cm（#4763，另一头是散线，目前缺货） | 2 | $3.00 | [Pololu 编码器线](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | 连接电机和编码器 |
 
-第一批小计：约 **$122**
+第一批小计：**$55.43**
 
 > [!NOTE]
 > **为什么屏幕选 Waveshare 3.5 寸**（2026-11-26 对比过）
@@ -61,6 +60,20 @@
 > - 驱动芯片 **ST7796S** 很主流：小智固件直接支持（`ST7796 320*480 IPS`），乐鑫 ESP-IDF 和 LVGL 都有现成驱动，资料多，新手最好上手。
 > - 对比过的其他牌子：Adafruit #5846（3.5" 电容触摸，$39.95）缺货，页面也没写是 IPS；DFRobot DFR1092（3.5" IPS 全贴合，$29.90）屏幕本身做工更好，但官方没写驱动芯片，库里对应的是 ST7365P / ILI9488，小智不支持，对新手不友好。
 > - Waveshare 是做了十几年开发板和屏幕的老牌子，每个模块都有官方 wiki 和 ESP32 示例。
+
+<a id="motors"></a>
+
+## 🛞 电机批：L1 快结束时买（约 $71）
+
+L0–L1 只用屏幕、麦克风和喇叭，电机到 L2 才用，所以这一单晚点下，免得早买放着。
+
+| # | 元件 | 型号 | 数量 | 单价 | 在哪买 | 用来干嘛 |
+| :-: | --- | --- | :-: | --: | --- | --- |
+| 6 | 电机驱动 | Pololu TB6612FNG 双路电机驱动板 | 1 | $4.95 | [Pololu #713](https://www.pololu.com/product/713) | 控制两个电机 |
+| 7 | 电机 | Pololu 50:1 Micro Metal Gearmotor HP 6V，带 12 CPR 编码器（后接口） | 2 | $29.95 | [Pololu #5160](https://www.pololu.com/product/5160) | 让轮子转，编码器测转速 |
+| 8 | 编码器线 | Pololu 6 芯 JST SH 单头线 30 cm（#4763，另一头是散线，目前缺货） | 2 | $3.00 | [Pololu 编码器线](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | 连接电机和编码器 |
+
+电机批小计：**$70.85**
 
 <a id="batch2"></a>
 
@@ -95,7 +108,7 @@
 
 做这个项目之前手边什么工具都没有也没关系，下面分成两组。
 
-### 🔧 基础工具（必买，约 $121）
+### 🔧 基础工具（必买，约 $117）
 
 不管焊不焊，这些都会天天用到。
 
@@ -105,8 +118,8 @@
 | 跳线 | Adafruit 公对公跳线 | 2 包 | $3.95 | [Adafruit #758](https://www.adafruit.com/category/471) | 面包板上连线 |
 | USB 数据线 | USB-A 转 Micro-B<br><sub>乐鑫文档写开发板是 Micro-USB 口，主控到货后确认</sub> | 1 | $2.95 | [Adafruit #592](https://www.adafruit.com/product/592)（目前缺货） | 烧录程序、看串口日志 |
 | 万用表 | Fluke 106 | 1 | $78.47 | [Home Depot](https://www.homedepot.com/p/341461783) | 量电压、通断、电机电流，排查硬件问题全靠它 |
-| 斜口钳 | Hakko CHP-170 | 1 | 约 $6 | DigiKey / Amazon | 剪线、剪掉多余的引脚 |
-| 剥线钳 | Klein 11057（20–30 AWG 细线） | 1 | 约 $20 | [DigiKey](https://www.digikey.com/en/products/detail/klein-tools-inc/11057/6804879) | 剥细导线的皮 |
+| 斜口钳 | Hakko CHP-170 | 1 | $7.30 | [DigiKey 1691-1037-ND](https://www.digikey.com/en/products/result?keywords=1691-1037-ND) | 剪线、剪掉多余的引脚 |
+| 剥线钳 | Jonard JIC-2030（20–30 AWG 细线，定尺孔不用调）<br><sub>原定的 Klein 11057 在 DigiKey 已涨到 $31.45</sub> | 1 | $14.44 | [DigiKey K604-ND](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356) | 剥细导线的皮 |
 
 > [!TIP]
 > USB 线一定要能传数据。有些线只能充电，插上电脑认不出开发板，排查半天才发现是线的问题。
@@ -133,7 +146,9 @@
 
 > [!WARNING]
 > - **麦克风 ICS-43434 已被 Adafruit 标为停产**，目前还有库存，建议第一批尽早买；买不到就换 Adafruit SPH0645（#3421，接线和用法基本一样）。
-> - **主控板换成了 `ESP32-S3-DevKitC-1-N16R8`**：原定的 N8R8 已停产（2026-12-01 DigiKey 标 Obsolete，Adafruit 不再进货）。N16R8 是乐鑫官方新款，和 N8R8 同样是 3.3 V、板载天线，只是 Flash 从 8 MB 变成 16 MB。认准型号，**别买成 N16R8V**（1.8 V 的 WROOM-2 版本），也别买第三方杂牌板。
+> - **主控板换成了 `ESP32-S3-DevKitC-1U-N8R8` + 天线**：原定的 N8R8（板载天线版）已停产（2026-12-01 DigiKey 标 Obsolete，Adafruit 不再进货）。1U 版芯片和内存完全一样，只是天线要外接，所以第 1a 项天线一定要一起买，接口认准 U.FL / MHF1（一代），别买成 MHF4 或 W.FL。
+>   - 备选：Mouser 的 `ESP32-S3-DevKitC-1-N16R8`（$13.24，板载天线，Flash 16 MB；2026-12-01 现货 0，预计 12-10 到货）。DigiKey 没有这款。
+>   - 认准型号，**别买成 N16R8V**（1.8 V 的 WROOM-2 版本），也别买第三方杂牌板。
 > - **电池接头**：Gens ace 这款默认是 Deans（T 型）接头，买对应的公头，或者换成 XT30 版本，和第 15 项保持一致。
 > - **锂电池安全**：只用平衡充电器充电，充电时放防爆袋里、有人看着，鼓包的电池不要再用。
 
@@ -146,8 +161,8 @@
 | | # | 在哪买 | 买什么 |
 | :-: | :-: | --- | --- |
 | ⬜ | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板、跳线、USB 线、吸锡带（+ 可选传感器） |
-| ⬜ | 2 | **Pololu** | 电机驱动、电机 ×2、编码器线、轮子、万向球、降压模块（编码器线目前缺货，留意到货） |
-| ⬜ | 3 | **DigiKey / Mouser** | 主控板（单独在 Mouser 买，DigiKey 没有 N16R8）、电容、开关、接头、斜口钳、剥线钳、助焊剂笔 |
+| ⬜ | 2 | **Pololu** | 电机批（L1 快结束时）：电机驱动、电机 ×2、编码器线（目前缺货，留意到货）<br>第二批：轮子、万向球、降压模块 |
+| ⬜ | 3 | **DigiKey** | 主控板 1U-N8R8 + 天线、斜口钳、剥线钳（第二批再加电容、开关、接头、助焊剂笔） |
 | ⬜ | 4 | **Waveshare 官网** | 屏幕（从深圳发货，运费和到货时间下单时看，未核实） |
 | ⬜ | 5 | **航模店（GetFPV / GensTattu）** | 电池、充电器、防爆袋 |
 | ⬜ | 6 | **其他** | 万用表（Home Depot）、焊台（SparkFun）、焊锡（TEquipment） |
@@ -162,7 +177,8 @@
 
 | 元件 | 要不要焊 | 说明 |
 | --- | --- | --- |
-| 主控板 ESP32-S3-DevKitC-1 | ✅ 一般不用 | 乐鑫官方开发板通常出厂已焊好排针（产品页没写明，到货确认一下） |
+| 主控板 ESP32-S3-DevKitC-1U | ✅ 一般不用 | 乐鑫官方开发板通常出厂已焊好排针（产品页没写明，到货确认一下） |
+| 天线 Molex 146153 | ✅ 不用焊 | U.FL 接头对准模组上的小圆座垂直按下去；拔的时候垂直撬，别拽线；先插天线再开 Wi-Fi |
 | 麦克风 ICS-43434 | 🔥 要 | 焊排针（Adafruit 页面没写是否附排针，到货确认） |
 | 功放 MAX98357A | 🔥 要 | 焊附带的排针；喇叭接口是已焊好的螺丝接线端子 |
 | 喇叭 | ✅ 不用焊 | 线头是 JST PH 2 针插头，和功放的螺丝端子对不上，剪掉插头、剥线后拧进端子即可 |
