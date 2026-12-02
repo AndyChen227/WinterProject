@@ -1,52 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
-<defs><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#EAF6FF"/><stop offset="1" stop-color="#FFF1F5"/></linearGradient></defs>
-  <rect width="1200" height="340" rx="28" fill="url(#bg2)"/><path transform="translate(1150 50)" d="M0 -14 Q2.52 -2.52 14 0 Q2.52 2.52 0 14 Q-2.52 2.52 -14 0 Q-2.52 -2.52 0 -14 Z" fill="#FFC94D"/><path transform="translate(700 60)" d="M0 -9 Q1.6199999999999999 -1.6199999999999999 9 0 Q1.6199999999999999 1.6199999999999999 0 9 Q-1.6199999999999999 1.6199999999999999 -9 0 Q-1.6199999999999999 -1.6199999999999999 0 -9 Z" fill="#FF9EBB"/><path transform="translate(1000 40)" d="M0 -8 Q1.44 -1.44 8 0 Q1.44 1.44 0 8 Q-1.44 1.44 -8 0 Q-1.44 -1.44 0 -8 Z" fill="#8FD8FF"/><path transform="translate(760 300)" d="M0 -8 Q1.44 -1.44 8 0 Q1.44 1.44 0 8 Q-1.44 1.44 -8 0 Q-1.44 -1.44 0 -8 Z" fill="#FFC94D"/><g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif" font-weight="800">
-    <g transform="translate(70 200)"><rect width="150" height="70" rx="20" fill="#fff" stroke="#5B4A42" stroke-width="3"/><text x="75" y="46" text-anchor="middle" font-size="30" fill="#3A7BD5">C 语言</text></g>
-    <path d="M232 235 h34" stroke="#5B4A42" stroke-width="4" stroke-linecap="round"/><path d="M262 225 l12 10 l-12 10" fill="none" stroke="#5B4A42" stroke-width="4" stroke-linecap="round"/>
-    <g transform="translate(286 200)"><rect width="150" height="70" rx="20" fill="#fff" stroke="#5B4A42" stroke-width="3"/><text x="75" y="46" text-anchor="middle" font-size="30" fill="#2E9C6A">ESP32</text></g>
-    <path d="M448 235 h34" stroke="#5B4A42" stroke-width="4" stroke-linecap="round"/><path d="M478 225 l12 10 l-12 10" fill="none" stroke="#5B4A42" stroke-width="4" stroke-linecap="round"/>
-    <g transform="translate(502 200)"><rect width="170" height="70" rx="20" fill="#fff" stroke="#5B4A42" stroke-width="3"/><text x="85" y="46" text-anchor="middle" font-size="30" fill="#A8740A">FreeRTOS</text></g>
-    <path d="M684 235 h34" stroke="#5B4A42" stroke-width="4" stroke-linecap="round"/><path d="M714 225 l12 10 l-12 10" fill="none" stroke="#5B4A42" stroke-width="4" stroke-linecap="round"/>
-  </g>
-  <text x="70" y="110" font-size="56" font-weight="800" fill="#5B4A42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif">从零学 C 到 AI 宠物小车</text>
-  <text x="72" y="160" font-size="26" fill="#8A7A72" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif">嵌入式学习日记 · 课程笔记 · 刷题 · 项目</text>
-  <g transform="translate(880 70) scale(1.05)">
-    <!-- shadow -->
-    <ellipse cx="120" cy="226" rx="78" ry="8" fill="#5B4A42" opacity="0.12"/>
-    <!-- wheels -->
-    <rect x="28" y="168" width="34" height="56" rx="14" fill="#4A4A5A" stroke="#5B4A42" stroke-width="4"/>
-    <rect x="178" y="168" width="34" height="56" rx="14" fill="#4A4A5A" stroke="#5B4A42" stroke-width="4"/>
-    <circle cx="45" cy="196" r="7" fill="#C9C9D6"/>
-    <circle cx="195" cy="196" r="7" fill="#C9C9D6"/>
-    <!-- body -->
-    <rect x="50" y="150" width="140" height="70" rx="26" fill="#FFF7EE" stroke="#5B4A42" stroke-width="4"/>
-    <rect x="52" y="180" width="136" height="12" fill="#FF9EBB"/>
-    <circle cx="120" cy="186" r="9" fill="#FFE07A" stroke="#5B4A42" stroke-width="3"/>
-    <!-- neck -->
-    <rect x="108" y="140" width="24" height="16" rx="6" fill="#FFF7EE" stroke="#5B4A42" stroke-width="4"/>
-    <!-- ears -->
-    <path d="M58 62 L64 8 L104 36 Z" fill="#FFF7EE" stroke="#5B4A42" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M182 62 L176 8 L136 36 Z" fill="#FFF7EE" stroke="#5B4A42" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M68 50 L71 22 L92 37 Z" fill="#FF9EBB"/>
-    <path d="M172 50 L169 22 L148 37 Z" fill="#FF9EBB"/>
-    <!-- head bezel -->
-    <circle cx="120" cy="96" r="66" fill="#FFF7EE" stroke="#5B4A42" stroke-width="4"/>
-    <!-- screen -->
-    <circle cx="120" cy="96" r="54" fill="#2E3150"/>
-    <ellipse cx="102" cy="64" rx="18" ry="7" fill="#fff" opacity="0.12" transform="rotate(-25 102 64)"/>
-    
-      <ellipse cx="96" cy="92" rx="13" ry="17" fill="#8FD8FF"/>
-      <ellipse cx="144" cy="92" rx="13" ry="17" fill="#8FD8FF"/>
-      <ellipse cx="96" cy="96" rx="8" ry="11" fill="#3A7BD5"/>
-      <ellipse cx="144" cy="96" rx="8" ry="11" fill="#3A7BD5"/>
-      <circle cx="91" cy="85" r="5" fill="#fff"/>
-      <circle cx="139" cy="85" r="5" fill="#fff"/>
-      <circle cx="101" cy="101" r="2.2" fill="#fff"/>
-      <circle cx="149" cy="101" r="2.2" fill="#fff"/>
-    <ellipse cx="80" cy="116" rx="9" ry="5" fill="#FF9EBB" opacity="0.85"/>
-    <ellipse cx="160" cy="116" rx="9" ry="5" fill="#FF9EBB" opacity="0.85"/>
-    <path d="M110 118 q5 6 10 0 q5 6 10 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-    
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="从零学 C 到 AI 宠物小车">
+<!-- 由 src/draw_banner_repo.py 生成。 -->
+<defs>
+
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0D1230"/><stop offset="0.55" stop-color="#1A1F55"/><stop offset="1" stop-color="#2B2170"/>
+  </linearGradient>
+  <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#8FE6FF" stop-opacity="0.55"/><stop offset="0.55" stop-color="#5B8CFF" stop-opacity="0.22"/><stop offset="1" stop-color="#5B8CFF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="70" y1="0" x2="700" y2="0">
+    <stop offset="0" stop-color="#FFB347" stop-opacity="0"/><stop offset="0.25" stop-color="#FFB347" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#FFF1C4"/><stop offset="1" stop-color="#FFFFFF"/>
+  </linearGradient>
+  <linearGradient id="titleG" gradientUnits="userSpaceOnUse" x1="70" y1="60" x2="70" y2="116">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#CFE4FF"/>
+  </linearGradient>
+  <linearGradient id="accentG" gradientUnits="userSpaceOnUse" x1="380" y1="0" x2="720" y2="0">
+    <stop offset="0" stop-color="#7FE3FF"/><stop offset="1" stop-color="#FFD27A"/>
+  </linearGradient>
+  <clipPath id="card"><rect width="1200" height="340" rx="28"/></clipPath>
+
+  <linearGradient id="coinG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF3B0"/><stop offset="0.5" stop-color="#FFD24A"/><stop offset="1" stop-color="#E89B1C"/>
+  </linearGradient>
+  <linearGradient id="shot" gradientUnits="userSpaceOnUse" x1="860" y1="0" x2="1200" y2="0">
+    <stop offset="0" stop-color="#FFB347" stop-opacity="0"/><stop offset="0.45" stop-color="#FFC25E" stop-opacity="0.85"/><stop offset="1" stop-color="#FFF6DA"/>
+  </linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+  <filter id="glowS" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+
+</defs>
+<g clip-path="url(#card)">
+<!-- 背景：夜空渐变 + 电路板走线 -->
+<rect width="1200" height="340" fill="url(#bg)"/>
+<g fill="none" stroke="#6FD6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.16"><path d="M 0 44 H 180 l 22 -22 H 420"/><path d="M 0 300 H 120 l 18 -18 H 300 l 16 16 H 520"/><path d="M 520 24 H 700 l 20 20 H 860"/><path d="M 600 316 H 780 l 22 -22 H 900"/><path d="M 1200 60 H 1120 l -20 20"/><path d="M 1200 300 H 1150"/></g><g fill="#6FD6FF" opacity="0.22"><circle cx="420" cy="22" r="4.5"/><circle cx="520" cy="298" r="4.5"/><circle cx="860" cy="44" r="4.5"/><circle cx="900" cy="294" r="4.5"/><circle cx="1100" cy="80" r="4.5"/><circle cx="520" cy="24" r="4.5"/><circle cx="600" cy="316" r="4.5"/></g>
+<!-- 右边的装饰：一枚弹起的硬币、电光和一道炮击的光 -->
+<ellipse cx="1030" cy="170" rx="300" ry="230" fill="url(#aura)"/>
+<rect x="860" y="166" width="340" height="8" rx="4" fill="url(#shot)" opacity="0.9"/>
+<rect x="900" y="150" width="300" height="40" fill="url(#shot)" opacity="0.18" filter="url(#glow)"/>
+<path d="M 1010 96 L 984 70 L 1000 60 L 966 30" fill="none" stroke="#8FE6FF" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round" opacity="0.49500000000000005" filter="url(#glowS)"/><path d="M 1010 96 L 984 70 L 1000 60 L 966 30" fill="none" stroke="#DFF8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" /><path d="M 1010 96 L 984 70 L 1000 60 L 966 30" fill="none" stroke="#FFFFFF" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+<path d="M 1066 104 L 1094 82 L 1082 70 L 1118 42" fill="none" stroke="#8FE6FF" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round" opacity="0.49500000000000005" filter="url(#glowS)"/><path d="M 1066 104 L 1094 82 L 1082 70 L 1118 42" fill="none" stroke="#DFF8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" /><path d="M 1066 104 L 1094 82 L 1082 70 L 1118 42" fill="none" stroke="#FFFFFF" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+<path d="M 966 204 L 934 222 L 946 236 L 906 262" fill="none" stroke="#8FE6FF" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round" opacity="0.49500000000000005" filter="url(#glowS)"/><path d="M 966 204 L 934 222 L 946 236 L 906 262" fill="none" stroke="#DFF8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" /><path d="M 966 204 L 934 222 L 946 236 L 906 262" fill="none" stroke="#FFFFFF" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+<path d="M 1078 230 L 1104 252 L 1090 264 L 1126 296" fill="none" stroke="#8FE6FF" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round" opacity="0.49500000000000005" filter="url(#glowS)"/><path d="M 1078 230 L 1104 252 L 1090 264 L 1126 296" fill="none" stroke="#DFF8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" /><path d="M 1078 230 L 1104 252 L 1090 264 L 1126 296" fill="none" stroke="#FFFFFF" stroke-width="1.2000000000000002" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+<path d="M 912 112 L 872 90 L 884 78 L 832 54 L 844 44 L 800 26" fill="none" stroke="#8FE6FF" stroke-width="6.24" stroke-linecap="round" stroke-linejoin="round" opacity="0.275" filter="url(#glowS)"/><path d="M 912 112 L 872 90 L 884 78 L 832 54 L 844 44 L 800 26" fill="none" stroke="#DFF8FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" /><path d="M 912 112 L 872 90 L 884 78 L 832 54 L 844 44 L 800 26" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" />
+<path d="M 1140 250 L 1168 262 L 1158 276 L 1192 296" fill="none" stroke="#8FE6FF" stroke-width="6.24" stroke-linecap="round" stroke-linejoin="round" opacity="0.275" filter="url(#glowS)"/><path d="M 1140 250 L 1168 262 L 1158 276 L 1192 296" fill="none" stroke="#DFF8FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" /><path d="M 1140 250 L 1168 262 L 1158 276 L 1192 296" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" />
+<circle cx="1030" cy="170" r="69.0" fill="#FFE27A" opacity="0.45" filter="url(#glow)"/><g transform="translate(1030 170) rotate(-16)"><ellipse cx="0" cy="5.5" rx="46" ry="33.1" fill="#B8770F" stroke="#4A2618" stroke-width="3"/><ellipse cx="0" cy="0" rx="46" ry="33.1" fill="url(#coinG)" stroke="#4A2618" stroke-width="3"/><ellipse cx="0" cy="0" rx="31.3" ry="21.6" fill="none" stroke="#C98A1A" stroke-width="3"/><path d="M -25.3 -11.0 Q -6.9 -23.0 13.8 -21.2" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.9"/></g>
+<path d="M 742 87 Q 743.8 94.2 751 96 Q 743.8 97.8 742 105 Q 740.2 97.8 733 96 Q 740.2 94.2 742 87 Z" fill="#FFD27A" opacity="0.9"/>
+<path d="M 812 170 Q 813.2 174.8 818 176 Q 813.2 177.2 812 182 Q 810.8 177.2 806 176 Q 810.8 174.8 812 170 Z" fill="#8FE6FF" opacity="0.9"/>
+<path d="M 1168 30 Q 1170.0 38.0 1178 40 Q 1170.0 42.0 1168 50 Q 1166.0 42.0 1158 40 Q 1166.0 38.0 1168 30 Z" fill="#FFD27A" opacity="0.9"/>
+<path d="M 1126 91 Q 1127.0 95.0 1131 96 Q 1127.0 97.0 1126 101 Q 1125.0 97.0 1121 96 Q 1125.0 95.0 1126 91 Z" fill="#FFFFFF" opacity="0.8"/>
+<path d="M 486 23 Q 487.0 27.0 491 28 Q 487.0 29.0 486 33 Q 485.0 29.0 481 28 Q 485.0 27.0 486 23 Z" fill="#8FE6FF" opacity="0.7"/>
+<path d="M 36 174 Q 37.2 178.8 42 180 Q 37.2 181.2 36 186 Q 34.8 181.2 30 180 Q 34.8 178.8 36 174 Z" fill="#FFD27A" opacity="0.6"/>
+<path d="M 840 295 Q 841.0 299.0 845 300 Q 841.0 301.0 840 305 Q 839.0 301.0 835 300 Q 839.0 299.0 840 295 Z" fill="#FF9EBB" opacity="0.8"/>
+<!-- 标题、副标题、学习路线 -->
+<g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif" font-weight="800">
+<text x="70" y="108" font-size="56"><tspan fill="url(#titleG)">从零学 C 到 </tspan><tspan fill="url(#accentG)">AI 宠物小车</tspan></text>
+</g>
+<rect x="70" y="126" width="630" height="5" rx="2.5" fill="url(#beam)"/>
+<circle cx="700" cy="128.5" r="9" fill="#FFE9A8" opacity="0.9" filter="url(#glowS)"/><circle cx="700" cy="128.5" r="4" fill="#FFFFFF"/>
+<text x="72" y="170" font-size="25" fill="#B4C2F0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif">嵌入式学习日记 · 课程笔记 · 刷题 · 项目</text>
+<g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif" font-weight="800">
+<g transform="translate(70 212)"><rect width="136" height="62" rx="18" fill="#FFFFFF" fill-opacity="0.07" stroke="#7DB8FF" stroke-opacity="0.9" stroke-width="2.5"/><text x="68.0" y="41" text-anchor="middle" font-size="27" fill="#7DB8FF">C 语言</text></g>
+<path d="M 218 243 h 26" stroke="#9FB4F5" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/><path d="M 240 234 l 10 9 l -10 9" fill="none" stroke="#9FB4F5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+<g transform="translate(262 212)"><rect width="136" height="62" rx="18" fill="#FFFFFF" fill-opacity="0.07" stroke="#6BE3A6" stroke-opacity="0.9" stroke-width="2.5"/><text x="68.0" y="41" text-anchor="middle" font-size="27" fill="#6BE3A6">ESP32</text></g>
+<path d="M 410 243 h 26" stroke="#9FB4F5" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/><path d="M 432 234 l 10 9 l -10 9" fill="none" stroke="#9FB4F5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+<g transform="translate(454 212)"><rect width="160" height="62" rx="18" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFCB5C" stroke-opacity="0.9" stroke-width="2.5"/><text x="80.0" y="41" text-anchor="middle" font-size="27" fill="#FFCB5C">FreeRTOS</text></g>
+<path d="M 626 243 h 26" stroke="#9FB4F5" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/><path d="M 648 234 l 10 9 l -10 9" fill="none" stroke="#9FB4F5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+<g transform="translate(670 212)"><rect width="136" height="62" rx="18" fill="#FFFFFF" fill-opacity="0.07" stroke="#FF9EBB" stroke-opacity="0.9" stroke-width="2.5"/><text x="68.0" y="41" text-anchor="middle" font-size="27" fill="#FF9EBB">AI 小车</text></g>
+</g>
+</g></svg>
