@@ -18,8 +18,8 @@
 
 | 方案 | 合计 | 含税运费按此准备 |
 | --- | --: | --: |
-| 🏫 元件 + 基础工具，焊接去学校 MILL 免费做 | 约 $407 | $460 |
-| 🏠 元件 + 基础工具 + 自己买一套焊接工具 | 约 $622 | $695 |
+| 🏫 元件 + 基础工具，焊接去学校 MILL 免费做 | 约 $400 | $453 |
+| 🏠 元件 + 基础工具 + 自己买一套焊接工具 | 约 $615 | $688 |
 
 可选传感器另加约 $33。元件分两批买，第一批到货就能开始桌面阶段（L0–L3）。
 
@@ -27,23 +27,23 @@
 
 | 项目 | 金额 |
 | --- | --: |
-| 第一批元件 | 约 $129 |
+| 第一批元件 | 约 $122 |
 | 第二批元件 | 约 $155 |
 | 基础工具 | 约 $121 |
-| 🏫 **小计（焊接去 MILL）** | **约 $407** |
+| 🏫 **小计（焊接去 MILL）** | **约 $400** |
 | 焊接工具（自己买） | 约 $215 |
-| 🏠 **小计（自己买焊接工具）** | **约 $622** |
+| 🏠 **小计（自己买焊接工具）** | **约 $615** |
 | 可选传感器 | 约 $33 |
 
 工具是一次性投入，以后做别的硬件项目还能接着用。
 
 <a id="batch1"></a>
 
-## 📦 第一批：桌面阶段（约 $129）
+## 📦 第一批：桌面阶段（约 $122）
 
 | # | 元件 | 型号 | 数量 | 单价 | 在哪买 | 用来干嘛 |
 | :-: | --- | --- | :-: | --: | --- | --- |
-| 1 | 主控板 | 乐鑫 ESP32-S3-DevKitC-1-N8R8（8 MB Flash + 8 MB PSRAM） | 1 | $19.95 | [Adafruit #5336](https://www.adafruit.com/product/5336)（目前缺货）/ DigiKey / Mouser | 小车的“大脑” |
+| 1 | 主控板 | 乐鑫 ESP32-S3-DevKitC-1-N16R8<br><sub>模组 WROOM-1-N16R8：16 MB Flash + 8 MB PSRAM，3.3 V</sub> | 1 | $13.24 | [Mouser 356-ESP32S3DKC1N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D)<br><sub>2026-12-01 查：现货 0，可预订，预计 12-10 到货</sub> | 小车的“大脑” |
 | 2 | 麦克风 | Adafruit ICS-43434 I2S MEMS 麦克风 | 1 | $8.95 | [Adafruit #6049](https://www.adafruit.com/product/6049) | 听你说话 |
 | 3 | 功放 | Adafruit MAX98357A I2S 3 W 功放 | 1 | $5.95 | [Adafruit #3006](https://www.adafruit.com/products/3006) | 推动喇叭 |
 | 4 | 喇叭 | Adafruit 带腔体喇叭 3 W 4 Ω | 1 | $3.95 | [Adafruit #3351](https://www.adafruit.com/products/3351) | 说话 |
@@ -52,7 +52,7 @@
 | 7 | 电机 | Pololu 50:1 Micro Metal Gearmotor HP 6V，带 12 CPR 编码器（后接口） | 2 | $29.95 | [Pololu #5160](https://www.pololu.com/product/5160) | 让轮子转，编码器测转速 |
 | 8 | 编码器线 | Pololu 6 芯 JST SH 单头线 30 cm（#4763，另一头是散线，目前缺货） | 2 | $3.00 | [Pololu 编码器线](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | 连接电机和编码器 |
 
-第一批小计：约 **$129**
+第一批小计：约 **$122**
 
 > [!NOTE]
 > **为什么屏幕选 Waveshare 3.5 寸**（2026-11-26 对比过）
@@ -103,7 +103,7 @@
 | --- | --- | :-: | --: | --- | --- |
 | 面包板 | Adafruit 全尺寸 830 孔 | 1 | $5.95 | [Adafruit #239](https://www.adafruit.com/product/239) | 不焊接就能把模块插在一起测试 |
 | 跳线 | Adafruit 公对公跳线 | 2 包 | $3.95 | [Adafruit #758](https://www.adafruit.com/category/471) | 面包板上连线 |
-| USB 数据线 | USB-A 转 Micro-B（开发板是 Micro-USB 口） | 1 | $2.95 | [Adafruit #592](https://www.adafruit.com/product/592)（目前缺货） | 烧录程序、看串口日志 |
+| USB 数据线 | USB-A 转 Micro-B<br><sub>乐鑫文档写开发板是 Micro-USB 口，主控到货后确认</sub> | 1 | $2.95 | [Adafruit #592](https://www.adafruit.com/product/592)（目前缺货） | 烧录程序、看串口日志 |
 | 万用表 | Fluke 106 | 1 | $78.47 | [Home Depot](https://www.homedepot.com/p/341461783) | 量电压、通断、电机电流，排查硬件问题全靠它 |
 | 斜口钳 | Hakko CHP-170 | 1 | 约 $6 | DigiKey / Amazon | 剪线、剪掉多余的引脚 |
 | 剥线钳 | Klein 11057（20–30 AWG 细线） | 1 | 约 $20 | [DigiKey](https://www.digikey.com/en/products/detail/klein-tools-inc/11057/6804879) | 剥细导线的皮 |
@@ -133,7 +133,7 @@
 
 > [!WARNING]
 > - **麦克风 ICS-43434 已被 Adafruit 标为停产**，目前还有库存，建议第一批尽早买；买不到就换 Adafruit SPH0645（#3421，接线和用法基本一样）。
-> - **主控板 Adafruit 缺货**时去 DigiKey 或 Mouser 买乐鑫官方的同型号，认准 `ESP32-S3-DevKitC-1-N8R8`，别买成 N16R8V（1.8 V 版本）。
+> - **主控板换成了 `ESP32-S3-DevKitC-1-N16R8`**：原定的 N8R8 已停产（2026-12-01 DigiKey 标 Obsolete，Adafruit 不再进货）。N16R8 是乐鑫官方新款，和 N8R8 同样是 3.3 V、板载天线，只是 Flash 从 8 MB 变成 16 MB。认准型号，**别买成 N16R8V**（1.8 V 的 WROOM-2 版本），也别买第三方杂牌板。
 > - **电池接头**：Gens ace 这款默认是 Deans（T 型）接头，买对应的公头，或者换成 XT30 版本，和第 15 项保持一致。
 > - **锂电池安全**：只用平衡充电器充电，充电时放防爆袋里、有人看着，鼓包的电池不要再用。
 
@@ -147,7 +147,7 @@
 | :-: | :-: | --- | --- |
 | ⬜ | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板、跳线、USB 线、吸锡带（+ 可选传感器） |
 | ⬜ | 2 | **Pololu** | 电机驱动、电机 ×2、编码器线、轮子、万向球、降压模块（编码器线目前缺货，留意到货） |
-| ⬜ | 3 | **DigiKey / Mouser** | 主控板（Adafruit 缺货时）、电容、开关、接头、斜口钳、剥线钳、助焊剂笔 |
+| ⬜ | 3 | **DigiKey / Mouser** | 主控板（Mouser，和其他 Mouser 有的东西凑一单）、电容、开关、接头、斜口钳、剥线钳、助焊剂笔 |
 | ⬜ | 4 | **Waveshare 官网** | 屏幕（从深圳发货，运费和到货时间下单时看，未核实） |
 | ⬜ | 5 | **航模店（GetFPV / GensTattu）** | 电池、充电器、防爆袋 |
 | ⬜ | 6 | **其他** | 万用表（Home Depot）、焊台（SparkFun）、焊锡（TEquipment） |
