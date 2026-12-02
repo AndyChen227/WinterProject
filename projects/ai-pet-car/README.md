@@ -96,7 +96,7 @@ ai-pet-car/
 
 <div align="center">
 <img src="media/art/mascot-wink.svg" width="70"><br>
-<sub>插图都是为这个项目原创绘制的 SVG，放在 <a href="media/art">media/art</a>。</sub>
+<sub>插图都是为这个项目原创绘制的 SVG，放在 <a href="media/art">media/art</a>；只有 <a href="media/art/fanart">fanart</a> 里是别人的同人图，授权写在那一页。</sub>
 </div>
 
 <p align="center"><sub><a href="../README.md">← 🛠️ 项目</a> &nbsp;·&nbsp; <a href="../../README.md">🏠 首页</a> &nbsp;·&nbsp; <a href="docs/PLAN.md">📝 开发计划 →</a></sub></p>
