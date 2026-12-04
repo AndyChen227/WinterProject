@@ -8,7 +8,7 @@
 
 | 🗓️ 时间 | 🔧 硬件 | 🧰 工具 | 🎯 完成标准 |
 | --- | --- | --- | --- |
-| 寒假第 1–3 周 | Waveshare ESP32-S3-DEV-KIT-N16R8-M<br><sub>购买见 [元件清单](../../projects/ai-pet-car/hardware/BOM.md)</sub> | ESP-IDF<br><sub>官方框架，VS Code 插件安装</sub> | 屏幕能显示表情<br>电机能前进后退转圈<br>按键可以切换 |
+| 寒假第 1–3 周 | ESP32-S3-DevKitC-1-N16R8<br><sub>购买见 [元件清单](../../projects/ai-pet-car/hardware/BOM.md)</sub> | ESP-IDF<br><sub>官方框架，VS Code 插件安装</sub> | 屏幕能显示表情<br>电机能前进后退转圈<br>按键可以切换 |
 
 > [!TIP]
 > **为什么不是 STM32**：宠物小车要连 Wi-Fi 跑大模型对话，ESP32-S3 自带 Wi-Fi，内存也够跑音频和屏幕。中断、定时器、I2C/SPI 这些概念在两种芯片上是通用的，面试问 STM32 时你也能讲。
@@ -34,7 +34,7 @@
 - [ ] GPIO 中断：按键中断
 - [ ] UART：串口收发
 - [ ] LEDC / MCPWM：PWM 控制电机转速和方向
-- [ ] SPI：驱动 ST7796S 3.5 寸屏（320×480）
+- [ ] SPI：驱动 ST7789 2.0 寸屏（320×240）
 - [ ] LVGL（或直接画图）：在屏幕上显示表情图片和简单动画
 - [ ] I2S：ICS-43434 麦克风录音、MAX98357A 喇叭播放
 - [ ] I2C：读一个传感器（可选）

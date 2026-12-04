@@ -18,8 +18,8 @@
 
 | 方案 | 合计 | 含税运费按此准备 |
 | --- | --: | --: |
-| 🏫 元件 + 基础工具，焊接去学校 MILL 免费做 | 约 $392 | $445 |
-| 🏠 元件 + 基础工具 + 自己买一套焊接工具 | 约 $607 | $680 |
+| 🏫 元件 + 基础工具，焊接去学校 MILL 免费做 | 约 $398 | $451 |
+| 🏠 元件 + 基础工具 + 自己买一套焊接工具 | 约 $613 | $686 |
 
 可选传感器另加约 $33。元件分两批买：第一批是 L0–L3 在桌上要用的（电机在 L2 架空测试）；第二批是 L4 装车才用的，做到 L3 快结束时再下单。
 
@@ -27,41 +27,41 @@
 
 | 项目 | 金额 |
 | --- | --: |
-| 第一批元件 | 约 $123 |
+| 第一批元件 | 约 $126 |
 | 第二批元件 | 约 $155 |
-| 基础工具 | 约 $114 |
-| 🏫 **小计（焊接去 MILL）** | **约 $392** |
+| 基础工具 | 约 $117 |
+| 🏫 **小计（焊接去 MILL）** | **约 $398** |
 | 焊接工具（自己买） | 约 $215 |
-| 🏠 **小计（自己买焊接工具）** | **约 $607** |
+| 🏠 **小计（自己买焊接工具）** | **约 $613** |
 | 可选传感器 | 约 $33 |
 
 工具是一次性投入，以后做别的硬件项目还能接着用。
 
 <a id="batch1"></a>
 
-## 📦 第一批：桌面阶段（约 $123）
+## 📦 第一批：桌面阶段（约 $126）
 
 | # | 元件 | 型号 | 数量 | 单价 | 在哪买 | 用来干嘛 |
 | :-: | --- | --- | :-: | --: | --- | --- |
-| 1 | 主控板 | Waveshare ESP32-S3-DEV-KIT-N16R8-M（SKU 28836）<br><sub>模组 ESP32-S3-WROOM-1-N16R8：16 MB Flash + 8 MB PSRAM，板载天线；排针已焊好；一个 USB-C 口；引脚和乐鑫 DevKitC-1 兼容</sub> | 1 | $10.99 | [Waveshare 官网](https://www.waveshare.com/esp32-s3-dev-kit-n8r8.htm?sku=28836)<br><sub>和屏幕一起下单，省一次运费</sub> | 小车的“大脑” |
+| 1 | 主控板 | 乐鑫 ESP32-S3-DevKitC-1-N16R8<br><sub>模组 WROOM-1-N16R8：16 MB Flash + 8 MB PSRAM，3.3 V，板载天线；USB 是 Micro-USB</sub> | 1 | $13.24 | [Mouser 356-ESP32S3DKC1N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D)<br><sub>2026-12-04 查：现货 0，可预订；在途 91 块预计 12-10</sub> | 小车的“大脑” |
 | 2 | 麦克风 | Adafruit ICS-43434 I2S MEMS 麦克风 | 1 | $8.95 | [Adafruit #6049](https://www.adafruit.com/product/6049) | 听你说话 |
 | 3 | 功放 | Adafruit MAX98357A I2S 3 W 功放 | 1 | $5.95 | [Adafruit #3006](https://www.adafruit.com/products/3006) | 推动喇叭 |
 | 4 | 喇叭 | Adafruit 带腔体喇叭 3 W 4 Ω | 1 | $3.95 | [Adafruit #3351](https://www.adafruit.com/products/3351) | 说话 |
-| 5 | 屏幕 | Waveshare 3.5" IPS 电容触摸屏，320×480（驱动 ST7796S，触摸 FT6336U，SPI + I2C），SKU 29318 | 1 | $18.99 | [Waveshare 官网](https://www.waveshare.com/3.5inch-Capacitive-Touch-LCD.htm) | 竖着装，显示动漫少女半身形象；能感应摸摸 |
+| 5 | 屏幕 | Adafruit 2.0" 320×240 IPS 屏（驱动 ST7789，SPI，不带触摸）#4311<br><sub>59.2 × 35.5 × 3.7 mm，13.5 g</sub> | 1 | $19.95 | [Adafruit #4311](https://www.adafruit.com/product/4311)<br><sub>和主控一起在 Mouser 买：485-4311</sub> | 显示动漫角色的大头照和表情 |
 | 6 | 电机驱动 | Pololu TB6612FNG 双路电机驱动板 | 1 | $4.95 | [Pololu #713](https://www.pololu.com/product/713) | 控制两个电机 |
 | 7 | 电机 | Pololu 50:1 Micro Metal Gearmotor HP 6V，带 12 CPR 编码器（后接口） | 2 | $29.95 | [Pololu #5160](https://www.pololu.com/product/5160) | 让轮子转，编码器测转速 |
 | 8 | 编码器线 | Pololu 6 芯 JST SH 单头线 30 cm（#4763，另一头是散线，目前缺货） | 2 | $3.00 | [Pololu 编码器线](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | 连接电机和编码器 |
 | 8a | 电机支架 | Pololu Micro Metal Gearmotor Bracket Pair - Black<br><sub>一对，带 4 套 #2-56 螺丝螺母；32 mm 轮子不是内凹轮毂，用普通款即可；和电机一起买省运费</sub> | 1 对 | $2.95 | [Pololu #989](https://www.pololu.com/product/989) | 把两个电机固定在底盘上 |
 
-第一批小计：约 **$123**
+第一批小计：约 **$126**
 
 > [!NOTE]
-> **为什么屏幕选 Waveshare 3.5 寸**（2026-11-26 对比过）
-> - 同类开源项目大多用 1.3–2.4 寸（SparkBot、Otto 是 240×240，Stack-chan、ESP-BOX-3 是 320×240），3.5 寸竖屏才放得下一个半身角色。
-> - 它是 **IPS** 屏，从侧面看颜色不发白；带**电容触摸**，以后可以做“摸摸头”。
-> - 驱动芯片 **ST7796S** 很主流：小智固件直接支持（`ST7796 320*480 IPS`），乐鑫 ESP-IDF 和 LVGL 都有现成驱动，资料多，新手最好上手。
-> - 对比过的其他牌子：Adafruit #5846（3.5" 电容触摸，$39.95）缺货，页面也没写是 IPS；DFRobot DFR1092（3.5" IPS 全贴合，$29.90）屏幕本身做工更好，但官方没写驱动芯片，库里对应的是 ST7365P / ILI9488，小智不支持，对新手不友好。
-> - Waveshare 是做了十几年开发板和屏幕的老牌子，每个模块都有官方 wiki 和 ESP32 示例。
+> **为什么屏幕换成 Adafruit 2.0 寸**（2026-12-04 改）
+> - 小车重心放在移动上，屏幕只要放一个动漫角色的大头照和表情，小屏更轻、不把车身顶高。原定的 Waveshare 3.5" 触摸屏（ST7796S）只能从深圳发，运费 $35 以上。
+> - **小智固件有现成选项** `ST7789 240*320`（还是它的默认值），乐鑫 ESP-IDF 和 LVGL 也都有 ST7789 驱动，新手最好上手。
+> - **IPS** 屏，侧面看颜色不发白；Adafruit 美国本土发货，2026-12-04 有现货。
+> - 不带触摸。想要“摸摸头”就用可选清单里的电容触摸模块，贴在车壳上。
+> - 对比过的同类小屏（都是 Adafruit、小智都有现成选项）：1.54" 240×240 #3787、1.69" 280×240 圆角 #5206、1.28" 圆屏 GC9A01 #6178。
 
 <a id="batch2"></a>
 
@@ -96,7 +96,7 @@
 
 做这个项目之前手边什么工具都没有也没关系，下面分成两组。
 
-### 🔧 基础工具（必买，约 $114）
+### 🔧 基础工具（必买，约 $117）
 
 不管焊不焊，这些都会天天用到。
 
@@ -104,7 +104,7 @@
 | --- | --- | :-: | --: | --- | --- |
 | 面包板 | Adafruit 全尺寸 830 孔 | 1 | $5.95 | [Adafruit #239](https://www.adafruit.com/product/239) | 不焊接就能把模块插在一起测试 |
 | 跳线 | Adafruit 公对公跳线 #758（40 根 × 150 mm） | 2 包 | $3.95 | [DigiKey 1528-1154-ND](https://www.digikey.com/en/products/detail/adafruit-industries-llc/758/5353614)<br><sub>Adafruit 官网缺货，同款走 DigiKey</sub> | 面包板上连线 |
-| USB 数据线 | 能传数据的 USB-C 线<br><sub>Waveshare 主控是 USB-C 口；手上已有，不用买</sub> | 1 | 已有 | — | 烧录程序、看串口日志 |
+| USB 数据线 | USB-A 转 Micro-B，能传数据的<br><sub>乐鑫 N16R8 是 Micro-USB 口；手上的 Type-C 线插不上</sub> | 1 | $2.95 | [Adafruit #592](https://www.adafruit.com/product/592)<br><sub>Adafruit 缺货时任意能传数据的 Micro-USB 线都行，可以和主控一起在 Mouser 买</sub> | 烧录程序、看串口日志 |
 | 万用表 | Fluke 106 | 1 | $78.47 | [Home Depot](https://www.homedepot.com/p/341461783) | 量电压、通断、电机电流，排查硬件问题全靠它 |
 | 斜口钳 | Hakko CHP-170 | 1 | $7.30 | [DigiKey 1691-1037-ND](https://www.digikey.com/en/products/result?keywords=1691-1037-ND) | 剪线、剪掉多余的引脚 |
 | 剥线钳 | Jonard JIC-2030（20–30 AWG 细线，定尺孔不用调）<br><sub>原定的 Klein 11057 在 DigiKey 已涨到 $31.45。第一批先不买：L2 接编码器线时再买，或去 MILL 借</sub> | 1 | $14.44 | [DigiKey K604-ND](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356) | 剥细导线的皮 |
@@ -136,10 +136,9 @@
 
 > [!WARNING]
 > - **麦克风 ICS-43434 已被 Adafruit 标为停产**，目前还有库存，建议第一批尽早买；买不到就换 Adafruit SPH0645（#3421，接线和用法基本一样）。
-> - **主控板用 Waveshare `ESP32-S3-DEV-KIT-N16R8-M`**：原定的乐鑫 DevKitC-1-N8R8 已停产，外接天线的 1U-N8R8 在 DigiKey 缺货到 2027-02，乐鑫 N16R8 在 Mouser 只能预订。Waveshare 这块和 DevKitC-1 引脚兼容（RGB 灯同在 GPIO38，串口同在 GPIO43/44，GPIO35–37 同样不能用），16 MB Flash + 8 MB PSRAM、板载天线，不用买天线。
->   - 区别：只有一个 USB-C 口，板上 CH334 集线器分出两路，电脑上会出现两个 COM 口（CH343 串口 + 原生 USB）。Windows 第一次插上如果认不出 CH343，去 WCH 官网装 CH343 驱动。
->   - 下单时认准 **N16R8-M（SKU 28836）**，同一页面还有 N32R16V 等型号，别点错。
->   - 备选：Mouser 预订乐鑫官方 `ESP32-S3-DevKitC-1-N16R8`（$13.24，2026-12-04 在途 91 块预计 12-10）；或 Adafruit Metro ESP32-S3 #5500（$24.95，有现货，但不能直接插面包板，小智要自己改引脚配置）。
+> - **主控板用 Mouser 预订的乐鑫 `ESP32-S3-DevKitC-1-N16R8`**：原定的 N8R8 已停产，外接天线的 1U-N8R8 在 DigiKey 缺货到 2027-02。N16R8 是乐鑫官方新款，3.3 V、板载天线，Flash 16 MB。2026-12-04 Mouser 现货 0，在途 91 块预计 12-10，可以先预订。
+>   - 它的 USB 是 Micro-USB，要一根能传数据的 Micro-USB 线（第 USB 数据线那一行）。
+>   - 备选：Waveshare `ESP32-S3-DEV-KIT-N16R8-M`（$10.99，和 DevKitC-1 引脚兼容、USB-C，但只能从深圳发，运费贵）；Adafruit Metro ESP32-S3 #5500（$24.95，有现货，但不能直接插面包板，小智要自己改引脚配置）。
 >   - 认准型号，**别买成 N16R8V**（1.8 V 的 WROOM-2 版本），也别买第三方杂牌板。
 > - **电池接头**：Gens ace 这款默认是 Deans（T 型）接头，买对应的公头，或者换成 XT30 版本，和第 15 项保持一致。
 > - **锂电池安全**：只用平衡充电器充电，充电时放防爆袋里、有人看着，鼓包的电池不要再用。
@@ -155,7 +154,7 @@
 | 🟨 | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板，加焊接练习用的 Perma-Proto #723 和排针 #4154<br><sub>2026-12-03 下单，实付 $47.71（含运费 $7.46、税 $4.55）。跳线、USB 线没在这单：跳线 Adafruit 缺货改走 DigiKey，USB 线先用家里能传数据的</sub> |
 | 🟨 | 2 | **Pololu** | 第一批：电机驱动、电机 ×2、编码器线 ×2、电机支架<br><sub>2026-12-03 下单，实付 $88.72（含运费 $6.45、税 $8.47）</sub><br>第二批（L3 快结束时，还没买）：轮子、万向球、降压模块 |
 | 🟨 | 3 | **DigiKey** | 第一批：跳线 ×2、斜口钳<br><sub>2026-12-03 下单，商品小计 $15.20</sub><br>之后：剥线钳（L2 接编码器线时），第二批再加电容、开关、接头、助焊剂笔 |
-| ⬜ | 4 | **Waveshare 官网** | 屏幕 SKU 29318 + 主控 N16R8-M SKU 28836<br><sub>从深圳发货，运费选 DHL 或 UPS：官网写付款后 3 个工作日内发货，DHL 3–8、UPS 3–7 个工作日到；运费结账时才显示。美国的 PiShop.us 也有同款（$24.95），没选</sub> |
+| ⬜ | 4 | **Mouser** | 主控 N16R8（预订）+ 屏幕 Adafruit #4311 + Micro-USB 数据线<br><sub>一单买齐，运费约 $8.49（2026-12-01 查）；主控缺货时结账页选「有货先发」</sub> |
 | ⬜ | 5 | **航模店（GetFPV / GensTattu）** | 电池、充电器、防爆袋 |
 | ⬜ | 6 | **其他** | 万用表（Home Depot）、焊台（SparkFun）、焊锡（TEquipment） |
 
@@ -169,11 +168,11 @@
 
 | 元件 | 要不要焊 | 说明 |
 | --- | --- | --- |
-| 主控板 Waveshare N16R8-M | ✅ 不用 | 型号末尾的 -M 表示排针出厂已焊好 |
+| 主控板 ESP32-S3-DevKitC-1 | ✅ 一般不用 | 乐鑫官方开发板通常出厂已焊好排针（产品页没写明，到货确认一下） |
 | 麦克风 ICS-43434 | 🔥 要 | 焊排针（Adafruit 页面没写是否附排针，到货确认） |
 | 功放 MAX98357A | 🔥 要 | 焊附带的排针；喇叭接口是已焊好的螺丝接线端子 |
 | 喇叭 | ✅ 不用焊 | 线头是 JST PH 2 针插头，和功放的螺丝端子对不上，剪掉插头、剥线后拧进端子即可 |
-| 屏幕 Waveshare 3.5" | ✅ 一般不用 | 用 15 针接口的排线连接；Waveshare 的屏幕模块一般附带杜邦线排线（到货确认，未核实）。杜邦母头插不进面包板的话，用公对公跳线转接 |
+| 屏幕 Adafruit 2.0" | 🔥 要 | 附带的排针要焊上才能插面包板（也可以用 EYESPI 排线接） |
 | 电机驱动 TB6612 | 🔥 要 | 焊附带的 1×16 排针 |
 | 电机 + 编码器 | 🔥 要 | 编码器线（#4763）一头是插头，另一头是 28 AWG 散线，要焊到排针上才能插面包板。电机电源也走这根线：红 M1、黑 M2（Pololu #4763 页面），所以 L2 架空转电机就要用到它 |
 | 5 V 降压 D24V50F5 | 🔥 要 | 焊附带的 5 针排针，或者直接焊输入 / 输出线 |
