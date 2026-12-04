@@ -45,11 +45,11 @@
 
 | # | 元件 | 型号 | 数量 | 单价 | 在哪买 | 用来干嘛 |
 | :-: | --- | --- | :-: | --: | --- | --- |
-| 1 | 主控板 | 乐鑫 ESP32-S3-DevKitC-1-N16R8<br><sub>模组 WROOM-1-N16R8：16 MB Flash + 8 MB PSRAM，3.3 V，板载天线；USB 是 Micro-USB</sub> | 1 | $13.24 | [Mouser 356-ESP32S3DKC1N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D)<br><sub>2026-12-03 已预订。12-04 查 Mouser 现货 0，在途 91 块预计 12-10 到</sub> | 小车的“大脑” |
+| 1 | 主控板 | 乐鑫 ESP32-S3-DevKitC-1-N16R8<br><sub>模组 WROOM-1-N16R8：16 MB Flash + 8 MB PSRAM，3.3 V，板载天线；USB 是 Micro-USB</sub> | 1 | $13.24 | [Mouser 356-ESP32S3DKC1N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D)<br><sub>2026-12-04 已预订，Mouser 预计 12-11 发货</sub> | 小车的“大脑” |
 | 2 | 麦克风 | Adafruit ICS-43434 I2S MEMS 麦克风 | 1 | $8.95 | [Adafruit #6049](https://www.adafruit.com/product/6049) | 听你说话 |
 | 3 | 功放 | Adafruit MAX98357A I2S 3 W 功放 | 1 | $5.95 | [Adafruit #3006](https://www.adafruit.com/products/3006) | 推动喇叭 |
 | 4 | 喇叭 | Adafruit 带腔体喇叭 3 W 4 Ω | 1 | $3.95 | [Adafruit #3351](https://www.adafruit.com/products/3351) | 说话 |
-| 5 | 屏幕 | Adafruit 2.0" 320×240 IPS 屏（驱动 ST7789，SPI，不带触摸）#4311<br><sub>59.2 × 35.5 × 3.7 mm，13.5 g</sub> | 1 | $19.95 | [Adafruit #4311](https://www.adafruit.com/product/4311)<br><sub>2026-12-03 和主控一起在 Mouser 下单（485-4311）</sub> | 显示动漫角色的大头照和表情 |
+| 5 | 屏幕 | Adafruit 2.0" 320×240 IPS 屏（驱动 ST7789，SPI，不带触摸）#4311<br><sub>59.2 × 35.5 × 3.7 mm，13.5 g</sub> | 1 | $19.95 | [Adafruit #4311](https://www.adafruit.com/product/4311)<br><sub>2026-12-04 和主控一起在 Mouser 下单（485-4311）</sub> | 显示动漫角色的大头照和表情 |
 | 6 | 电机驱动 | Pololu TB6612FNG 双路电机驱动板 | 1 | $4.95 | [Pololu #713](https://www.pololu.com/product/713) | 控制两个电机 |
 | 7 | 电机 | Pololu 50:1 Micro Metal Gearmotor HP 6V，带 12 CPR 编码器（后接口） | 2 | $29.95 | [Pololu #5160](https://www.pololu.com/product/5160) | 让轮子转，编码器测转速 |
 | 8 | 编码器线 | Pololu 6 芯 JST SH 单头线 30 cm（#4763，另一头是散线） | 2 | $3.00 | [Pololu 编码器线](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | 连接电机和编码器 |
@@ -156,7 +156,7 @@
 | 🟨 | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板，加焊接练习用的 Perma-Proto #723 和排针 #4154<br><sub>2026-12-03 下单，实付 $47.71（含运费 $7.46、税 $4.55）。跳线 Adafruit 缺货，改在 DigiKey 买</sub> |
 | 🟨 | 2 | **Pololu** | 第一批：电机驱动、电机 ×2、编码器线 ×2、电机支架<br><sub>2026-12-03 下单，实付 $88.72（含运费 $6.45、税 $8.47）</sub><br>第二批（L3 快结束时，还没买）：轮子、万向球、降压模块 |
 | 🟨 | 3 | **DigiKey** | 第一批：跳线 ×2、斜口钳<br><sub>2026-12-03 下单，商品小计 $15.20</sub><br>之后：剥线钳（L2 接编码器线时），第二批再加电容、开关、接头、助焊剂笔 |
-| 🟨 | 4 | **Mouser** | 主控 N16R8 ×1（预订）+ 屏幕 Adafruit #4311 ×1<br><sub>2026-12-03 下单。主控是预订，Mouser 页面写在途 91 块预计 12-10 到，到了才发货</sub> |
+| 🟨 | 4 | **Mouser** | 主控 N16R8 ×1（预订）+ 屏幕 Adafruit #4311 ×1<br><sub>2026-12-04 下单，实付 $46.08（含运费 $8.49、税 $4.40）。屏幕有现货，但整单等主控到齐一起发，预计 12-11 发货，UPS Ground</sub> |
 | ⬜ | 5 | **Amazon** | Micro-USB 数据线<br><sub>没加进 Mouser 那单，主控到货后再买</sub> |
 | ⬜ | 6 | **航模店（GetFPV / GensTattu）** | 第二批：电池、充电器、防爆袋 |
 | ⬜ | 7 | **其他** | 焊台（SparkFun）、焊锡（TEquipment）<br><sub>先不买，等问完学校能不能焊</sub> |
