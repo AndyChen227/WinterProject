@@ -122,6 +122,8 @@
 | 吸锡带 | Adafruit 1.5 mm × 1.5 m | 1 | $3.50 | [Adafruit #149](https://www.adafruit.com/product/149) | 焊错了把锡吸掉 |
 | 助焊剂笔 | Kester 951 | 1 | 约 $10 | DigiKey / Amazon | 让焊锡更好流动，焊点更亮 |
 | 护目镜 | 任意 ANSI Z87.1 认证款 | 1 | 约 $8 | 五金店 / Amazon | 剪引脚、焊接时防止东西弹进眼睛 |
+| 练习板 | Adafruit Perma-Proto Mint Tin 尺寸 #723（2026-12-03 已买） | 1 | $5.95 | [Adafruit #723](https://www.adafruit.com/product/723) | 第一次焊接先在这上面练手 |
+| 排针 | Adafruit 彩色 36 针排针 10 根装 #4154（2026-12-03 已买） | 1 | $4.95 | [Adafruit #4154](https://www.adafruit.com/product/4154) | 练习焊排针，也是备用排针 |
 
 > [!NOTE]
 > **可以先不买焊接工具**：UW 的 MILL makerspace（CoMotion 管理）有焊台，学生完成安全培训后免费使用（[UW ECE](https://ece.uw.edu/entrepreneurship/makerspace-accelerating-innovation)、[UW 工学院介绍](https://engr.washington.edu/news/article/2019-01-03/meet-the-mill)）。第一批元件到货后，把所有排针一次性去那里焊完，桌面阶段就不需要自己的烙铁了。**未核实**：寒假期间 MILL 的开放时间，以及那里是否提供焊锡等耗材，去之前先查官网或发邮件问。
@@ -149,8 +151,8 @@
 
 | | # | 在哪买 | 买什么 |
 | :-: | :-: | --- | --- |
-| ⬜ | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板、跳线、USB 线、吸锡带（+ 可选传感器） |
-| ⬜ | 2 | **Pololu** | 第一批：电机驱动、电机 ×2、编码器线 ×2、电机支架<br>第二批（L3 快结束时）：轮子、万向球、降压模块 |
+| 🟨 | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板，加焊接练习用的 Perma-Proto #723 和排针 #4154<br><sub>2026-12-03 下单，实付 $47.71（含运费 $7.46、税 $4.55）。跳线、USB 线没在这单：跳线 Adafruit 缺货改走 DigiKey，USB 线先用家里能传数据的</sub> |
+| 🟨 | 2 | **Pololu** | 第一批：电机驱动、电机 ×2、编码器线 ×2、电机支架<br><sub>2026-12-03 下单，实付 $88.72（含运费 $6.45、税 $8.47）</sub><br>第二批（L3 快结束时，还没买）：轮子、万向球、降压模块 |
 | ⬜ | 3 | **DigiKey** | 主控板 1U-N8R8 + 天线、斜口钳、剥线钳（第二批再加电容、开关、接头、助焊剂笔） |
 | ⬜ | 4 | **Waveshare 官网** | 屏幕（从深圳发货，运费和到货时间下单时看，未核实） |
 | ⬜ | 5 | **航模店（GetFPV / GensTattu）** | 电池、充电器、防爆袋 |
