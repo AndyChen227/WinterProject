@@ -84,7 +84,7 @@ flowchart LR
 
 > 🎯 **目标**：开发环境能编译、烧录、调试；所有元件在面包板上验收过，以后出问题能排除硬件。
 
-🔧 **用到的硬件**：ESP32-S3-DevKitC-1-N16R8、ICS-43434、MAX98357A + 喇叭、Waveshare 3.5 寸屏、面包板
+🔧 **用到的硬件**：Waveshare ESP32-S3-DEV-KIT-N16R8-M（和乐鑫 DevKitC-1 引脚兼容；Windows 认不出串口就装 WCH 的 CH343 驱动）、ICS-43434、MAX98357A + 喇叭、Waveshare 3.5 寸屏、面包板
 
 📚 **能练到**：ESP-IDF 工程结构、GPIO、中断、menuconfig、看数据手册
 
@@ -92,7 +92,7 @@ flowchart LR
 
 - [ ] 装好 ESP-IDF v6.x，能编译、烧录、看串口日志
 - [ ] 面包板接好主控、麦克风、功放、3.5 寸屏，编译烧录小智的 `bread-compact-wifi-lcd`，能和 xiaozhi.me 对话
-- [ ] 自己写点灯、串口、按键中断（板载 RGB 灯：v1.1 版在 GPIO38，老版 v1.0 在 GPIO48，看板子上印的版本）
+- [ ] 自己写点灯、串口、按键中断（板载 RGB 灯 WS2812B 在 GPIO38）
 - [ ] 串口命令行：后面每个模块都能用命令手动触发
 - [ ] 一张引脚分配表（`hardware/` 下），避开 GPIO35–37
 

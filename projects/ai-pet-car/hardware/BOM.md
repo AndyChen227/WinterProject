@@ -18,8 +18,8 @@
 
 | 方案 | 合计 | 含税运费按此准备 |
 | --- | --: | --: |
-| 🏫 元件 + 基础工具，焊接去学校 MILL 免费做 | 约 $397 | $450 |
-| 🏠 元件 + 基础工具 + 自己买一套焊接工具 | 约 $612 | $685 |
+| 🏫 元件 + 基础工具，焊接去学校 MILL 免费做 | 约 $392 | $445 |
+| 🏠 元件 + 基础工具 + 自己买一套焊接工具 | 约 $607 | $680 |
 
 可选传感器另加约 $33。元件分两批买：第一批是 L0–L3 在桌上要用的（电机在 L2 架空测试）；第二批是 L4 装车才用的，做到 L3 快结束时再下单。
 
@@ -27,23 +27,23 @@
 
 | 项目 | 金额 |
 | --- | --: |
-| 第一批元件 | 约 $125 |
+| 第一批元件 | 约 $123 |
 | 第二批元件 | 约 $155 |
-| 基础工具 | 约 $117 |
-| 🏫 **小计（焊接去 MILL）** | **约 $397** |
+| 基础工具 | 约 $114 |
+| 🏫 **小计（焊接去 MILL）** | **约 $392** |
 | 焊接工具（自己买） | 约 $215 |
-| 🏠 **小计（自己买焊接工具）** | **约 $612** |
+| 🏠 **小计（自己买焊接工具）** | **约 $607** |
 | 可选传感器 | 约 $33 |
 
 工具是一次性投入，以后做别的硬件项目还能接着用。
 
 <a id="batch1"></a>
 
-## 📦 第一批：桌面阶段（约 $125）
+## 📦 第一批：桌面阶段（约 $123）
 
 | # | 元件 | 型号 | 数量 | 单价 | 在哪买 | 用来干嘛 |
 | :-: | --- | --- | :-: | --: | --- | --- |
-| 1 | 主控板 | 乐鑫 ESP32-S3-DevKitC-1-N16R8<br><sub>模组 WROOM-1-N16R8：16 MB Flash + 8 MB PSRAM，3.3 V，板载天线</sub> | 1 | $13.24 | [Mouser 356-ESP32S3DKC1N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D)<br><sub>2026-12-04 查：现货 0，可预订；在途 91 块预计 12-10、252 块预计 2027-01-14</sub> | 小车的“大脑” |
+| 1 | 主控板 | Waveshare ESP32-S3-DEV-KIT-N16R8-M（SKU 28836）<br><sub>模组 ESP32-S3-WROOM-1-N16R8：16 MB Flash + 8 MB PSRAM，板载天线；排针已焊好；一个 USB-C 口；引脚和乐鑫 DevKitC-1 兼容</sub> | 1 | $10.99 | [Waveshare 官网](https://www.waveshare.com/esp32-s3-dev-kit-n8r8.htm?sku=28836)<br><sub>和屏幕一起下单，省一次运费</sub> | 小车的“大脑” |
 | 2 | 麦克风 | Adafruit ICS-43434 I2S MEMS 麦克风 | 1 | $8.95 | [Adafruit #6049](https://www.adafruit.com/product/6049) | 听你说话 |
 | 3 | 功放 | Adafruit MAX98357A I2S 3 W 功放 | 1 | $5.95 | [Adafruit #3006](https://www.adafruit.com/products/3006) | 推动喇叭 |
 | 4 | 喇叭 | Adafruit 带腔体喇叭 3 W 4 Ω | 1 | $3.95 | [Adafruit #3351](https://www.adafruit.com/products/3351) | 说话 |
@@ -53,7 +53,7 @@
 | 8 | 编码器线 | Pololu 6 芯 JST SH 单头线 30 cm（#4763，另一头是散线，目前缺货） | 2 | $3.00 | [Pololu 编码器线](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | 连接电机和编码器 |
 | 8a | 电机支架 | Pololu Micro Metal Gearmotor Bracket Pair - Black<br><sub>一对，带 4 套 #2-56 螺丝螺母；32 mm 轮子不是内凹轮毂，用普通款即可；和电机一起买省运费</sub> | 1 对 | $2.95 | [Pololu #989](https://www.pololu.com/product/989) | 把两个电机固定在底盘上 |
 
-第一批小计：约 **$125**
+第一批小计：约 **$123**
 
 > [!NOTE]
 > **为什么屏幕选 Waveshare 3.5 寸**（2026-11-26 对比过）
@@ -96,7 +96,7 @@
 
 做这个项目之前手边什么工具都没有也没关系，下面分成两组。
 
-### 🔧 基础工具（必买，约 $117）
+### 🔧 基础工具（必买，约 $114）
 
 不管焊不焊，这些都会天天用到。
 
@@ -104,7 +104,7 @@
 | --- | --- | :-: | --: | --- | --- |
 | 面包板 | Adafruit 全尺寸 830 孔 | 1 | $5.95 | [Adafruit #239](https://www.adafruit.com/product/239) | 不焊接就能把模块插在一起测试 |
 | 跳线 | Adafruit 公对公跳线 #758（40 根 × 150 mm） | 2 包 | $3.95 | [DigiKey 1528-1154-ND](https://www.digikey.com/en/products/detail/adafruit-industries-llc/758/5353614)<br><sub>Adafruit 官网缺货，同款走 DigiKey</sub> | 面包板上连线 |
-| USB 数据线 | USB-A 转 Micro-B<br><sub>乐鑫文档写开发板是 Micro-USB 口，主控到货后确认</sub> | 1 | $2.95 | [Adafruit #592](https://www.adafruit.com/product/592)（目前缺货） | 烧录程序、看串口日志 |
+| USB 数据线 | 能传数据的 USB-C 线<br><sub>Waveshare 主控是 USB-C 口；手上已有，不用买</sub> | 1 | 已有 | — | 烧录程序、看串口日志 |
 | 万用表 | Fluke 106 | 1 | $78.47 | [Home Depot](https://www.homedepot.com/p/341461783) | 量电压、通断、电机电流，排查硬件问题全靠它 |
 | 斜口钳 | Hakko CHP-170 | 1 | $7.30 | [DigiKey 1691-1037-ND](https://www.digikey.com/en/products/result?keywords=1691-1037-ND) | 剪线、剪掉多余的引脚 |
 | 剥线钳 | Jonard JIC-2030（20–30 AWG 细线，定尺孔不用调）<br><sub>原定的 Klein 11057 在 DigiKey 已涨到 $31.45</sub> | 1 | $14.44 | [DigiKey K604-ND](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356) | 剥细导线的皮 |
@@ -136,8 +136,10 @@
 
 > [!WARNING]
 > - **麦克风 ICS-43434 已被 Adafruit 标为停产**，目前还有库存，建议第一批尽早买；买不到就换 Adafruit SPH0645（#3421，接线和用法基本一样）。
-> - **主控板用 Mouser 预订的 `ESP32-S3-DevKitC-1-N16R8`**：原定的 N8R8 已停产（2026-12-01 DigiKey 标 Obsolete，Adafruit 不再进货）；外接天线的 1U-N8R8 在 DigiKey 也缺货，2026-12-04 显示预计 2027-02-01 才到。N16R8 是乐鑫官方新款，3.3 V、板载天线，不用另买天线，Flash 从 8 MB 变成 16 MB。DigiKey 没有这款。
->   - 如果 Mouser 的 12-10 那批被抢完、要等到 1 月：可以换 Adafruit Metro ESP32-S3 #5500（$24.95，16 MB Flash + 8 MB PSRAM，2026-12-04 有现货）。它是 Arduino 板形，不能直接插面包板，小智固件也要自己改引脚配置，对新手麻烦一些。
+> - **主控板用 Waveshare `ESP32-S3-DEV-KIT-N16R8-M`**：原定的乐鑫 DevKitC-1-N8R8 已停产，外接天线的 1U-N8R8 在 DigiKey 缺货到 2027-02，乐鑫 N16R8 在 Mouser 只能预订。Waveshare 这块和 DevKitC-1 引脚兼容（RGB 灯同在 GPIO38，串口同在 GPIO43/44，GPIO35–37 同样不能用），16 MB Flash + 8 MB PSRAM、板载天线，不用买天线。
+>   - 区别：只有一个 USB-C 口，板上 CH334 集线器分出两路，电脑上会出现两个 COM 口（CH343 串口 + 原生 USB）。Windows 第一次插上如果认不出 CH343，去 WCH 官网装 CH343 驱动。
+>   - 下单时认准 **N16R8-M（SKU 28836）**，同一页面还有 N32R16V 等型号，别点错。
+>   - 备选：Mouser 预订乐鑫官方 `ESP32-S3-DevKitC-1-N16R8`（$13.24，2026-12-04 在途 91 块预计 12-10）；或 Adafruit Metro ESP32-S3 #5500（$24.95，有现货，但不能直接插面包板，小智要自己改引脚配置）。
 >   - 认准型号，**别买成 N16R8V**（1.8 V 的 WROOM-2 版本），也别买第三方杂牌板。
 > - **电池接头**：Gens ace 这款默认是 Deans（T 型）接头，买对应的公头，或者换成 XT30 版本，和第 15 项保持一致。
 > - **锂电池安全**：只用平衡充电器充电，充电时放防爆袋里、有人看着，鼓包的电池不要再用。
@@ -152,8 +154,8 @@
 | :-: | :-: | --- | --- |
 | 🟨 | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板，加焊接练习用的 Perma-Proto #723 和排针 #4154<br><sub>2026-12-03 下单，实付 $47.71（含运费 $7.46、税 $4.55）。跳线、USB 线没在这单：跳线 Adafruit 缺货改走 DigiKey，USB 线先用家里能传数据的</sub> |
 | 🟨 | 2 | **Pololu** | 第一批：电机驱动、电机 ×2、编码器线 ×2、电机支架<br><sub>2026-12-03 下单，实付 $88.72（含运费 $6.45、税 $8.47）</sub><br>第二批（L3 快结束时，还没买）：轮子、万向球、降压模块 |
-| ⬜ | 3 | **DigiKey / Mouser** | DigiKey：跳线 ×2、斜口钳、剥线钳（第二批再加电容、开关、接头、助焊剂笔）<br>Mouser：主控板 N16R8（预订） |
-| ⬜ | 4 | **Waveshare 官网** | 屏幕 SKU 29318<br><sub>从深圳发货，运费选 DHL 或 UPS：官网写付款后 3 个工作日内发货，DHL 3–8、UPS 3–7 个工作日到；运费结账时才显示。美国的 PiShop.us 也有同款（$24.95），没选</sub> |
+| ⬜ | 3 | **DigiKey** | 跳线 ×2、斜口钳、剥线钳（第二批再加电容、开关、接头、助焊剂笔） |
+| ⬜ | 4 | **Waveshare 官网** | 屏幕 SKU 29318 + 主控 N16R8-M SKU 28836<br><sub>从深圳发货，运费选 DHL 或 UPS：官网写付款后 3 个工作日内发货，DHL 3–8、UPS 3–7 个工作日到；运费结账时才显示。美国的 PiShop.us 也有同款（$24.95），没选</sub> |
 | ⬜ | 5 | **航模店（GetFPV / GensTattu）** | 电池、充电器、防爆袋 |
 | ⬜ | 6 | **其他** | 万用表（Home Depot）、焊台（SparkFun）、焊锡（TEquipment） |
 
@@ -167,7 +169,7 @@
 
 | 元件 | 要不要焊 | 说明 |
 | --- | --- | --- |
-| 主控板 ESP32-S3-DevKitC-1 | ✅ 一般不用 | 乐鑫官方开发板通常出厂已焊好排针（产品页没写明，到货确认一下） |
+| 主控板 Waveshare N16R8-M | ✅ 不用 | 型号末尾的 -M 表示排针出厂已焊好 |
 | 麦克风 ICS-43434 | 🔥 要 | 焊排针（Adafruit 页面没写是否附排针，到货确认） |
 | 功放 MAX98357A | 🔥 要 | 焊附带的排针；喇叭接口是已焊好的螺丝接线端子 |
 | 喇叭 | ✅ 不用焊 | 线头是 JST PH 2 针插头，和功放的螺丝端子对不上，剪掉插头、剥线后拧进端子即可 |
