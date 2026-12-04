@@ -104,7 +104,7 @@
 | 工具 | 型号 | 数量 | 单价 | 在哪买 | 用来干嘛 |
 | --- | --- | :-: | --: | --- | --- |
 | 面包板 | Adafruit 全尺寸 830 孔 | 1 | $5.95 | [Adafruit #239](https://www.adafruit.com/product/239) | 不焊接就能把模块插在一起测试 |
-| 跳线 | Adafruit 公对公跳线 | 2 包 | $3.95 | [Adafruit #758](https://www.adafruit.com/category/471) | 面包板上连线 |
+| 跳线 | Adafruit 公对公跳线 #758（40 根 × 150 mm） | 2 包 | $3.95 | [DigiKey 1528-1154-ND](https://www.digikey.com/en/products/detail/adafruit-industries-llc/758/5353614)<br><sub>Adafruit 官网缺货，同款走 DigiKey</sub> | 面包板上连线 |
 | USB 数据线 | USB-A 转 Micro-B<br><sub>乐鑫文档写开发板是 Micro-USB 口，主控到货后确认</sub> | 1 | $2.95 | [Adafruit #592](https://www.adafruit.com/product/592)（目前缺货） | 烧录程序、看串口日志 |
 | 万用表 | Fluke 106 | 1 | $78.47 | [Home Depot](https://www.homedepot.com/p/341461783) | 量电压、通断、电机电流，排查硬件问题全靠它 |
 | 斜口钳 | Hakko CHP-170 | 1 | $7.30 | [DigiKey 1691-1037-ND](https://www.digikey.com/en/products/result?keywords=1691-1037-ND) | 剪线、剪掉多余的引脚 |
@@ -153,8 +153,8 @@
 | :-: | :-: | --- | --- |
 | 🟨 | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板，加焊接练习用的 Perma-Proto #723 和排针 #4154<br><sub>2026-12-03 下单，实付 $47.71（含运费 $7.46、税 $4.55）。跳线、USB 线没在这单：跳线 Adafruit 缺货改走 DigiKey，USB 线先用家里能传数据的</sub> |
 | 🟨 | 2 | **Pololu** | 第一批：电机驱动、电机 ×2、编码器线 ×2、电机支架<br><sub>2026-12-03 下单，实付 $88.72（含运费 $6.45、税 $8.47）</sub><br>第二批（L3 快结束时，还没买）：轮子、万向球、降压模块 |
-| ⬜ | 3 | **DigiKey** | 主控板 1U-N8R8 + 天线、斜口钳、剥线钳（第二批再加电容、开关、接头、助焊剂笔） |
-| ⬜ | 4 | **Waveshare 官网** | 屏幕（从深圳发货，运费和到货时间下单时看，未核实） |
+| ⬜ | 3 | **DigiKey** | 主控板 1U-N8R8 + 天线、跳线 ×2、斜口钳、剥线钳（第二批再加电容、开关、接头、助焊剂笔） |
+| ⬜ | 4 | **Waveshare 官网** | 屏幕 SKU 29318<br><sub>从深圳发货，运费选 DHL 或 UPS：官网写付款后 3 个工作日内发货，DHL 3–8、UPS 3–7 个工作日到；运费结账时才显示。美国的 PiShop.us 也有同款（$24.95），没选</sub> |
 | ⬜ | 5 | **航模店（GetFPV / GensTattu）** | 电池、充电器、防爆袋 |
 | ⬜ | 6 | **其他** | 万用表（Home Depot）、焊台（SparkFun）、焊锡（TEquipment） |
 
