@@ -107,7 +107,7 @@
 | USB 数据线 | 能传数据的 USB-C 线<br><sub>Waveshare 主控是 USB-C 口；手上已有，不用买</sub> | 1 | 已有 | — | 烧录程序、看串口日志 |
 | 万用表 | Fluke 106 | 1 | $78.47 | [Home Depot](https://www.homedepot.com/p/341461783) | 量电压、通断、电机电流，排查硬件问题全靠它 |
 | 斜口钳 | Hakko CHP-170 | 1 | $7.30 | [DigiKey 1691-1037-ND](https://www.digikey.com/en/products/result?keywords=1691-1037-ND) | 剪线、剪掉多余的引脚 |
-| 剥线钳 | Jonard JIC-2030（20–30 AWG 细线，定尺孔不用调）<br><sub>原定的 Klein 11057 在 DigiKey 已涨到 $31.45</sub> | 1 | $14.44 | [DigiKey K604-ND](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356) | 剥细导线的皮 |
+| 剥线钳 | Jonard JIC-2030（20–30 AWG 细线，定尺孔不用调）<br><sub>原定的 Klein 11057 在 DigiKey 已涨到 $31.45。第一批先不买：L2 接编码器线时再买，或去 MILL 借</sub> | 1 | $14.44 | [DigiKey K604-ND](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356) | 剥细导线的皮 |
 
 > [!TIP]
 > USB 线一定要能传数据。有些线只能充电，插上电脑认不出开发板，排查半天才发现是线的问题。
@@ -154,7 +154,7 @@
 | :-: | :-: | --- | --- |
 | 🟨 | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板，加焊接练习用的 Perma-Proto #723 和排针 #4154<br><sub>2026-12-03 下单，实付 $47.71（含运费 $7.46、税 $4.55）。跳线、USB 线没在这单：跳线 Adafruit 缺货改走 DigiKey，USB 线先用家里能传数据的</sub> |
 | 🟨 | 2 | **Pololu** | 第一批：电机驱动、电机 ×2、编码器线 ×2、电机支架<br><sub>2026-12-03 下单，实付 $88.72（含运费 $6.45、税 $8.47）</sub><br>第二批（L3 快结束时，还没买）：轮子、万向球、降压模块 |
-| ⬜ | 3 | **DigiKey** | 跳线 ×2、斜口钳、剥线钳（第二批再加电容、开关、接头、助焊剂笔） |
+| ⬜ | 3 | **DigiKey** | 第一批：跳线 ×2、斜口钳<br>之后：剥线钳（L2 接编码器线时），第二批再加电容、开关、接头、助焊剂笔 |
 | ⬜ | 4 | **Waveshare 官网** | 屏幕 SKU 29318 + 主控 N16R8-M SKU 28836<br><sub>从深圳发货，运费选 DHL 或 UPS：官网写付款后 3 个工作日内发货，DHL 3–8、UPS 3–7 个工作日到；运费结账时才显示。美国的 PiShop.us 也有同款（$24.95），没选</sub> |
 | ⬜ | 5 | **航模店（GetFPV / GensTattu）** | 电池、充电器、防爆袋 |
 | ⬜ | 6 | **其他** | 万用表（Home Depot）、焊台（SparkFun）、焊锡（TEquipment） |
