@@ -27,8 +27,8 @@
 
 | 项目 | 金额 |
 | --- | --: |
-| 第一批元件 | 约 $126 |
-| 第二批元件 | 约 $158 |
+| 第一批元件 | 约 $129 |
+| 第二批元件 | 约 $155 |
 | 基础工具 | 约 $117 |
 | 🏫 **小计（焊接去 MILL）** | **约 $401** |
 | 焊接工具（自己买） | 约 $215 |
@@ -39,7 +39,7 @@
 
 <a id="batch1"></a>
 
-## 📦 第一批：桌面阶段（约 $126）
+## 📦 第一批：桌面阶段（约 $129）
 
 | # | 元件 | 型号 | 数量 | 单价 | 在哪买 | 用来干嘛 |
 | :-: | --- | --- | :-: | --: | --- | --- |
@@ -52,8 +52,9 @@
 | 6 | 电机驱动 | Pololu TB6612FNG 双路电机驱动板 | 1 | $4.95 | [Pololu #713](https://www.pololu.com/product/713) | 控制两个电机 |
 | 7 | 电机 | Pololu 50:1 Micro Metal Gearmotor HP 6V，带 12 CPR 编码器（后接口） | 2 | $29.95 | [Pololu #5160](https://www.pololu.com/product/5160) | 让轮子转，编码器测转速 |
 | 8 | 编码器线 | Pololu 6 芯 JST SH 单头线 30 cm（#4763，另一头是散线，目前缺货） | 2 | $3.00 | [Pololu 编码器线](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | 连接电机和编码器 |
+| 8a | 电机支架 | Pololu Micro Metal Gearmotor Bracket Pair - Black<br><sub>一对，带 4 套 #2-56 螺丝螺母；32 mm 轮子不是内凹轮毂，用普通款即可；和电机一起买省运费</sub> | 1 对 | $2.95 | [Pololu #989](https://www.pololu.com/product/989) | 把两个电机固定在底盘上 |
 
-第一批小计：约 **$126**
+第一批小计：约 **$129**
 
 > [!NOTE]
 > **为什么屏幕选 Waveshare 3.5 寸**（2026-11-26 对比过）
@@ -65,13 +66,12 @@
 
 <a id="batch2"></a>
 
-## 🚗 第二批：装车阶段（约 $158）
+## 🚗 第二批：装车阶段（约 $155）
 
 | # | 元件 | 型号 | 数量 | 单价 | 在哪买 | 用来干嘛 |
 | :-: | --- | --- | :-: | --: | --- | --- |
 | 9 | 轮子 | Pololu Wheel 32×7 mm（一对） | 1 对 | $4.45 | [Pololu #1087](https://www.pololu.com/product/1087) | 驱动轮 |
 | 10 | 万向球 | Pololu Ball Caster 3/8" 金属球 | 1 | $2.95 | [Pololu #951](https://www.pololu.com/product/951) | 第三个支点 |
-| 10a | 电机支架 | Pololu Micro Metal Gearmotor Bracket Pair - Black<br><sub>一对，带 4 套 #2-56 螺丝螺母；32 mm 轮子不是内凹轮毂，用普通款即可</sub> | 1 对 | $2.95 | [Pololu #989](https://www.pololu.com/product/989) | 把两个电机固定在底盘上 |
 | 11 | 电池 | Gens ace 2S 7.4 V 1000 mAh 45C 锂聚合物电池 | 1 | $13.19 | [GensTattu](https://genstattu.com/gens-ace-2s-1000mah-45c-lipo-battery-pack-with-deans-plug/) | 整车供电 |
 | 12 | 充电器 | ISDT 608AC 平衡充电器 | 1 | $64.99 | [GetFPV](https://www.getfpv.com/isdt-608ac-smart-battery-charger-ac-50w-dc-200w-8a-w-detachable-power-supply.html) | 安全地给锂电池充电 |
 | 13 | 防爆袋 | 锂电池防爆袋 | 1 | 约 $10 | GetFPV / 航模店 | 充电和存放电池 |
@@ -79,7 +79,7 @@
 | 15 | 电容、开关、接头 | Panasonic / Nichicon 电解电容 470 µF、100 µF，船型开关，XT30 / Deans 接头 | 若干 | 约 $15 | DigiKey / Mouser | 稳压、总开关、接电池 |
 | 16 | 底盘 | 亚克力板 / 3D 打印 + 铜柱螺丝 | 1 | 约 $10 | 学校 makerspace / 自己做 | 把所有东西固定在一起 |
 
-第二批小计：约 **$158**
+第二批小计：约 **$155**
 
 <a id="optional"></a>
 
@@ -150,7 +150,7 @@
 | | # | 在哪买 | 买什么 |
 | :-: | :-: | --- | --- |
 | ⬜ | 1 | **Adafruit** | 麦克风、功放、喇叭、面包板、跳线、USB 线、吸锡带（+ 可选传感器） |
-| ⬜ | 2 | **Pololu** | 第一批：电机驱动、电机 ×2、编码器线 ×2<br>第二批（L3 快结束时）：轮子、万向球、电机支架、降压模块 |
+| ⬜ | 2 | **Pololu** | 第一批：电机驱动、电机 ×2、编码器线 ×2、电机支架<br>第二批（L3 快结束时）：轮子、万向球、降压模块 |
 | ⬜ | 3 | **DigiKey** | 主控板 1U-N8R8 + 天线、斜口钳、剥线钳（第二批再加电容、开关、接头、助焊剂笔） |
 | ⬜ | 4 | **Waveshare 官网** | 屏幕（从深圳发货，运费和到货时间下单时看，未核实） |
 | ⬜ | 5 | **航模店（GetFPV / GensTattu）** | 电池、充电器、防爆袋 |
