@@ -1,4 +1,4 @@
-# C build output
+# C 编译出来的东西
 *.o
 *.obj
 *.out
@@ -6,13 +6,23 @@
 a.out
 build/
 
-# STM32CubeIDE
-Debug/
-Release/
-.metadata/
-*.launch
+# ESP-IDF
+sdkconfig
+sdkconfig.old
+managed_components/
 
-# Editors / OS
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 密钥：API key 只放在 .env 里，永远不进仓库
+.env
+.env.*
+!.env.example
+
+# 编辑器 / 系统
 .vscode/
 .idea/
 .DS_Store
