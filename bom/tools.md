@@ -15,7 +15,7 @@
 | USB 数据线 | 烧录程序、看串口日志 | USB-A 转 Micro-B，能传数据的<br><sub>参考价 [Adafruit #592](https://www.adafruit.com/product/592) $2.95</sub> | 约 $3 | 1 | ⬜ 主控到货后在 Amazon 买 |
 | 万用表 | 量电压、通断、电机电流，排查硬件问题全靠它 | 已有一个<br><sub>原推荐 [Fluke 106](https://www.homedepot.com/p/341461783) $78.47</sub> | 已有 | 1 | ✅ 不用买 |
 | 斜口钳 | 剪线、剪掉多余的引脚 | [Hakko CHP-170，DigiKey 1691-1037-ND](https://www.digikey.com/en/products/result?keywords=1691-1037-ND) | $7.30 | 1 | 🟨 已下单 |
-| 剥线钳 | 剥细导线的皮 | [Jonard JIC-2030，DigiKey K604-ND](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356)<br><sub>20–30 AWG 细线，定尺孔不用调</sub> | $14.44 | 1 | ⬜ L2 接编码器线时再买，或去 MILL 借 |
+| 剥线钳 | 剥细导线的皮 | [Jonard JIC-2030，DigiKey K604-ND](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356)<br><sub>20–30 AWG 细线，定尺孔不用调</sub> | $14.44 | 1 | ⬜ 第 3 关接编码器线时再买，或去 MILL 借 |
 
 > [!TIP]
 > USB 线一定要能传数据。有些线只能充电，插上电脑认不出开发板，排查半天才发现是线的问题。主控是 Micro-USB 口，手上的 Type-C 线插不上。
