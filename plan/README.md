@@ -1,3 +1,5 @@
+<!-- plan/ — Build roadmap: six stages, L0 to L5 -->
+
 <sub>[🏠 首页](../README.md) › 🗺️ 计划</sub>
 
 <img src="img/cover.svg" alt="计划 plan/：六站路，一站一页，做完打勾" width="100%">
