@@ -1,17 +1,8 @@
 # -*- coding: utf-8 -*-
-"""首页的图：横幅、认识一下它、路线图（每一站一张）、仓库地图。输出到 assets/home/。"""
+"""首页的图：横幅、认识一下它、路线图（小车每到一处一张）、仓库地图。输出到 assets/home/。"""
 from kit import *
 from icons import *
-
-# 六个阶段：编号、名字、做完之后（两行）。plan/ 里的页面和这里一一对应。
-STAGES = [
-    ("L0", "硬件验收", "元件到齐", "面包板上全亮"),
-    ("L1", "上手", "自己点灯", "读按键 看串口"),
-    ("L2", "表情 + 电机", "屏幕做表情", "轮子转起来"),
-    ("L3", "听和说", "能录能播", "接上 AI 对话"),
-    ("L4", "语音控制 + 上车", "听指令行动", "装车满桌跑"),
-    ("L5", "完善", "唤醒词 传感器", "越来越像宠物"),
-]
+from levels import LEVELS      # 八关 + 检查站的名字，只在 levels.py 里改
 
 
 # ───────────────────────── 横幅 ─────────────────────────
@@ -52,7 +43,7 @@ def anatomy():
     b += ellipse(600, 410, 150, 12, INK, extra='opacity="0.10"')
     b += mascot(420, 70, 1.5, "happy", shadow=False)
     b += _callout(40, 50, 320, 100, "pink", lambda x, y: ic_mic(x, y, 0.85), "麦克风", "= 耳朵", "听你说话")
-    b += _callout(40, 190, 320, 100, "blue", lambda x, y: ic_screen(x, y, 0.85), "屏幕", "= 脸", "显示表情，住着看板娘小橙")
+    b += _callout(40, 190, 320, 100, "blue", lambda x, y: ic_screen(x, y, 0.85), "屏幕", "= 脸", "显示表情和动画")
     b += _callout(40, 330, 320, 100, "purple", lambda x, y: ic_wheel(x, y, 0.85), "电机 ×2", "= 腿", "前进、后退、原地转圈")
     b += _leader(360, 100, 528, 126, "pink") + _leader(360, 240, 526, 226, "blue") + _leader(360, 380, 484, 368, "purple")
     b += _callout(840, 70, 320, 100, "green", lambda x, y: ic_chip(x, y, 0.85), "ESP32-S3", "= 大脑", "巴掌大的开发板，指挥全身")
@@ -75,43 +66,58 @@ def _tag(cx, y, text, color):
             + T(cx, y + 24, text, 17, 700, deep(color), "middle"))
 
 
+def _diamond(x, y, r, fill, stroke, sw):
+    return path(f"M {x} {y - r} L {x + r} {y} L {x} {y + r} L {x - r} {y} Z", fill, stroke, sw)
+
+
+ROAD_XS = [160, 258, 356, 470, 584, 698, 812, 926, 1040]     # 九个点：第 1 关、检查站、第 2–8 关
+
+
 def roadmap(pos):
-    """pos：-1 还没出发；0–5 正在做第几站；6 全部完成。"""
-    xs = [216 + i * 160 for i in range(6)]
-    start, finish, ry = 86, 1132, 198
-    here = start if pos < 0 else finish if pos > 5 else xs[pos]
+    """pos：-1 还没出发；0–8 小车在 LEVELS 里的第几个；9 全部完成。"""
+    n = len(LEVELS)
+    start, finish, ry = 84, 1132, 198
+    here = start if pos < 0 else finish if pos >= n else ROAD_XS[pos]
     b = ""
-    b += line(60, ry, 1150, ry, "#EAD9C8", 24)
+    b += line(56, ry, 1152, ry, "#EAD9C8", 24)
     if here > start:
-        b += line(60, ry, here, ry, "#BFE8D1", 24)
-    b += line(66, ry, 1144, ry, WHITE, 3, "14 14")
+        b += line(56, ry, here, ry, "#BFE8D1", 24)
+    b += line(62, ry, 1146, ry, WHITE, 3, "14 14")
     b += ic_flag(start - 42, ry - 40, 0.62, "#FFC94D") if pos >= 0 else ""
-    b += ic_finish(finish + 34, ry - 42, 0.7) if pos <= 5 else ""
-    for i, (code, name, l1, l2) in enumerate(STAGES):
-        x = xs[i]
+    b += ic_finish(finish + 34, ry - 42, 0.7) if pos < n else ""
+    for i, lv in enumerate(LEVELS):
+        x = ROAD_XS[i]
+        stop = lv["stars"] == 0                     # 检查站画成菱形，和八关区分开
         state = "done" if i < pos else "now" if i == pos else "todo"
         if state == "done":
             b += ic_check(x, ry, 16)
-            pc, solid, ink, sub = "green", True, INK, SUB
+            pc, ink, sub = "green", INK, SUB
         elif state == "now":
-            b += circle(x, ry, 17, WHITE, mid("pink"), 7)
-            pc, solid, ink, sub = "pink", True, INK, SUB
+            b += _diamond(x, ry, 19, WHITE, mid("pink"), 7) if stop else circle(x, ry, 17, WHITE, mid("pink"), 7)
+            pc, ink, sub = "pink", INK, SUB
         else:
-            b += circle(x, ry, 15, WHITE, "#D8CCC2", 5)
-            pc, solid, ink, sub = "gray", False, SUB, "#A2958C"
-        b += pill(x, 248, code, pc, 19, 18, solid=solid)
-        b += T(x, 292, name, 20, 800, ink, "middle")
-        b += T(x, 320, l1, 16, 500, sub, "middle") + T(x, 343, l2, 16, 500, sub, "middle")
-    face = "happy" if pos < 0 else "star" if pos > 5 else "fire"
-    word = "准备出发" if pos < 0 else "全部完成！" if pos > 5 else "现在在这"
+            b += _diamond(x, ry, 16, WHITE, "#D8CCC2", 5) if stop else circle(x, ry, 15, WHITE, "#D8CCC2", 5)
+            pc, ink, sub = "gray", SUB, "#A2958C"
+        w = tw(lv["tag"], 16, 700) + 26
+        if stop:
+            b += rect(x - w / 2, 233, w, 30, 15, WHITE, mid(pc), 2.5, extra='stroke-dasharray="5 4"')
+            b += T(x, 254, lv["tag"], 16, 700, deep(pc), "middle")
+        else:
+            b += pill(x, 248, lv["tag"], pc, 16, 13, h=30, solid=state != "todo")
+        b += T(x, 292, lv["name"], 20, 800, ink, "middle")
+        b += T(x, 319, lv["l1"], 15, 500, sub, "middle") + T(x, 341, lv["l2"], 15, 500, sub, "middle")
+    at_stop = 0 <= pos < n and LEVELS[pos]["stars"] == 0
+    face = "happy" if pos < 0 else "star" if pos >= n else "glasses" if at_stop else "fire"
+    word = "准备出发" if pos < 0 else "全部完成！" if pos >= n else "现在在这"
     b += mascot(here - 60, ry - 122, 0.5, face, shadow=False, halo=14)
     b += _tag(here, 22, word, "pink")
     lx = 60
     for label, fill, stroke in (("做完了", mid("green"), INK), ("正在做", mid("pink"), INK), ("还没到", WHITE, "#D8CCC2")):
         b += circle(lx + 8, 380, 8, fill, stroke, 3) + T(lx + 24, 386, label, 16, 500, SUB)
         lx += 100
-    b += T(1140, 386, "每一站要做什么，写在 plan/ 里对应的那一页", 16, 500, "#A2958C", "end")
-    name = "还没出发" if pos < 0 else "全部完成" if pos > 5 else f"正在做 {STAGES[pos][0]} {STAGES[pos][1]}"
+    b += _diamond(lx + 8, 380, 8, WHITE, "#D8CCC2", 3) + T(lx + 24, 386, "检查站：不写代码，只验货", 16, 500, SUB)
+    b += T(1140, 386, "每一关要做什么，写在 plan/ 里对应的那一页", 16, 500, "#A2958C", "end")
+    name = "还没出发" if pos < 0 else "全部完成" if pos >= n else f"现在在{LEVELS[pos]['tag']}「{LEVELS[pos]['name']}」"
     return frame(1200, 410, b, back="paper", title=f"小车路线图：{name}")
 
 
@@ -129,7 +135,7 @@ def repo_map():
     b += T(1112, 100, "第一次来先看这里：四张图看懂小车", 19, 500, SUB, "end")
     # 第二排：动手的五步
     row = [
-        ("计划", "plan/", "一站一页，做完打勾", "pink", lambda x, y: ic_flag(x + 4, y + 2, 0.8)),
+        ("计划", "plan/", "一关一页，做完打勾", "pink", lambda x, y: ic_flag(x + 4, y + 2, 0.8)),
         ("采购", "bom/", "买什么、多少钱", "orange", lambda x, y: ic_cart(x + 1, y, 0.8)),
         ("硬件", "hardware/", "怎么接线、怎么供电", "green", lambda x, y: ic_chip(x, y, 0.8)),
         ("固件", "firmware/", "小车上的程序", "purple", lambda x, y: mini_face(x, y + 5, 25, "happy")),
@@ -169,7 +175,7 @@ def build(root):
     d = f"{root}/assets/home"
     out = [save(f"{d}/banner.svg", banner()), save(f"{d}/anatomy.svg", anatomy()), save(f"{d}/repo-map.svg", repo_map())]
     out.append(save(f"{d}/roadmap/at-start.svg", roadmap(-1)))
-    for i in range(6):
-        out.append(save(f"{d}/roadmap/at-L{i}.svg", roadmap(i)))
-    out.append(save(f"{d}/roadmap/finished.svg", roadmap(6)))
+    for i, lv in enumerate(LEVELS):
+        out.append(save(f"{d}/roadmap/at-{lv['key']}.svg", roadmap(i)))
+    out.append(save(f"{d}/roadmap/finished.svg", roadmap(len(LEVELS))))
     return out

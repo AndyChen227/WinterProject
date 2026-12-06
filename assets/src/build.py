@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
 
-GROUPS = ["fig_stickers", "fig_deco", "fig_home", "fig_docs", "fig_bom", "fig_journal", "fig_study"]
+GROUPS = ["fig_stickers", "fig_deco", "fig_home", "fig_plan", "fig_docs", "fig_bom", "fig_journal", "fig_study"]
 
 if __name__ == "__main__":
     only = sys.argv[1:]

@@ -1,3 +1,5 @@
+<!-- docs/ — Illustrated guide: how the pet car works -->
+
 <sub>[🏠 首页](../README.md) › 📖 图解</sub>
 
 <img src="img/cover.svg" alt="图解 docs/：四张图看懂这台小车" width="100%">
@@ -17,7 +19,7 @@
 
 | 看完还想知道 | 去哪里 |
 | --- | --- |
-| 🗺️ 每一站具体做什么 | [plan/](../plan) |
+| 🗺️ 每一关具体做什么 | [plan/](../plan) |
 | 🧵 线怎么接、电怎么供 | [hardware/](../hardware) |
 | 🛒 要买什么、多少钱 | [bom/](../bom) |
 
