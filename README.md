@@ -25,16 +25,16 @@
 
 ## 🚦 现在到哪了
 
-<!-- 换阶段时只改下面这一行的文件名：at-start → at-L0 → at-L1 → at-L2 → at-L3 → at-L4 → at-L5 → finished -->
-<img src="assets/home/roadmap/at-start.svg" alt="小车路线图：还没出发，等第一批元件到货" width="100%">
+<!-- 小车每往前一格，只改下面这一行的文件名：at-start → at-1 → at-checkout → at-2 → at-3 → at-4 → at-5 → at-6 → at-7 → at-8 → finished -->
+<img src="assets/home/roadmap/at-start.svg" alt="小车路线图：八关加一个检查站，现在还没出发，等主控板到货" width="100%">
 
 <div align="center">
 
 | 📍 小车 | 🛒 元件 | 📚 边学边做 |
 | :-: | :-: | :-: |
-| 准备中，元件到了就开 [L0](plan/L0-checkout.md) | 第一批已下单，[Mouser 预计 12-11 发货](bom/orders.md) | [C 入门](study/01-c-basics)，5 门里的第 1 门 |
+| 准备中，主控板和数据线一到就开[第 1 关](plan/1-light.md) | 第一批已下单，[Mouser 预计 12-11 发货](bom/orders.md) | [C 入门](study/01-c-basics)，5 门里的第 1 门 |
 
-<sub>每周日更新一次 · 每天做了什么看 [📅 打卡墙](journal/README.md#wall)</sub>
+<sub>每周日更新一次 · 八关怎么分的看 [🗺️ 计划](plan) · 每天做了什么看 [📅 打卡墙](journal/README.md#wall)</sub>
 
 </div>
 
@@ -52,7 +52,7 @@
 | :-: | :-: | :-: | :-: |
 | 待测 | 待测 | 待测 | 待拍 |
 
-<sub>做到对应的那一站再填，要测哪些写在 [plan](plan/README.md#show)。</sub>
+<sub>做到对应的那一关再填，要测哪些写在 [plan](plan/README.md#show)。</sub>
 
 </div>
 
