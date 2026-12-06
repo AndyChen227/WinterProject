@@ -1,3 +1,5 @@
+<!-- journal/ — Daily log and debugging notes -->
+
 <sub>[🏠 首页](../README.md) › 📅 每日记录</sub>
 
 <img src="img/cover.svg" alt="每日记录 journal/：每天几行，一周一页" width="100%">
@@ -31,7 +33,7 @@
 
 ```bash
 git add .
-git commit -m "day: 12-08 L0 焊好排针"
+git commit -m "Dec 8: L0 headers soldered"
 git push
 ```
 
