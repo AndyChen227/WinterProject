@@ -1,3 +1,5 @@
+<!-- WinterProject — Home page: meet the AI pet car -->
+
 <div align="center">
 
 <img src="assets/home/banner.svg" alt="AI 电子宠物小车：会聊天、会做表情、会到处跑的桌面小伙伴" width="100%">
@@ -40,16 +42,6 @@
 
 <img src="assets/home/repo-map.svg" alt="仓库地图：docs 图解，plan 计划，bom 采购，hardware 硬件，firmware 固件，server 服务，journal 记录，study 学习，assets 图库" width="100%">
 
-## 🎭 登场角色
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="assets/stickers/hi.svg" height="210" alt="小车"><br><b>小车</b><br><sub>本体的设想形象：奶白色身体、粉色腰带、猫耳朵</sub></td>
-<td align="center" width="33%"><a href="assets/characters/cora"><img src="assets/characters/cora/cora.svg" height="210" alt="屏幕看板娘 小橙 Cora"></a><br><b>小橙 Cora</b><br><sub>住在屏幕里的看板娘 · <a href="assets/characters/cora">角色设定</a></sub></td>
-<td align="center" width="33%"><a href="assets/characters/fanart"><img src="assets/characters/fanart/tsundere-railgun-by-eudetenis.jpg" height="210" alt="御坂美琴同人图 Tsundere Railgun，作者 EUDETENIS"></a><br><b>御坂美琴</b><br><sub>《<a href="https://www.deviantart.com/eudetenis/art/Tsundere-Railgun-342109631">Tsundere Railgun</a>》 · 作者 <a href="https://www.deviantart.com/eudetenis">EUDETENIS</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/3.0/">CC BY-NC-ND 3.0</a> · 原图未改动</sub></td>
-</tr>
-</table>
-
 <a id="results"></a>
 
 ## 🏆 成绩单
@@ -67,5 +59,5 @@
 <img src="assets/deco/footer.svg" alt="明天接着开" width="100%">
 
 <div align="center">
-<sub>插图都是为这个项目用代码画的，放在 <a href="assets">assets</a>。只有御坂美琴那张是 EUDETENIS 的同人作品，按 CC BY-NC-ND 3.0 原样转载，<a href="assets/characters/fanart">授权说明在这里</a>；角色版权归《某科学的超电磁炮》原作者和版权方所有。</sub>
+<sub>插图都是为这个项目用代码画的，脚本在 <a href="assets/src">assets/src</a>。</sub>
 </div>
