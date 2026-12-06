@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""图解用的图：一次对话、身体里有什么、程序怎么分工、九个模块、供电。
-输出到 docs/img/ 和 hardware/img/。"""
+"""图解用的图：一次对话、身体里有什么、程序怎么分工、九个模块、难题怎么答、供电、验货接线。
+输出到 docs/img/ 和 hardware/。"""
 from kit import *
 from icons import *
 
@@ -146,15 +146,15 @@ def software():
     b += T(800, 166, "WebSocket", 17, 800, deep("green"), "middle")
     for i, t in enumerate(("音频", "指令", "心跳")):
         b += T(800, 222 + i * 24, t, 16, 600, SUB, "middle")
-    b += T(800, 590, "计划中的结构", 15, 600, FAINT, "middle") + T(800, 610, "L4 落地", 15, 600, FAINT, "middle")
+    b += T(800, 590, "计划中的结构", 15, 600, FAINT, "middle") + T(800, 610, "第 6 关落地", 15, 600, FAINT, "middle")
     return frame(1200, 640, b, back="paper", title="程序怎么分工：小车上四个 FreeRTOS 任务用队列传消息，电脑上语音识别、大模型、语音合成，中间走 WebSocket")
 
 
 # ───────────────────────── ④ 九个模块 ─────────────────────────
-MODULES = [  # 编号, 名字, 阶段, 颜色, 列, 行
-    ("1", "环境与验收", "L0–L1", "green", 0, 1), ("2", "表情显示", "L2", "yellow", 1, 0), ("3", "运动控制", "L2", "yellow", 1, 1),
-    ("4", "音频", "L3", "blue", 1, 2), ("5", "网络通信", "L3–L4", "blue", 2, 2), ("6", "AI 大脑", "L3–L4", "blue", 3, 2),
-    ("7", "系统集成", "L4", "pink", 3, 0), ("8", "电源与车身", "L4", "pink", 2, 1), ("9", "文档展示", "全程", "purple", 4, 1),
+MODULES = [  # 编号, 名字, 主要在第几关做, 颜色, 列, 行
+    ("1", "环境与验收", "第 1 关", "green", 0, 1), ("2", "表情显示", "第 2 关", "yellow", 1, 0), ("3", "运动控制", "第 3 关", "yellow", 1, 1),
+    ("4", "音频", "第 4 关", "blue", 1, 2), ("5", "网络通信", "第 5–6 关", "blue", 2, 2), ("6", "AI 大脑", "第 5–6 关", "blue", 3, 2),
+    ("7", "系统集成", "第 6 关", "pink", 3, 0), ("8", "电源与车身", "第 7 关", "pink", 2, 1), ("9", "文档展示", "全程", "purple", 4, 1),
 ]
 
 
@@ -175,13 +175,48 @@ def modules():
         b += T(x + 64, y + 44, name, 21, 800, INK)
         b += pill(x + W - 16 - (tw(stage, 15, 700) + 24) / 2, y + 76, stage, "white", 15, 12, h=26)
     lx = 40
-    b += T(lx, 492, "颜色 = 主要在哪个阶段做：", 16, 600, SUB)
-    lx += 204
-    for label, c in (("L0–L1", "green"), ("L2", "yellow"), ("L3", "blue"), ("L4", "pink"), ("全程", "purple")):
+    b += T(lx, 492, "颜色 = 主要在第几关做：", 16, 600, SUB)
+    lx += 190
+    for label, c in (("1", "green"), ("2–3", "yellow"), ("4–5", "blue"), ("6–7", "pink"), ("全程", "purple")):
         b += rect(lx, 476, 22, 22, 7, mid(c), INK, 2.5) + T(lx + 30, 493, label, 16, 600, SUB)
         lx += 44 + tw(label, 16) + 22
     b += T(1160, 492, "箭头：先做完左边，才能做右边", 16, 500, FAINT, "end")
     return frame(1200, 520, b, back="paper", title="九个模块和它们的先后关系")
+
+
+# ───────────────────────── 难题怎么答（第 8 关的计划） ─────────────────────────
+def _ask(x, y, w, text, up=False):
+    """问题气泡。up=True 时尾巴朝左上（说话的人在它左上方）。"""
+    if not up:
+        return bubble(x, y, w, 56, text, 21, tail="bl")
+    return (path(f"M {x + 26} {y + 6} L {x + 6} {y - 18} L {x + 52} {y + 4} Z", WHITE, INK, 3)
+            + rect(x, y, w, 56, 28, WHITE, INK, 3) + rect(x + 16, y + 2, 40, 7, 0, WHITE)
+            + T(x + w / 2, y + 36, text, 21, 700, INK, "middle"))
+
+
+def smart_answers():
+    b = ""
+    b += circle(74, 190, 40, bg("blue"), INK, 3) + ic_person(74, 192, 1.0) + T(74, 256, "你", 19, 800, INK, "middle")
+    rows = [  # 中心 y, 颜色, 问题, 哪一类, 用哪个模型, 模型特点, 怎么答, 补一句, 表情
+        (112, "green", "今天开心吗？", "闲聊", "快的模型", "反应快，也便宜", "回答短", "一两句，马上开口", "happy", "开心"),
+        (268, "purple", "为什么天是蓝的？", "难题", "强的模型", "想得深，慢一点", "可以多说几句", "先说一句「让我想想」", "think", "思考"),
+    ]
+    for cy, c, q, kind, model, m_sub, how, h_sub, face, f_name in rows:
+        b += _ask(136, cy - 28, 250, q, up=cy > 190)
+        b += arrow(398, cy, 420, cy, INK, 4, 10)
+        b += rect(432, cy - 24, 84, 48, 24, mid(c), INK, 3) + T(474, cy + 8, kind, 21, 800, INK, "middle")
+        b += arrow(528, cy, 550, cy, INK, 4, 10)
+        b += card(562, cy - 44, 226, 88, c, rx=20)
+        b += circle(606, cy, 27, WHITE, INK, 3) + ic_ai(606, cy + 1, 0.62)
+        b += T(644, cy - 4, model, 21, 800, INK) + T(644, cy + 22, m_sub, 15, 500, SUB)
+        b += arrow(800, cy, 822, cy, INK, 4, 10)
+        b += card(834, cy - 44, 236, 88, "white", rx=20)
+        b += T(856, cy - 4, how, 21, 800, deep(c)) + T(856, cy + 22, h_sub, 15, 500, SUB)
+        b += mini_face(1122, cy - 6, 30, face) + T(1122, cy + 46, f_name, 15, 700, SUB, "middle")
+    b += rect(136, 340, 934, 44, 22, PAPER, FAINT, 2.5, extra='stroke-dasharray="7 7"')
+    b += T(603, 368, "谁来判断难不难、具体用哪两个模型：做到第 8 关再定，按当时的速度和价格挑", 16, 600, SUB, "middle")
+    b += T(1164, 40, "计划 · 第 8 关", 16, 700, FAINT, "end")
+    return frame(1200, 410, b, back="paper", title="难题怎么答：闲聊用快的模型、回答短；难题换强的模型、可以多说几句，并且先说一句让我想想")
 
 
 # ───────────────────────── 供电 ─────────────────────────
@@ -201,7 +236,7 @@ def power():
     return frame(1200, 380, b, back="paper", title="供电：电池直接给电机驱动，另一路降压到 5 V 给主控和功放")
 
 
-# ───────────────────────── L0 面包板接线 ─────────────────────────
+# ───────────────────────── 验货时的面包板接线 ─────────────────────────
 RED, GND_C = "#E8546B", "#5B4A42"
 
 # 模块引脚 → 开发板引脚。GPIO 号来自小智固件 main/boards/bread-compact-wifi-lcd/config.h
@@ -223,7 +258,7 @@ def _pcolor(color):
     return deep(color) if color in PAL else (RED if color == RED else INK)
 
 
-def wiring_l0():
+def wiring_checkout():
     b = ""
     BX1, BX2 = 470, 730
     b += card(BX1, 36, BX2 - BX1, 560, "green", rx=22)
@@ -258,12 +293,13 @@ def wiring_l0():
     b += T(1010, 550, "引脚号来自小智固件", 16, 700, INK, "middle") + Tm(1010, 576, "bread-compact-wifi-lcd", 15, 700, deep("green"), "middle")
     for i, (label, c) in enumerate((("电源", RED), ("地", GND_C))):
         b += line(636, 484 + i * 26, 662, 484 + i * 26, c, 5) + T(672, 490 + i * 26, label, 15, 600, SUB)
-    return frame(1200, 632, b, back="paper", title="L0 面包板接线：麦克风、功放、屏幕接到 ESP32-S3-DevKitC-1 的哪些引脚")
+    return frame(1200, 632, b, back="paper", title="验货时的面包板接线：麦克风、功放、屏幕接到 ESP32-S3-DevKitC-1 的哪些引脚")
 
 
 def build(root):
     d = f"{root}/docs/img"
     return [save(f"{d}/how-it-talks.svg", how_it_talks()), save(f"{d}/hardware.svg", hardware()),
             save(f"{d}/software.svg", software()), save(f"{d}/modules.svg", modules()),
+            save(f"{d}/smart-answers.svg", smart_answers()),
             save(f"{root}/hardware/img/power.svg", power()),
-            save(f"{root}/hardware/wiring/img/l0-breadboard.svg", wiring_l0())]
+            save(f"{root}/hardware/wiring/img/checkout-breadboard.svg", wiring_checkout())]

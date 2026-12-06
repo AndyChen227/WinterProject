@@ -206,6 +206,17 @@ def ic_sensor(cx, cy, s=1.0):
     return at(cx, cy, s, b)
 
 
+def ic_led(cx, cy, s=1.0, fill="#FF9EBB", on=True):
+    """一颗灯。on=True 时带光芒。"""
+    b = ""
+    if on:
+        b += path("M -25 -12 l -8 -4 M 25 -12 l 8 -4 M 0 -29 v -9 M -15 -24 l -5 -8 M 15 -24 l 5 -8", "none", "#FFC94D", 3.5)
+    b += (line(-6, 14, -6, 29, INK, 3) + line(6, 14, 6, 24, INK, 3)
+          + path("M -13 9 v -13 a 13 13 0 0 1 26 0 v 13 Z", fill, INK, 3) + rect(-16, 8, 32, 7, 3, "#E9E6F0", INK, 3)
+          + path("M -6 -8 q 2 -6 8 -7", "none", WHITE, 3))
+    return at(cx, cy, s, b)
+
+
 def ic_motor(cx, cy, s=1.0):
     b = (rect(-34, -4, 14, 8, 2, "#CFC6BF", INK, 2.5) + rect(-22, -15, 22, 30, 5, "#F0C25B", INK, 3)
          + rect(0, -13, 24, 26, 5, "#D9D9E3", INK, 3) + rect(24, -15, 6, 30, 2, "#3B3F58", INK, 2.5)

@@ -135,7 +135,7 @@ def art_assets():
 
 COVERS = [  # 输出路径, 标题, 文件夹, 一句话, 颜色, 小画
     ("docs/img/cover.svg", "图解", "docs/", "四张图看懂这台小车", "blue", art_docs),
-    ("plan/img/cover.svg", "计划", "plan/", "六站路，一站一页，做完打勾", "pink", art_plan),
+    ("plan/img/cover.svg", "计划", "plan/", "八关，一关一页，做完打勾", "pink", art_plan),
     ("bom/img/cover.svg", "采购清单", "bom/", "买什么、多少钱、干嘛用", "orange", art_bom),
     ("hardware/img/cover.svg", "硬件", "hardware/", "怎么接线、怎么供电", "green", art_hardware),
     ("firmware/img/cover.svg", "固件", "firmware/", "小车上的程序：C + FreeRTOS", "purple", art_firmware),
