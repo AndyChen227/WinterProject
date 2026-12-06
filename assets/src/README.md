@@ -13,8 +13,10 @@ python3 assets/src/build.py home     # 只重画某一组
 | --- | --- | --- |
 | `kit.py` | 画笔：配色、文字、卡片、箭头、小车和它的表情 | |
 | `icons.py` | 小图标：麦克风、屏幕、芯片…… | |
-| `fig_home.py` | 横幅、认识小车、路线图 ×8、仓库地图 | `assets/home/` |
-| `fig_docs.py` | 图解的四张图、供电图、L0 接线图 | `docs/img/`、`hardware/` |
+| `levels.py` | 不画图：八关的名字、小字、难度都写在这里 | |
+| `fig_home.py` | 横幅、认识小车、路线图 ×11、仓库地图 | `assets/home/` |
+| `fig_plan.py` | 八关的台阶图、每一关的卡片 ×9 | `plan/img/` |
+| `fig_docs.py` | 图解的四张图、难题怎么答、供电图、验货接线图 | `docs/img/`、`hardware/` |
 | `fig_bom.py` | 货架图 | `bom/img/` |
 | `fig_journal.py` | 每天三步 | `journal/img/` |
 | `fig_study.py` | 学习路线、笔记配图 | `study/` |
@@ -24,8 +26,9 @@ python3 assets/src/build.py home     # 只重画某一组
 
 | 常改的地方 | 在哪 |
 | --- | --- |
-| 路线图上六站的名字和小字 | `fig_home.py` 最上面的 `STAGES` |
-| L0 接线图的引脚 | `fig_docs.py` 里的 `WIRES_MIC` / `WIRES_AMP` / `WIRES_LCD` |
+| 每一关的名字、小字、难度 | `levels.py` 里的 `LEVELS`，路线图、台阶图、卡片都读它 |
+| 卡片上的零件、新知识、成果 | `fig_plan.py` 最下面的 `CARDS` |
+| 验货接线图的引脚 | `fig_docs.py` 里的 `WIRES_MIC` / `WIRES_AMP` / `WIRES_LCD` |
 | 货架上有哪些元件 | `fig_bom.py` 里的 `SHELVES` |
 | 封面上的标题和一句话 | `fig_deco.py` 里的 `COVERS` |
 | 配色 | `kit.py` 最上面的 `PAL` |
