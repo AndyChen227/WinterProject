@@ -1,3 +1,5 @@
+<!-- bom/ — Parts list: what to buy, price, and purpose -->
+
 <sub>[🏠 首页](../README.md) › 🛒 采购清单</sub>
 
 <img src="img/cover.svg" alt="采购清单 bom/：买什么、多少钱、干嘛用" width="100%">
