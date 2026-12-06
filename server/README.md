@@ -1,10 +1,12 @@
+<!-- server/ — AI service on the PC: speech, LLM, voice -->
+
 <sub>[🏠 首页](../README.md) › ☁️ 服务端</sub>
 
 <img src="img/cover.svg" alt="服务端 server/：电脑上的 AI 服务，Python" width="100%">
 
 | 📍 现在 | 🚩 什么时候开始 | 📖 整体结构 |
 | :-: | :-: | :-: |
-| 还没开始 | [L3](../plan/L3-voice.md) 写最小版本 | [③ 程序怎么分工](../docs/3-software.md) |
+| 还没开始 | [第 5 关](../plan/5-chat.md)写最小版本 | [③ 程序怎么分工](../docs/3-software.md) |
 
 ## 🔄 它做的事
 
@@ -13,7 +15,7 @@
 
 ## 📁 打算长这样
 
-<sub>L3 开始写时可以再调。</sub>
+<sub>第 5 关开始写时可以再调。</sub>
 
 ```
 server/

@@ -1,3 +1,5 @@
+<!-- journal/ — Daily log and debugging notes -->
+
 <sub>[🏠 首页](../README.md) › 📅 每日记录</sub>
 
 <img src="img/cover.svg" alt="每日记录 journal/：每天几行，一周一页" width="100%">
@@ -10,7 +12,7 @@
 
 | 今天做了什么 | 放哪里 | 顺手更新 |
 | --- | --- | --- |
-| 🐱 写了小车的程序 | [`firmware/`](../firmware) 或 [`server/`](../server) | [`plan/`](../plan) 当前那一站打勾 |
+| 🐱 写了小车的程序 | [`firmware/`](../firmware) 或 [`server/`](../server) | [`plan/`](../plan) 当前那一关打勾 |
 | 🧵 接了线、改了引脚 | [`hardware/wiring/`](../hardware/wiring) | |
 | 🛒 下了单、到了货 | [`bom/orders.md`](../bom/orders.md) | |
 | 🐛 踩了个值得记的坑 | [`pitfalls/`](pitfalls) 新开一篇 | 那里的索引表加一行 |
@@ -31,7 +33,7 @@
 
 ```bash
 git add .
-git commit -m "day: 12-08 L0 焊好排针"
+git commit -m "Daily log: Dec 8, soldered mic headers"
 git push
 ```
 

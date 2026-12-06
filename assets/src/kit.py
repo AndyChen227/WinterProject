@@ -316,13 +316,14 @@ def mascot(x, y, s=1.0, face="happy", rot=0, shadow=True, cls="", halo=0, pivot=
     return o
 
 
-def mini_face(cx, cy, r, face="happy"):
-    """只画一张圆脸（屏幕），做小图标用。"""
+def mini_face(cx, cy, r, face="happy", blink=False):
+    """只画一张圆脸（屏幕），做小图标用。blink=True 时会眨眼（图要开 animate）。"""
     s = r / 66.0
     o = f'<g transform="translate({cx - 120 * s:.1f} {cy - 96 * s:.1f}) scale({s:.3f})">'
     o += path("M58 62 L64 8 L104 36 Z", CREAM, INK, 4.5) + path("M182 62 L176 8 L136 36 Z", CREAM, INK, 4.5)
     o += path("M68 50 L71 22 L92 37 Z", "#FF9EBB", None) + path("M172 50 L169 22 L148 37 Z", "#FF9EBB", None)
-    o += circle(120, 96, 66, CREAM, INK, 4.5) + circle(120, 96, 54, SCREEN) + FACES[face]()
+    o += circle(120, 96, 66, CREAM, INK, 4.5) + circle(120, 96, 54, SCREEN)
+    o += f'<g class="face">{FACES[face]()}</g>' if blink else FACES[face]()
     return o + "</g>"
 
 

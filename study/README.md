@@ -1,3 +1,5 @@
+<!-- study/ — Supporting course notes and LeetCode practice -->
+
 <sub>[🏠 首页](../README.md) › 📚 学习</sub>
 
 <img src="img/cover.svg" alt="学习 study/：辅助，课程笔记和刷题" width="100%">

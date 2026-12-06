@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 632" width="1200" height="632" role="img"><title>L0 面包板接线：麦克风、功放、屏幕接到 ESP32-S3-DevKitC-1 的哪些引脚</title><defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 632" width="1200" height="632" role="img"><title>验货时的面包板接线：麦克风、功放、屏幕接到 ESP32-S3-DevKitC-1 的哪些引脚</title><defs>
 <linearGradient id="gsoft" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1F5"/><stop offset="1" stop-color="#EAF6FF"/></linearGradient>
 <linearGradient id="gwarm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF6E8"/><stop offset="1" stop-color="#FFEFF4"/></linearGradient>
 <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#EFE2D6"/></pattern>

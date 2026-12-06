@@ -73,7 +73,7 @@
 | 喇叭 | ✅ 不用 | 线头是 JST PH 2 针插头，和功放的螺丝端子对不上：剪掉插头、剥线后拧进端子即可 |
 | 屏幕 | 🔥 要 | 排针是散装的，焊上才能插面包板 |
 | 电机驱动 | 🔥 要 | 焊附带的 1×16 排针 |
-| 电机 + 编码器 | 🔥 要 | 编码器线一头是插头，另一头是 28 AWG 散线，要焊到排针上才能插面包板。电机电源也走这根线：红 M1、黑 M2，所以 L2 架空转电机就要用到它 |
+| 电机 + 编码器 | 🔥 要 | 编码器线一头是插头，另一头是 28 AWG 散线，要焊到排针上才能插面包板。电机电源也走这根线：红 M1、黑 M2，所以第 3 关让电机空转就要用到它 |
 | 5 V 降压 | 🔥 要 | 焊附带的 5 针排针，或者直接焊输入 / 输出线 |
 | 电池 | 🔥 要 | 电池是 Deans（T 型）插头，要把对应的公头焊到电源线上 |
 | 电容、开关、接头 | 🔥 要 | 装车时焊到电源线上 |
@@ -81,4 +81,4 @@
 
 <img src="../assets/deco/divider.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="tools.md">← 🧰 工具</a> &nbsp;·&nbsp; <a href="README.md">🛒 采购清单</a> &nbsp;·&nbsp; <a href="../plan/L0-checkout.md">🗺️ L0 硬件验收 →</a></sub></p>
+<p align="center"><sub><a href="tools.md">← 🧰 工具</a> &nbsp;·&nbsp; <a href="README.md">🛒 采购清单</a> &nbsp;·&nbsp; <a href="../plan/1.5-checkout.md">🗺️ 检查站 · 验货 →</a></sub></p>
