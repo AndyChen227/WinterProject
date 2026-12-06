@@ -1,34 +1,27 @@
-<sub>[🏠 首页](../../../README.md) › [🛠️ 项目](../../README.md) › [🐱 AI 电子宠物小车](../README.md) › 🔌 硬件</sub>
+<sub>[🏠 首页](../README.md) › 🔌 硬件</sub>
 
-<img src="../media/art/mascot-star.svg" width="90" align="right">
+<img src="img/cover.svg" alt="硬件 hardware/：怎么接线、怎么供电" width="100%">
 
-# 🔌 hardware · 硬件
+| | 这里放什么 | 在哪 | 哪一站开始用 |
+| :-: | --- | --- | :-: |
+| 🧵 | 接线图、引脚分配表 | [`wiring/`](wiring) | L0 |
+| 🚙 | 底盘和车身的图纸、照片 | `chassis/` | L4 <sub>到时再建</sub> |
+| 🟩 | 自己画的电源 / 主板 PCB | `pcb/` | L5 <sub>到时再建</sub> |
 
-> 买什么、怎么接线、怎么供电。
+<sub>要买哪些元件 → [🛒 采购清单](../bom) ｜ 每个元件是干嘛的 → [② 身体里有什么](../docs/2-hardware.md)</sub>
 
-| | 内容 | 位置 |
-| :-: | --- | --- |
-| 🛒 | 元件清单（买什么、哪里买、多少钱） | [BOM.md](BOM.md) |
-| 🧵 | 接线图、引脚分配表 | [wiring/](wiring) |
-| 🟩 | 自己画的 PCB（后期） | [pcb/](pcb) |
+<a id="power"></a>
 
-## 🔋 供电方式
+## 🔋 供电
 
-```mermaid
-flowchart LR
-    B["🔋 2S 锂电池"] --> M["TB6612 电机驱动（VM）"] --> W["🛞 电机 ×2"]
-    B --> D["Pololu 降压模块<br>变成 5 V"] --> E["🧠 ESP32"]
-    D --> A["🔊 功放"]
-    style B fill:#FFF0C2,stroke:#A8740A,color:#7A5406
-    style M fill:#FFF1F5,stroke:#C2456E,color:#5B4A42
-    style W fill:#FFF1F5,stroke:#C2456E,color:#5B4A42
-    style D fill:#EAF6FF,stroke:#3A7BD5,color:#5B4A42
-    style E fill:#EAF6FF,stroke:#3A7BD5,color:#5B4A42
-    style A fill:#EAF6FF,stroke:#3A7BD5,color:#5B4A42
-```
+<img src="img/power.svg" alt="供电：电池直接给电机驱动，另一路降压到 5 V 给主控和功放" width="100%">
 
-2S 锂电池直接给电机驱动（TB6612 的 VM），再经 Pololu 降压模块变成 5 V 给 ESP32 和功放，两路分开，避免电机启动时拉低电压导致主控重启。电机是 6 V 的，软件里限制 PWM 占空比来保护它。桌面调试阶段主控用 USB 供电，电机单独接电池。
+| | 为什么 |
+| --- | --- |
+| **两路分开** | 电机启动的一瞬间很吃电。分开以后，它不会把电压拉低、害主控重启 |
+| **电机是 6 V 的** | 电池有 7.4 V，所以在软件里限制 PWM 占空比来保护电机 |
+| **桌面调试阶段** | 主控用 USB 供电，电机单独接电池 |
 
----
+<img src="../assets/deco/divider.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🐱 项目首页</a> &nbsp;·&nbsp; <a href="BOM.md">🛒 元件清单 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="wiring">🧵 接线和引脚 →</a></sub></p>

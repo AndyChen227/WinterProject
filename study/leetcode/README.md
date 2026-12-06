@@ -1,6 +1,4 @@
-<sub>[🏠 首页](../README.md) › 🧩 刷题</sub>
-
-<img src="../projects/ai-pet-car/media/art/mascot-think.svg" width="90" align="right">
+<sub>[🏠 首页](../../README.md) › [📚 学习](../README.md) › 🧩 刷题</sub>
 
 # 🧩 LeetCode（C 语言）
 
@@ -45,6 +43,6 @@
 
 </details>
 
----
+<img src="../../assets/deco/divider.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../courses">← 📚 课程</a> &nbsp;·&nbsp; <a href="../README.md">🏠 首页</a> &nbsp;·&nbsp; <a href="../projects/ai-pet-car">🐱 项目 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 📚 学习</a> &nbsp;·&nbsp; <a href="../../README.md">🏠 首页</a></sub></p>

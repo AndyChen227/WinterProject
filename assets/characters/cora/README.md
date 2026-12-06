@@ -1,4 +1,4 @@
-<sub>[🏠 首页](../../../../../README.md) › [🛠️ 项目](../../../../README.md) › [🐱 AI 电子宠物小车](../../../README.md) › [🎬 照片和视频](../../README.md) › 🍊 小橙 Cora</sub>
+<sub>[🏠 首页](../../../README.md) › [🎨 图库](../../README.md) › 🍊 小橙 Cora</sub>
 
 <img src="cora.svg" width="160" align="right">
 
@@ -22,4 +22,4 @@
 
 ---
 
-<p align="center"><sub><a href="../../README.md">← 🎬 照片和视频</a> &nbsp;·&nbsp; <a href="../../../README.md">🐱 项目首页</a></sub></p>
+<p align="center"><sub><a href="../../README.md">← 🎨 图库</a> &nbsp;·&nbsp; <a href="../../../README.md">🏠 首页</a></sub></p>

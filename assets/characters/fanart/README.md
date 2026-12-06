@@ -1,4 +1,4 @@
-<sub>[🏠 首页](../../../../../README.md) › [🛠️ 项目](../../../../README.md) › [🐱 AI 电子宠物小车](../../../README.md) › [🎬 照片和视频](../../README.md) › ⚡ 同人图</sub>
+<sub>[🏠 首页](../../../README.md) › [🎨 图库](../../README.md) › ⚡ 同人图</sub>
 
 # ⚡ 同人图 · 别人画的御坂美琴
 
@@ -6,7 +6,7 @@
 
 | 图 | 作品 | 作者 | 协议 | 用在哪 |
 | :-: | --- | --- | --- | --- |
-| <img src="tsundere-railgun-by-eudetenis.jpg" width="90"> | [Tsundere Railgun](https://www.deviantart.com/eudetenis/art/Tsundere-Railgun-342109631)<br><sub>2012-12-09 发布，彩铅手绘</sub> | [EUDETENIS](https://www.deviantart.com/eudetenis) | [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/) | [首页](../../../../../README.md) |
+| <img src="tsundere-railgun-by-eudetenis.jpg" width="90"> | [Tsundere Railgun](https://www.deviantart.com/eudetenis/art/Tsundere-Railgun-342109631)<br><sub>2012-12-09 发布，彩铅手绘</sub> | [EUDETENIS](https://www.deviantart.com/eudetenis) | [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/) | [首页](../../../README.md) |
 
 ## 📜 这个协议允许什么
 
@@ -27,4 +27,4 @@
 
 ---
 
-<p align="center"><sub><a href="../../README.md">← 🎬 照片和视频</a> &nbsp;·&nbsp; <a href="../../../../../README.md">🏠 首页</a></sub></p>
+<p align="center"><sub><a href="../../README.md">← 🎨 图库</a> &nbsp;·&nbsp; <a href="../../../README.md">🏠 首页</a></sub></p>

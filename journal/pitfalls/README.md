@@ -1,29 +1,29 @@
-<sub>[🏠 首页](../../../../README.md) › [🛠️ 项目](../../../README.md) › [🐱 AI 电子宠物小车](../../README.md) › 🐛 调试记录</sub>
+<sub>[🏠 首页](../../README.md) › [📅 每日记录](../README.md) › 🐛 踩坑记录</sub>
 
-<img src="../../media/art/mascot-sleepy.svg" width="90" align="right">
+<img src="img/cover.svg" alt="踩坑记录 journal/pitfalls/：一个问题一篇" width="100%">
 
-# 🐛 devlog · 调试记录
+<img src="../../assets/stickers/oops.svg" alt="翻车了" width="130" align="right">
 
-> 一个问题一篇，把踩过的坑变成以后能讲的故事。
+> 把踩过的坑变成以后能讲的故事。每日记录里只写一句「卡在哪」，值得展开的才来这里开一篇。
 
 | 📄 文件名 | ✍️ 怎么开始 |
 | --- | --- |
-| `YYYY-MM-DD-问题简述.md` | 复制 [`TEMPLATE.md`](TEMPLATE.md)，写完在下面的表里加一行 |
+| `年-月-日-问题简述.md`<br><sub>例如 <code>2027-01-05-screen-dark.md</code></sub> | 复制 [`TEMPLATE.md`](TEMPLATE.md)，写完在下面的表里加一行 |
 
 ## ✍️ 每篇写三件事
 
 | | 写什么 | 具体是 |
 | :-: | --- | --- |
-| 😵 | **1. 现象** | 看到了什么 |
-| 🔍 | **2. 定位** | 怎么一步步找到原因的 |
-| 🛠️ | **3. 解决** | 怎么改好的，以后怎么避免 |
+| 😵 | **现象** | 看到了什么 |
+| 🔍 | **定位** | 怎么一步步找到原因的 |
+| 🛠️ | **解决** | 怎么改好的，以后怎么避免 |
 
 ## 📒 记录
 
-| 日期 | 问题 | 板块 | 记录 |
+| 日期 | 问题 | 模块 | 记录 |
 | :-: | --- | --- | :-: |
 | | <sub>还没有记录，遇到第一个问题后在这里加一行</sub> | | |
 
----
+<img src="../../assets/deco/divider.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../PLAN.md">← 📝 开发计划</a> &nbsp;·&nbsp; <a href="../../README.md">🐱 项目首页</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 📅 每日记录</a> &nbsp;·&nbsp; <a href="../../README.md">🏠 首页</a></sub></p>
