@@ -52,7 +52,7 @@ def anatomy():
     b += ellipse(600, 410, 150, 12, INK, extra='opacity="0.10"')
     b += mascot(420, 70, 1.5, "happy", shadow=False)
     b += _callout(40, 50, 320, 100, "pink", lambda x, y: ic_mic(x, y, 0.85), "麦克风", "= 耳朵", "听你说话")
-    b += _callout(40, 190, 320, 100, "blue", lambda x, y: ic_screen(x, y, 0.85), "屏幕", "= 脸", "显示表情，住着看板娘小橙")
+    b += _callout(40, 190, 320, 100, "blue", lambda x, y: ic_screen(x, y, 0.85), "屏幕", "= 脸", "显示表情和动画")
     b += _callout(40, 330, 320, 100, "purple", lambda x, y: ic_wheel(x, y, 0.85), "电机 ×2", "= 腿", "前进、后退、原地转圈")
     b += _leader(360, 100, 528, 126, "pink") + _leader(360, 240, 526, 226, "blue") + _leader(360, 380, 484, 368, "purple")
     b += _callout(840, 70, 320, 100, "green", lambda x, y: ic_chip(x, y, 0.85), "ESP32-S3", "= 大脑", "巴掌大的开发板，指挥全身")
