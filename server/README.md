@@ -1,29 +1,35 @@
-<sub>[🏠 首页](../../../README.md) › [🛠️ 项目](../../README.md) › [🐱 AI 电子宠物小车](../README.md) › ☁️ 电脑上的 AI 服务</sub>
+<sub>[🏠 首页](../README.md) › ☁️ 服务端</sub>
 
-<img src="../media/art/mascot-think.svg" width="90" align="right">
+<img src="img/cover.svg" alt="服务端 server/：电脑上的 AI 服务，Python" width="100%">
 
-# ☁️ server · 电脑上的 AI 服务
-
-> 一个 Python 小服务：听懂小车传来的话，把回答和动作指令发回去。
-
-| 📍 状态 | 📝 对应的开发计划 |
-| :-: | --- |
-| 还没开始 | [板块 6 · AI 大脑（服务端）](../docs/PLAN.md#m6) |
+| 📍 现在 | 🚩 什么时候开始 | 📖 整体结构 |
+| :-: | :-: | :-: |
+| 还没开始 | [L3](../plan/L3-voice.md) 写最小版本 | [③ 程序怎么分工](../docs/3-software.md) |
 
 ## 🔄 它做的事
 
-```mermaid
-flowchart LR
-    A["🎤 小车传来的语音"] --> B["语音识别"] --> C["大模型<br>DeepSeek / Claude"] --> D["语音合成"] --> E["🐱 回答和动作指令<br>发回小车"]
-    style A fill:#FFF1F5,stroke:#C2456E,color:#5B4A42
-    style E fill:#FFF1F5,stroke:#C2456E,color:#5B4A42
-    style B fill:#EAF6FF,stroke:#3A7BD5,color:#5B4A42
-    style C fill:#EAF6FF,stroke:#3A7BD5,color:#5B4A42
-    style D fill:#EAF6FF,stroke:#3A7BD5,color:#5B4A42
+| 🎤 小车传来的语音 | → | 📝 语音识别 | → | 🧠 大模型<br><sub>DeepSeek / Claude</sub> | → | 🔊 语音合成<br><sub>edge-tts</sub> | → | 🐱 回答和动作指令<br>发回小车 |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+
+## 📁 打算长这样
+
+<sub>L3 开始写时可以再调。</sub>
+
+```
+server/
+├── requirements.txt    # 要装的 Python 包
+├── .env.example        # API key 的模板
+├── main.py             # WebSocket 入口
+└── pipeline/
+    ├── asr.py          # 语音识别
+    ├── llm.py          # 大模型 + 宠物人设
+    ├── tts.py          # 语音合成
+    └── tools.py        # move / spin / set_emotion
 ```
 
-收到小车传来的语音 → 语音识别 → 大模型（DeepSeek / Claude）→ 语音合成，把回答和动作指令发回小车。
+> [!WARNING]
+> **API key 不进仓库**。真正的 key 写在 `server/.env` 里，这个文件名已经加进 `.gitignore`；仓库里只放不含 key 的 `.env.example`。
 
----
+<img src="../assets/deco/divider.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../firmware">← 💾 小车上的程序</a> &nbsp;·&nbsp; <a href="../README.md">🐱 项目首页</a></sub></p>
+<p align="center"><sub><a href="../firmware">← 💾 固件</a> &nbsp;·&nbsp; <a href="../README.md">🏠 首页</a></sub></p>

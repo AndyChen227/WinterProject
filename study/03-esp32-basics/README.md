@@ -1,6 +1,4 @@
-<sub>[🏠 首页](../../README.md) › [📚 课程](../README.md) › 03 · ESP32 入门</sub>
-
-<img src="../../projects/ai-pet-car/media/art/mascot-star.svg" width="90" align="right">
+<sub>[🏠 首页](../../README.md) › [📚 学习](../README.md) › 03 · ESP32 入门</sub>
 
 # 🔌 03 · ESP32 入门
 
@@ -8,7 +6,7 @@
 
 | 🗓️ 时间 | 🔧 硬件 | 🧰 工具 | 🎯 完成标准 |
 | --- | --- | --- | --- |
-| 寒假第 1–3 周 | ESP32-S3-DevKitC-1-N16R8<br><sub>购买见 [元件清单](../../projects/ai-pet-car/hardware/BOM.md)</sub> | ESP-IDF<br><sub>官方框架，VS Code 插件安装</sub> | 屏幕能显示表情<br>电机能前进后退转圈<br>按键可以切换 |
+| 寒假第 1–3 周 | ESP32-S3-DevKitC-1-N16R8<br><sub>购买见 [元件清单](../../bom/README.md)</sub> | ESP-IDF<br><sub>官方框架，VS Code 插件安装</sub> | 屏幕能显示表情<br>电机能前进后退转圈<br>按键可以切换 |
 
 > [!TIP]
 > **为什么不是 STM32**：宠物小车要连 Wi-Fi 跑大模型对话，ESP32-S3 自带 Wi-Fi，内存也够跑音频和屏幕。中断、定时器、I2C/SPI 这些概念在两种芯片上是通用的，面试问 STM32 时你也能讲。
@@ -19,7 +17,7 @@
 | :-: | --- | :-: | :-: | :-: | :-: |
 | | <sub>还没有笔记，学完第一个知识点后在这里加一行</sub> | | | | |
 
-<sub>✍️ 新笔记从 [笔记模板](../NOTE_TEMPLATE.md) 复制，写完在这张表里加一行。完整流程见 [课程总览](../README.md#flow)。</sub>
+<sub>✍️ 新笔记从 [笔记模板](../NOTE_TEMPLATE.md) 复制，写完在这张表里加一行。完整流程见 [学习首页](../README.md#flow)。</sub>
 
 ## 🧠 知识点
 
@@ -52,4 +50,4 @@
 
 ---
 
-<p align="center"><sub><a href="../02-c-advanced">← 📗 02 · C 进阶</a> &nbsp;·&nbsp; <a href="../README.md">📚 课程总览</a> &nbsp;·&nbsp; <a href="../04-freertos">⚙️ 04 · FreeRTOS →</a></sub></p>
+<p align="center"><sub><a href="../02-c-advanced">← 📗 02 · C 进阶</a> &nbsp;·&nbsp; <a href="../README.md">📚 学习</a> &nbsp;·&nbsp; <a href="../04-freertos">⚙️ 04 · FreeRTOS →</a></sub></p>

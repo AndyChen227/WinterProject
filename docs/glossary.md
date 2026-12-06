@@ -1,12 +1,12 @@
-<sub>[🏠 首页](README.md) › 📖 术语表</sub>
+<sub>[🏠 首页](../README.md) › [📖 图解](README.md) › 📖 术语表</sub>
 
-<img src="projects/ai-pet-car/media/art/mascot-think.svg" width="90" align="right">
+<img src="../assets/stickers/think.svg" alt="想一想" width="120" align="right">
 
 # 📖 术语表
 
 > 文档里出现的缩写和名词，每个用一句话说个大概。
 
-读计划和清单时遇到不认识的词，先来这里查。这里只求“大概知道是什么”，真正学到的时候，以自己写的课程笔记为准。
+读计划和清单时遇到不认识的词，先来这里查。这里只求「大概知道是什么」，真正学到的时候，以自己写的[课程笔记](../study)为准。
 
 [学习与仓库](#learn) · [芯片与开发环境](#chip) · [外设与接口](#periph) · [RTOS](#rtos) · [屏幕](#screen) · [音频](#audio) · [电机与电源](#motor) · [网络与 AI](#net) · [动手做硬件](#make)
 
@@ -22,7 +22,7 @@
 | **LeetCode** | 在线刷算法题的网站，面试常从里面出题 |
 | **README** | 每个文件夹的“首页”说明文件，GitHub 会把它显示在文件列表下面 |
 | **commit / push** | Git 的两步：commit 是在本地存下一个版本，push 是把它传到 GitHub |
-| **devlog** | 开发日志，这里专指小车的调试记录 |
+| **journal / pitfalls** | 每日记录 / 踩坑记录：前者每天几行，后者一个问题写一篇 |
 
 <a id="chip"></a>
 
@@ -158,6 +158,6 @@
 | **万用表** | 量电压、电流和通断的工具 |
 | **MILL** | UW 的学生创客空间（makerspace），有焊台可以用 |
 
----
+<img src="../assets/deco/divider.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="courses">📚 课程</a> &nbsp;·&nbsp; <a href="leetcode">🧩 刷题</a> &nbsp;·&nbsp; <a href="projects/ai-pet-car">🐱 项目</a></sub></p>
+<p align="center"><sub><a href="README.md">← 📖 图解</a> &nbsp;·&nbsp; <a href="../README.md">🏠 首页</a> &nbsp;·&nbsp; <a href="../plan">🗺️ 计划</a> &nbsp;·&nbsp; <a href="../bom">🛒 采购</a></sub></p>

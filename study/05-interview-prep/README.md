@@ -1,6 +1,4 @@
-<sub>[🏠 首页](../../README.md) › [📚 课程](../README.md) › 05 · 面试准备</sub>
-
-<img src="../../projects/ai-pet-car/media/art/mascot-love.svg" width="90" align="right">
+<sub>[🏠 首页](../../README.md) › [📚 学习](../README.md) › 05 · 面试准备</sub>
 
 # 💼 05 · 面试准备
 
@@ -51,4 +49,4 @@
 
 ---
 
-<p align="center"><sub><a href="../04-freertos">← ⚙️ 04 · FreeRTOS</a> &nbsp;·&nbsp; <a href="../README.md">📚 课程总览</a></sub></p>
+<p align="center"><sub><a href="../04-freertos">← ⚙️ 04 · FreeRTOS</a> &nbsp;·&nbsp; <a href="../README.md">📚 学习</a></sub></p>

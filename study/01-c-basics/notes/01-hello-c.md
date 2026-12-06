@@ -1,4 +1,4 @@
-<sub>[🏠 首页](../../../README.md) › [📚 课程](../../README.md) › [📘 01 · C 入门](../README.md) › 笔记</sub>
+<sub>[🏠 首页](../../../README.md) › [📚 学习](../../README.md) › [📘 01 · C 入门](../README.md) › 笔记</sub>
 
 # 01 · Hello, C：写、编译、运行
 
@@ -6,6 +6,8 @@
 
 > [!NOTE]
 > **一句话**：C 代码电脑看不懂，要先用编译器翻译成机器码才能运行，所以每次都是 **写 → 保存 → `make` → 运行**。
+
+<img src="img/01-write-compile-run.svg" alt="写 → 编译 → 运行：hello.c 经过 make 变成程序 hello，再用 ./hello 运行" width="100%">
 
 ## 🧠 要点
 

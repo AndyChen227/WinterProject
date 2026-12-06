@@ -1,6 +1,4 @@
-<sub>[🏠 首页](../../README.md) › [📚 课程](../README.md) › 02 · C 进阶</sub>
-
-<img src="../../projects/ai-pet-car/media/art/mascot-think.svg" width="90" align="right">
+<sub>[🏠 首页](../../README.md) › [📚 学习](../README.md) › 02 · C 进阶</sub>
 
 # 📗 02 · C 进阶
 
@@ -16,7 +14,7 @@
 | :-: | --- | :-: | :-: | :-: | :-: |
 | | <sub>还没有笔记，学完第一个知识点后在这里加一行</sub> | | | | |
 
-<sub>✍️ 新笔记从 [笔记模板](../NOTE_TEMPLATE.md) 复制，写完在这张表里加一行。完整流程见 [课程总览](../README.md#flow)。</sub>
+<sub>✍️ 新笔记从 [笔记模板](../NOTE_TEMPLATE.md) 复制，写完在这张表里加一行。完整流程见 [学习首页](../README.md#flow)。</sub>
 
 ## 🧠 知识点
 
@@ -59,4 +57,4 @@
 
 ---
 
-<p align="center"><sub><a href="../01-c-basics">← 📘 01 · C 入门</a> &nbsp;·&nbsp; <a href="../README.md">📚 课程总览</a> &nbsp;·&nbsp; <a href="../03-esp32-basics">🔌 03 · ESP32 入门 →</a></sub></p>
+<p align="center"><sub><a href="../01-c-basics">← 📘 01 · C 入门</a> &nbsp;·&nbsp; <a href="../README.md">📚 学习</a> &nbsp;·&nbsp; <a href="../03-esp32-basics">🔌 03 · ESP32 入门 →</a></sub></p>
