@@ -1,3 +1,5 @@
+<!-- firmware/ — Code that runs on the car (C + FreeRTOS) -->
+
 <sub>[🏠 首页](../README.md) › 💾 固件</sub>
 
 <img src="img/cover.svg" alt="固件 firmware/：小车上的程序，C + FreeRTOS" width="100%">
