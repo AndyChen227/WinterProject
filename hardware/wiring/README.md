@@ -4,9 +4,9 @@
 
 > 哪根线接哪个脚，都记在这一页。线一改，这里跟着改。
 
-## L0：照小智固件接
+## 🔍 验货时：照小智固件接
 
-<img src="img/l0-breadboard.svg" alt="L0 面包板接线：麦克风、功放、屏幕接到 ESP32-S3-DevKitC-1 的哪些引脚" width="100%">
+<img src="img/checkout-breadboard.svg" alt="验货时的面包板接线：麦克风、功放、屏幕接到 ESP32-S3-DevKitC-1 的哪些引脚" width="100%">
 
 | 模块 | 模块上的脚 | 接到开发板 | 备注 |
 | --- | :-: | :-: | --- |
@@ -28,12 +28,12 @@
 | | `SCK` | `GPIO21` | |
 | | `MOSI` | `GPIO47` | |
 | | `CS` | `GPIO41` | |
-| | `RST` | `GPIO45` | 启动配置脚，见 [L0 的坑](../../plan/L0-checkout.md#pitfalls) |
+| | `RST` | `GPIO45` | 启动配置脚，见[验货的坑](../../plan/1.5-checkout.md#pitfalls) |
 | | `D/C` | `GPIO40` | |
 | | `BL` | `GPIO42` | 背光 |
 | | `MISO` `SDCS` `3Vo` | 不接 | 读 SD 卡才用 |
 
-<sub>GPIO 号来自小智固件 <code>bread-compact-wifi-lcd</code> 的默认配置，来源和版本写在 <a href="../../plan/L0-checkout.md">L0</a> 那一页最下面。</sub>
+<sub>GPIO 号来自小智固件 <code>bread-compact-wifi-lcd</code> 的默认配置，来源和版本写在<a href="../../plan/1.5-checkout.md">验货</a>那一页最下面。</sub>
 
 ## 🚧 挑引脚时绕开这些
 
@@ -45,21 +45,21 @@
 
 ## 📌 我们自己的引脚分配表
 
-<sub>L1 的任务。L0 先照小智的接；之后加上电机、编码器、电池检测，再把这张表定下来。</sub>
+<sub>验货时先照小智的接；之后哪一关用到新的引脚，就在这里填上。</sub>
 
 | 功能 | 信号 | GPIO | 备注 |
 | --- | --- | :-: | --- |
-| 🎤 麦克风 | BCLK / DOUT / LRCL | 5 / 6 / 4 | 沿用 L0 |
-| 🔊 功放 | DIN / BCLK / LRC | 7 / 15 / 16 | 沿用 L0 |
-| 🖥️ 屏幕 | SCK / MOSI / CS / RST / D/C / BL | 21 / 47 / 41 / 45 / 40 / 42 | 沿用 L0 |
-| 🛞 电机驱动 | PWMA / AIN1 / AIN2 | 待定 | 左电机 |
+| 🎤 麦克风 | BCLK / DOUT / LRCL | 5 / 6 / 4 | 沿用验货时的 |
+| 🔊 功放 | DIN / BCLK / LRC | 7 / 15 / 16 | 沿用验货时的 |
+| 🖥️ 屏幕 | SCK / MOSI / CS / RST / D/C / BL | 21 / 47 / 41 / 45 / 40 / 42 | 沿用验货时的 |
+| 🛞 电机驱动 | PWMA / AIN1 / AIN2 | 待定 | 左电机，第 3 关定 |
 | | PWMB / BIN1 / BIN2 | 待定 | 右电机 |
 | | STBY | 待定 | |
-| 🧮 编码器 | 左 A / B，右 A / B | 待定 | L5 才用 |
-| 🔋 电池电压 | ADC | 待定 | L4 |
+| 🧮 编码器 | 左 A / B，右 A / B | 待定 | 第 8 关才用 |
+| 🔋 电池电压 | ADC | 待定 | 第 7 关 |
 | 🔘 按键 | 按住说话 | 待定 | 可以先用板上的 BOOT 键（GPIO0） |
 | 💡 板载灯 | RGB | 38 | v1.1 的板子；老版 v1.0 是 48 |
 
 <img src="../../assets/deco/divider.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🔌 硬件</a> &nbsp;·&nbsp; <a href="../../plan/L0-checkout.md">🗺️ L0 硬件验收</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🔌 硬件</a> &nbsp;·&nbsp; <a href="../../plan/1.5-checkout.md">🗺️ 检查站 · 验货</a></sub></p>
