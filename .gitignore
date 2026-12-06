@@ -1,3 +1,5 @@
+# Files git should never upload: build output, caches, API keys
+
 # C 编译出来的东西
 *.o
 *.obj
