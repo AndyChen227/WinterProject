@@ -1,3 +1,5 @@
+<!-- hardware/ — Wiring diagrams, pin map, and power design -->
+
 <sub>[🏠 首页](../README.md) › 🔌 硬件</sub>
 
 <img src="img/cover.svg" alt="硬件 hardware/：怎么接线、怎么供电" width="100%">
