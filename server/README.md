@@ -1,3 +1,5 @@
+<!-- server/ — AI service on the PC: speech, LLM, voice -->
+
 <sub>[🏠 首页](../README.md) › ☁️ 服务端</sub>
 
 <img src="img/cover.svg" alt="服务端 server/：电脑上的 AI 服务，Python" width="100%">
