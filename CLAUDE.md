@@ -4,14 +4,15 @@
 
 ## 中英双语
 
-给外国老师看，所以每份文档旁边有一份英文镜像。**中文是正本，Chan 只读只改中文；英文由 Claude 翻译和同步。**
+给外国老师看，所以**默认显示英文**，每份文档旁边有一份中文版。**中文是正本，Chan 只读只改中文；英文由 Claude 翻译和同步。**
 
 | 规矩 | 怎么做 |
 | --- | --- |
-| 文件名 | `foo.md` 旁边放 `foo.en.md`；图是 `xxx.svg` 旁边 `xxx.en.svg`（`build.py` 自动画两遍） |
-| 切换按钮 | 每页最上面（第一行注释下面）一行 `<p align="right">`，中文页放 `assets/deco/lang-zh.svg` 链到 `.en.md`，英文页放 `lang-en.svg` 链回中文 |
-| 英文页里的链接 | 指向英文页（`README.en.md`、`1-light.en.md`）和英文图（`.en.svg`）；没有英文版的文件（代码、模板）照旧 |
-| 同步 | 改中文的同一次提交里，把对应的 `.en.md` 一起改掉，内容一一对应，不多不少 |
+| 文件名 | 英文是 `foo.md`（GitHub 打开文件夹默认显示它），中文是旁边的 `foo.zh.md`。图反过来：中文 `xxx.svg`，英文 `xxx.en.svg`（`build.py` 自动画两遍） |
+| 下文说的文件 | 下面提到的 `README.md`、`bom/orders.md` 这类文件名，Chan 要看要改的是同名的 `.zh.md`，英文 `.md` 跟着同步 |
+| 切换按钮 | 每页最上面（第一行注释下面）一行 `<p align="right">`，英文页放 `assets/deco/lang-en.svg` 链到 `.zh.md`，中文页放 `lang-zh.svg` 链回英文 |
+| 链接 | 中文页里的链接指向中文页（`README.zh.md`、`1-light.zh.md`，文件夹也写到 `README.zh.md`）和中文图；英文页指向英文页和 `.en.svg`；代码、模板照旧 |
+| 同步 | 改中文的同一次提交里，把对应的英文 `.md` 一起改掉，内容一一对应，不多不少 |
 | 不翻的 | 这份 `CLAUDE.md`、`TEMPLATE.md` / `NOTE_TEMPLATE.md` 这些模板、代码 |
 | 固定译名 | 关 = Level，检查站 · 验货 = Checkpoint · Parts Check，模块 = module，八关名字见 `assets/src/en.py` 里的「第 N 关 · …」 |
 
@@ -35,9 +36,9 @@
 用户说「同步一下」「记一下今天」时，按这三步做完：
 
 1. **放好**：产出放进上表对应的文件夹。照片放 `journal/年-月/img/`，文件名 `月-日-说明.jpg`。
-2. **记一格**：在 `journal/年-月/周一_周日.md` 里加当天那一段（没有这周的文件就复制 `journal/TEMPLATE.md`；文件夹看周一在哪个月）。只写做了什么、卡在哪、明天干嘛，每条一行。然后在 `journal/README.md` 的打卡墙里填当天那一格。
+2. **记一格**：在 `journal/年-月/周一_周日.zh.md` 里加当天那一段（没有这周的文件就复制 `journal/TEMPLATE.md`；文件夹看周一在哪个月）。只写做了什么、卡在哪、明天干嘛，每条一行。然后在 `journal/README.md` 的打卡墙里填当天那一格。
 3. **顺手更新**：`plan/` 当前那一关的清单打勾；买了东西改 `bom/orders.md`；接线变了改 `hardware/wiring/README.md`；值得展开的坑在 `journal/pitfalls/` 新开一篇并在它的索引表加一行。
-4. **英文跟上**：上面改到的每个中文文件，对应的 `.en.md` 同步改（新的一周文件也要新建英文版）。
+4. **英文跟上**：上面改到的每个中文文件，对应的英文 `.md` 同步改（新的一周文件也要新建英文版）。
 
 每周日再多做：写当周的「周日小结」，更新首页「现在到哪了」下面那张小表，更新 `study/README.md` 的进度表。
 
@@ -45,7 +46,7 @@
 
 | 状态 | 只在这里改 |
 | --- | --- |
-| 小车现在在哪一关 | 首页 `README.md` 里路线图的文件名（`at-start` → `at-1` → `at-checkout` → `at-2` … `at-8` → `finished`）；`README.en.md` 里同一行跟着改（`.en.svg`） |
+| 小车现在在哪一关 | 首页 `README.md` 里路线图的文件名（`at-start` → `at-1` → `at-checkout` → `at-2` … `at-8` → `finished`）；中文 `README.zh.md` 和英文 `README.md` 两处一起改（英文用 `.en.svg`） |
 | 每一关做了哪些 | `plan/` 里那一关页面上的勾 |
 | 每一关叫什么、有多难 | 图上的字在 `assets/src/levels.py`，表里的字在 `plan/README.md`，改名字两处一起改 |
 | 下单、到货、花了多少 | `bom/orders.md` |

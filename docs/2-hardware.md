@@ -1,32 +1,32 @@
-<p align="right"><a href="2-hardware.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="2-hardware.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<sub>[🏠 首页](../README.md) › [📖 图解](README.md) › ② 身体里有什么</sub>
+<sub>[🏠 Home](../README.md) › [📖 Guide](README.md) › ② What's inside</sub>
 
-# ② 身体里有什么
+# ② What's inside
 
-<img src="img/hardware.svg" alt="身体里有什么：ESP32-S3 主控连着麦克风、功放和喇叭、屏幕、电机，用 Wi-Fi 连电脑，电池供电" width="100%">
+<img src="img/hardware.en.svg" alt="What's inside: the ESP32-S3 main board connects to the microphone, amp and speaker, screen, and motors, talks to the computer over Wi-Fi, and runs on a battery" width="100%">
 
-| | 元件 | 型号 | 怎么连到主控 | 在小车上干什么 |
+| | Part | Model | Connects to main board via | What it does on the car |
 | :-: | --- | --- | :-: | --- |
-| 🧠 | 主控板 | ESP32-S3-DevKitC-1-N16R8 | | 指挥全身：听、说、显示、控制轮子 |
-| 🎤 | 麦克风 | ICS-43434 | I2S | 听你说话 |
-| 🔊 | 功放 + 喇叭 | MAX98357A + 3 W 4 Ω 喇叭 | I2S | 把回答说出来 |
-| 🖥️ | 屏幕 | 2.0 寸 320×240 IPS（ST7789） | SPI | 显示表情和动画 |
-| 🛞 | 电机驱动 + 电机 ×2 | TB6612FNG + 50:1 减速电机（带编码器） | PWM<br><sub>编码器走 PCNT</sub> | 前进、后退、转圈 |
-| 🔋 | 电池 + 降压 | 2S 锂电 7.4 V + Pololu D24V50F5 | | 让它离开电线 |
-| ✨ | 可选传感器 | LSM6DSOX · VL53L0X · 触摸模块 | I2C | 被拿起来、有障碍、摸头 |
+| 🧠 | Main board | ESP32-S3-DevKitC-1-N16R8 | | Runs the whole body: listening, talking, display, wheels |
+| 🎤 | Microphone | ICS-43434 | I2S | Hears you talk |
+| 🔊 | Amp + speaker | MAX98357A + 3 W 4 Ω speaker | I2S | Speaks the reply |
+| 🖥️ | Screen | 2.0" 320×240 IPS (ST7789) | SPI | Shows faces and animations |
+| 🛞 | Motor driver + motors ×2 | TB6612FNG + 50:1 gear motors (with encoders) | PWM<br><sub>Encoders use PCNT</sub> | Forward, backward, spinning |
+| 🔋 | Battery + buck converter | 2S lithium battery 7.4 V + Pololu D24V50F5 | | Lets it go cordless |
+| ✨ | Optional sensors | LSM6DSOX · VL53L0X · touch module | I2C | Being picked up, obstacles, head pats |
 
-<sub>价格和购买链接在 [🛒 采购清单](../bom)，线具体接哪个脚在 [🧵 接线](../hardware/wiring)。</sub>
+<sub>Prices and purchase links are in the [🛒 parts list](../bom/README.md); exactly which pin each wire goes to is in [🧵 Wiring](../hardware/wiring/README.md).</sub>
 
-## 🤔 为什么这么选
+## 🤔 Why these choices
 
-| 选了什么 | 原因 |
+| Choice | Reason |
 | --- | --- |
-| ESP32-S3，不是 STM32 | 要连 Wi-Fi 跟大模型对话，它自带 Wi-Fi，内存也够跑音频和屏幕 |
-| 2.0 寸小屏 | 更轻，不把车身顶高；小智固件有现成选项，新手好上手 |
-| 电池分两路供电 | 电机启动时不会把电压拉低、害主控重启（[供电图](../hardware/README.md#power)） |
-| 先在面包板上全部跑通，再装车 | 做成的开源项目都是这个顺序 |
+| ESP32-S3, not STM32 | It needs Wi-Fi to talk to the LLM; this chip has Wi-Fi built in and enough memory for audio and the screen |
+| Small 2.0" screen | Lighter and doesn't make the car top-heavy; the Xiaozhi firmware has a ready-made option for it, so it's beginner-friendly |
+| Battery feeds two separate power rails | Motors starting up won't drag the voltage down and reboot the main board ([power diagram](../hardware/README.md#power)) |
+| Get everything working on a breadboard first, then build the car | That's the order every successful open-source build follows |
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="1-conversation.md">← ① 一次对话</a> &nbsp;·&nbsp; <a href="README.md">📖 图解</a> &nbsp;·&nbsp; <a href="3-software.md">③ 程序怎么分工 →</a></sub></p>
+<p align="center"><sub><a href="1-conversation.md">← ① One conversation</a> &nbsp;·&nbsp; <a href="README.md">📖 Guide</a> &nbsp;·&nbsp; <a href="3-software.md">③ How the software is split up →</a></sub></p>
