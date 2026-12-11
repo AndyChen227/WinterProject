@@ -1,65 +1,65 @@
 <!-- WinterProject — Home page: meet the AI pet car -->
 
-<p align="right"><a href="README.en.md"><img src="assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="README.zh.md"><img src="assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
 <div align="center">
 
-<img src="assets/home/banner.svg" alt="AI 电子宠物小车：会聊天、会做表情、会到处跑的桌面小伙伴" width="100%">
+<img src="assets/home/banner.en.svg" alt="AI Pet Car: a desktop buddy that chats, makes faces, and runs around" width="100%">
 
-**你跟它说话，它用声音回答你，屏幕上的表情跟着变；你说「转个圈」，它就真的转。**<br>
-<sub>ESP32-S3 · C + FreeRTOS · 大模型对话 ｜ 从零做起，全过程都记在这个仓库里</sub>
+**You talk to it, it answers out loud, and the face on its screen changes with the mood. Say "spin around," and it actually spins.**<br>
+<sub>ESP32-S3 · C + FreeRTOS · large language model (LLM) chat ｜ Built from scratch, with the whole journey recorded in this repo</sub>
 
-[📖 图解](docs) &nbsp;·&nbsp; [🗺️ 计划](plan) &nbsp;·&nbsp; [🛒 采购](bom) &nbsp;·&nbsp; [🔌 硬件](hardware) &nbsp;·&nbsp; [📅 每日记录](journal) &nbsp;·&nbsp; [📚 学习](study)
+[📖 Guide](docs/README.md) &nbsp;·&nbsp; [🗺️ Roadmap](plan/README.md) &nbsp;·&nbsp; [🛒 Parts](bom/README.md) &nbsp;·&nbsp; [🔌 Hardware](hardware/README.md) &nbsp;·&nbsp; [📅 Journal](journal/README.md) &nbsp;·&nbsp; [📚 Study](study/README.md)
 
 </div>
 
-## 👀 认识一下它
+## 👀 Meet the car
 
-<img src="assets/home/anatomy.svg" alt="认识小车：麦克风是耳朵，屏幕是脸，喇叭是嘴巴，电机是腿，电池是肚子，ESP32-S3 是大脑，真正思考的部分在电脑上的大模型" width="100%">
+<img src="assets/home/anatomy.en.svg" alt="Meet the car: the microphone is its ears, the screen is its face, the speaker is its mouth, the motors are its legs, the battery is its belly, and the ESP32-S3 is its brain; the real thinking happens in an LLM on the computer" width="100%">
 
-## 💬 它怎么听懂你
+## 💬 How it understands you
 
-<img src="docs/img/how-it-talks.svg" alt="一次对话：你说话，小车录音发给电脑，电脑识别、思考、合成，小车开口、换表情、动起来" width="100%">
+<img src="docs/img/how-it-talks.en.svg" alt="One conversation: you speak, the car records and sends it to the computer, the computer recognizes, thinks, and synthesizes speech, then the car talks, changes its face, and moves" width="100%">
 
-<sub>还想看硬件怎么连、程序怎么分工 → [📖 图解](docs)。整体思路参考开源项目「小智 AI」，代码全部自己写。</sub>
+<sub>Want to see how the hardware connects and how the software is split up? → [📖 Guide](docs/README.md). The overall design is inspired by the open-source project Xiaozhi AI (xiaozhi-esp32); all the code is my own.</sub>
 
 <a id="now"></a>
 
-## 🚦 现在到哪了
+## 🚦 Where it's at
 
-<!-- 小车每往前一格，只改下面这一行的文件名：at-start → at-1 → at-checkout → at-2 → at-3 → at-4 → at-5 → at-6 → at-7 → at-8 → finished -->
-<img src="assets/home/roadmap/at-start.svg" alt="小车路线图：八关加一个检查站，现在还没出发，等主控板到货" width="100%">
+<!-- Each time the car moves forward one step, change only the file name on the line below: at-start → at-1 → at-checkout → at-2 → at-3 → at-4 → at-5 → at-6 → at-7 → at-8 → finished -->
+<img src="assets/home/roadmap/at-start.en.svg" alt="The car's roadmap: eight levels plus one checkpoint; it hasn't set off yet and is waiting for the main board to arrive" width="100%">
 
 <div align="center">
 
-| 📍 小车 | 🛒 元件 | 📚 边学边做 |
+| 📍 The car | 🛒 Parts | 📚 Learning by doing |
 | :-: | :-: | :-: |
-| 准备中，主控板和数据线一到就开[第 1 关](plan/1-light.md) | 第一批已下单，[Mouser 预计 12-11 发货](bom/orders.md) | [C 入门](study/01-c-basics)，5 门里的第 1 门 |
+| Getting ready; [Level 1](plan/1-light.md) starts as soon as the main board and USB cable arrive | First batch ordered, [Mouser expects to ship 12-11](bom/orders.md) | [C Basics](study/01-c-basics/README.md), course 1 of 5 |
 
-<sub>每周日更新一次 · 八关怎么分的看 [🗺️ 计划](plan) · 每天做了什么看 [📅 打卡墙](journal/README.md#wall)</sub>
+<sub>Updated every Sunday · How the eight levels are split: [🗺️ Roadmap](plan/README.md) · What I did each day: [📅 streak wall](journal/README.md#wall)</sub>
 
 </div>
 
-## 🧭 仓库地图
+## 🧭 Repo map
 
-<img src="assets/home/repo-map.svg" alt="仓库地图：docs 图解，plan 计划，bom 采购，hardware 硬件，firmware 固件，server 服务，journal 记录，study 学习，assets 图库" width="100%">
+<img src="assets/home/repo-map.en.svg" alt="Repo map: docs is the Guide, plan is the Roadmap, bom is Parts, hardware is Hardware, firmware is Firmware, server is the AI Service, journal is the Journal, study is Study, assets is Artwork" width="100%">
 
 <a id="results"></a>
 
-## 🏆 成绩单
+## 🏆 Scorecard
 
 <div align="center">
 
-| ⏱️ 说话到开始回复 | 🎮 支持的动作 | 🔋 续航 | 🎬 演示视频 |
+| ⏱️ From speaking to first reply | 🎮 Supported moves | 🔋 Battery life | 🎬 Demo video |
 | :-: | :-: | :-: | :-: |
-| 待测 | 待测 | 待测 | 待拍 |
+| TBD | TBD | TBD | TBD |
 
-<sub>做到对应的那一关再填，要测哪些写在 [plan](plan/README.md#show)。</sub>
+<sub>Filled in once the matching level is done; what to measure is listed in [plan](plan/README.md#show).</sub>
 
 </div>
 
-<img src="assets/deco/footer.svg" alt="明天接着开" width="100%">
+<img src="assets/deco/footer.en.svg" alt="Back at it tomorrow" width="100%">
 
 <div align="center">
-<sub>插图都是为这个项目用代码画的，脚本在 <a href="assets/src">assets/src</a>。</sub>
+<sub>All illustrations were drawn in code for this project; the scripts are in <a href="assets/src/README.md">assets/src</a>.</sub>
 </div>
