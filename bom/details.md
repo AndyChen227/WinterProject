@@ -1,86 +1,86 @@
-<p align="right"><a href="details.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="details.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<sub>[🏠 首页](../README.md) › [🛒 采购清单](README.md) › 📝 细节</sub>
+<sub>[🏠 Home](../README.md) › [🛒 Parts](README.md) › 📝 Details</sub>
 
-# 📝 细节：要查的时候再看
+# 📝 Details: read when you need them
 
-> 清单那一页只说「买什么、多少钱、干嘛用」。型号的细枝末节、踩过的缺货坑、到货后要做的事，都收在这里。
+> The main parts page only covers "what to buy, what it costs, what it's for." The fine print on models, the out-of-stock traps I hit, and what to do when things arrive all live here.
 
-[下单前注意](#notice) · [为什么屏幕换成 2.0 寸](#screen) · [型号小字](#fine) · [到货后哪些要焊](#solder)
+[Before you order](#notice) · [Why the screen changed to 2.0"](#screen) · [Model fine print](#fine) · [What needs soldering on arrival](#solder)
 
 <a id="notice"></a>
 
-## ⚠️ 下单前注意
+## ⚠️ Before you order
 
-| | 注意什么 | 怎么办 |
+| | Watch out for | What to do |
 | :-: | --- | --- |
-| 🎤 | 麦克风 ICS-43434 **已被 Adafruit 标为停产**，目前还有库存 | 买不到就换 Adafruit SPH0645（#3421），接线和用法基本一样 |
-| 🧠 | 主控认准 `ESP32-S3-DevKitC-1-N16R8` | **别买成 N16R8V**（1.8 V 的 WROOM-2 版本），也别买第三方杂牌板 |
-| 🔌 | 这块主控是 **Micro-USB** 口 | 要一根能传数据的 Micro-USB 线 |
-| 🔋 | 电池这款默认是 Deans（T 型）接头 | 买对应的公头，或者换成 XT30 版本，和「电容、开关、接头」那一项保持一致 |
-| 🧯 | 锂电池安全 | 只用平衡充电器充，充的时候放防爆袋里、有人看着；鼓包的电池不要再用 |
+| 🎤 | The ICS-43434 mic is **marked discontinued by Adafruit**, though still in stock for now | If it's gone, switch to the Adafruit SPH0645 (#3421) — wiring and usage are basically the same |
+| 🧠 | Make sure the main board is exactly `ESP32-S3-DevKitC-1-N16R8` | **Don't get the N16R8V** (the 1.8 V WROOM-2 version), and don't get off-brand third-party boards |
+| 🔌 | This main board has a **Micro-USB** port | You need a Micro-USB cable that supports data |
+| 🔋 | This battery comes with a Deans (T-style) connector by default | Buy the matching male plug, or switch to the XT30 version — keep it consistent with the "capacitors, switch, connectors" item |
+| 🧯 | LiPo safety | Charge only with a balance charger, inside the safe bag, and never unattended; stop using any battery that swells |
 
 <details>
-<summary>🧠 <b>主控为什么是 N16R8，还有哪些备选</b></summary>
+<summary>🧠 <b>Why the N16R8 main board, and what the backups are</b></summary>
 
-- 原定的 N8R8 已停产，外接天线的 1U-N8R8 在 DigiKey 缺货到 2027-02。
-- N16R8 是乐鑫官方新款：3.3 V、板载天线、16 MB Flash + 8 MB PSRAM。2026-12-04 Mouser 现货 0，在途 91 块预计 12-10，所以是预订。
-- 备选一：Waveshare `ESP32-S3-DEV-KIT-N16R8-M`（$10.99，和 DevKitC-1 引脚兼容、USB-C，但只能从深圳发，运费贵）。
-- 备选二：Adafruit Metro ESP32-S3 #5500（$24.95，有现货，但不能直接插面包板，小智要自己改引脚配置）。
+- The originally planned N8R8 is discontinued, and the external-antenna 1U-N8R8 is out of stock at DigiKey until 2027-02.
+- The N16R8 is Espressif's newer official board: 3.3 V, onboard antenna, 16 MB Flash + 8 MB PSRAM. On 2026-12-04 Mouser had 0 in stock with 91 incoming, expected 12-10, so it's a backorder.
+- Backup 1: Waveshare `ESP32-S3-DEV-KIT-N16R8-M` ($10.99, pin-compatible with the DevKitC-1, USB-C, but only ships from Shenzhen, so shipping is expensive).
+- Backup 2: Adafruit Metro ESP32-S3 #5500 ($24.95, in stock, but it can't plug straight into a breadboard, and I'd have to change Xiaozhi's pin config myself).
 
 </details>
 
 <a id="screen"></a>
 
-## 🖥️ 为什么屏幕换成 2.0 寸
+## 🖥️ Why the screen changed to 2.0"
 
-<sub>2026-12-04 改的。原定 Waveshare 3.5" 触摸屏（ST7796S）。</sub>
+<sub>Changed on 2026-12-04. The original plan was a Waveshare 3.5" touchscreen (ST7796S).</sub>
 
-| 原因 | 说明 |
+| Reason | Details |
 | --- | --- |
-| 更轻 | 小车重心放在移动上，屏幕只要放一个角色的大头照和表情；小屏不把车身顶高 |
-| 省运费 | 原来那块只能从深圳发，运费 $35 以上；Adafruit 美国本土发货，当时有现货 |
-| 好上手 | 小智固件有现成选项 `ST7789 240*320`（还是默认值），ESP-IDF 和 LVGL 也都有 ST7789 驱动 |
-| 好看 | IPS 屏，侧面看颜色不发白 |
-| 代价 | 不带触摸。想要「摸摸头」就用可选清单里的电容触摸模块，贴在车壳上 |
+| Lighter | The car is mainly about moving; the screen only needs to show one character's portrait and expressions. A small screen doesn't make the body tall |
+| Cheaper shipping | The old one only ships from Shenzhen, $35+ shipping; Adafruit ships within the US and had stock at the time |
+| Easier to start | Xiaozhi AI firmware has a ready-made `ST7789 240*320` option (it's even the default), and ESP-IDF and LVGL both have ST7789 drivers |
+| Looks good | IPS panel, so colors don't wash out when viewed from the side |
+| Trade-off | No touch. For "head pats," use the capacitive touch module from the optional list, stuck on the car's shell |
 
-<sub>对比过的同类小屏（都是 Adafruit、小智都有现成选项）：1.54" 240×240 #3787、1.69" 280×240 圆角 #5206、1.28" 圆屏 GC9A01 #6178。</sub>
+<sub>Similar small screens I compared (all Adafruit, all with ready-made Xiaozhi options): 1.54" 240×240 #3787, 1.69" 280×240 rounded #5206, 1.28" round GC9A01 #6178.</sub>
 
 <a id="fine"></a>
 
-## 🔎 型号小字
+## 🔎 Model fine print
 
-| 元件 | 小字 |
+| Part | Fine print |
 | --- | --- |
-| 主控板 | 模组 WROOM-1-N16R8；Mouser 货号 356-ESP32S3DKC1N16R8 |
-| 屏幕 | Adafruit #4311，驱动 ST7789，SPI；59.2 × 35.5 × 3.7 mm，13.5 g；Mouser 货号 485-4311 |
-| 电机 | Pololu #5160：50:1 Micro Metal Gearmotor HP 6V，12 CPR 编码器（后接口） |
-| 编码器线 | Pololu #4763，一头是插头，另一头是散线 |
-| 电机支架 | Pololu #989，黑色一对，带 4 套 #2-56 螺丝螺母；32 mm 轮子不是内凹轮毂，用普通款即可 |
-| 电池 | Gens ace 2S 7.4 V 1000 mAh 45C 锂聚合物电池 |
-| 跳线 | Adafruit #758；官网缺货，同款走 DigiKey 1528-1154-ND |
-| 剥线钳 | 原定的 Klein 11057 在 DigiKey 已涨到 $31.45，所以换成 Jonard |
+| Main board | Module WROOM-1-N16R8; Mouser part no. 356-ESP32S3DKC1N16R8 |
+| Screen | Adafruit #4311, ST7789 driver, SPI; 59.2 × 35.5 × 3.7 mm, 13.5 g; Mouser part no. 485-4311 |
+| Motor | Pololu #5160: 50:1 Micro Metal Gearmotor HP 6V, 12 CPR encoder (back connector) |
+| Encoder cable | Pololu #4763, connector on one end, loose wires on the other |
+| Motor bracket | Pololu #989, black pair, with 4 sets of #2-56 screws and nuts; the 32 mm wheels don't have recessed hubs, so the standard version works |
+| Battery | Gens ace 2S 7.4 V 1000 mAh 45C LiPo battery |
+| Jumper wires | Adafruit #758; out of stock on Adafruit's site, same part via DigiKey 1528-1154-ND |
+| Wire strippers | The originally planned Klein 11057 went up to $31.45 at DigiKey, so I switched to Jonard |
 
 <a id="solder"></a>
 
-## 🪛 到货后哪些要焊
+## 🪛 What needs soldering on arrival
 
-<sub>大部分小模块到货时排针是散装的，焊上才能插面包板。</sub>
+<sub>Most small modules ship with loose pin headers; they need soldering before they'll plug into a breadboard.</sub>
 
-| 元件 | 要焊吗 | 说明 |
+| Part | Solder? | Notes |
 | --- | :-: | --- |
-| 主控板 | ✅ 一般不用 | 乐鑫官方开发板通常出厂已焊好排针（产品页没写明，到货确认一下） |
-| 麦克风 | 🔥 要 | 焊排针（Adafruit 页面没写是否附排针，到货确认） |
-| 功放 | 🔥 要 | 焊附带的排针；喇叭接口是已焊好的螺丝接线端子 |
-| 喇叭 | ✅ 不用 | 线头是 JST PH 2 针插头，和功放的螺丝端子对不上：剪掉插头、剥线后拧进端子即可 |
-| 屏幕 | 🔥 要 | 排针是散装的，焊上才能插面包板 |
-| 电机驱动 | 🔥 要 | 焊附带的 1×16 排针 |
-| 电机 + 编码器 | 🔥 要 | 编码器线一头是插头，另一头是 28 AWG 散线，要焊到排针上才能插面包板。电机电源也走这根线：红 M1、黑 M2，所以第 3 关让电机空转就要用到它 |
-| 5 V 降压 | 🔥 要 | 焊附带的 5 针排针，或者直接焊输入 / 输出线 |
-| 电池 | 🔥 要 | 电池是 Deans（T 型）插头，要把对应的公头焊到电源线上 |
-| 电容、开关、接头 | 🔥 要 | 装车时焊到电源线上 |
-| 陀螺仪（可选） | ✅ 不用 | 用 STEMMA QT 线免焊连接（线要另买，约 $1） |
+| Main board | ✅ Usually not | Espressif's official dev boards usually come with headers already soldered (the product page doesn't say; check on arrival) |
+| Microphone | 🔥 Yes | Solder pin headers (Adafruit's page doesn't say whether headers are included; check on arrival) |
+| Amplifier | 🔥 Yes | Solder the included headers; the speaker output is a pre-soldered screw terminal |
+| Speaker | ✅ No | The leads end in a JST PH 2-pin plug, which doesn't fit the amp's screw terminal: cut off the plug, strip the wires, and screw them in |
+| Screen | 🔥 Yes | Headers are loose; solder them on to use the breadboard |
+| Motor driver | 🔥 Yes | Solder the included 1×16 header |
+| Motor + encoder | 🔥 Yes | The encoder cable has a connector on one end and loose 28 AWG wires on the other; solder those to headers to use the breadboard. Motor power also runs through this cable (red M1, black M2), so you need it even just to spin the motors in Level 3 |
+| 5 V regulator | 🔥 Yes | Solder the included 5-pin header, or solder input / output wires directly |
+| Battery | 🔥 Yes | The battery has a Deans (T-style) plug; solder the matching male plug onto the power leads |
+| Capacitors, switch, connectors | 🔥 Yes | Soldered onto the power leads when building the car |
+| IMU (optional) | ✅ No | Solder-free via a STEMMA QT cable (sold separately, ~$1) |
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="tools.md">← 🧰 工具</a> &nbsp;·&nbsp; <a href="README.md">🛒 采购清单</a> &nbsp;·&nbsp; <a href="../plan/1.5-checkout.md">🗺️ 检查站 · 验货 →</a></sub></p>
+<p align="center"><sub><a href="tools.md">← 🧰 Tools</a> &nbsp;·&nbsp; <a href="README.md">🛒 Parts</a> &nbsp;·&nbsp; <a href="../plan/1.5-checkout.md">🗺️ Checkpoint · Parts Check →</a></sub></p>
