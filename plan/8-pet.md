@@ -1,62 +1,62 @@
-<p align="right"><a href="8-pet.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="8-pet.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<sub>[🏠 首页](../README.md) › [🗺️ 计划](README.md) › 第 8 关</sub>
+<sub>[🏠 Home](../README.md) › [🗺️ Roadmap](README.md) › Level 8</sub>
 
-# 第 8 关 · 像宠物（挑着做）
+# Level 8 · Be a Pet (pick and choose)
 
-<img src="../assets/home/roadmap/at-8.svg" alt="路线图：现在在第 8 关「像宠物」" width="100%">
+<img src="../assets/home/roadmap/at-8.en.svg" alt="Roadmap: currently at Level 8, Be a Pet" width="100%">
 
-> 🎯 **做完之后**：它越来越像一只宠物，不像一台遥控车。这一关没有「全做完」，挑喜欢的做。
+> 🎯 **When it's done**: it feels more and more like a pet and less like a remote-control car. This level has no "all done"; pick the items you like.
 
-<img src="img/level-8.svg" alt="第 8 关：用到可选的陀螺仪、测距、触摸传感器；没有必做题，喜欢哪条做哪条；做完喊名字就醒，摸头有反应，没人理它会自己发呆" width="100%">
+<img src="img/level-8.en.svg" alt="Level 8: uses the optional gyroscope, distance and touch sensors; nothing is required, do whichever items you like; when done, it wakes when you call its name, reacts to head pats, and zones out on its own when ignored" width="100%">
 
-| ⭐ 难度 | 📚 先学会 | 🧩 模块 |
+| ⭐ Difficulty | 📚 Learn first | 🧩 Module |
 | :-: | --- | --- |
-| ★★★&nbsp;起 | 做哪条，学哪条：编码器计数（PCNT）、PID、唤醒词、画 PCB | 九个模块都会碰到 |
+| ★★★&nbsp;+ | Learn whatever the item needs: encoder counting (PCNT), PID, wake words, PCB design | Touches all nine modules |
 
-<sub>要用的元件 → [✨ 可选传感器](../bom/README.md#optional)，还有电机上自带的编码器</sub>
+<sub>Parts needed → [✨ Optional sensors](../bom/README.md#optional), plus the encoders built into the motors</sub>
 
-## ✅ 清单
+## ✅ Checklist
 
-<sub>做哪条，勾哪条。</sub>
+<sub>Check off whichever items I do.</sub>
 
-**😊 更像活的**
+**😊 More alive**
 
-- [ ] 角色形象和更多动画，存在 Flash 里（形象到时从网上找素材，放 `assets/characters/`，记下来源和授权）
-- [ ] 本地宠物行为：没人理它时会发呆、眨眼、偶尔动一下，断网也有反应
-- [ ] 传感器反应：被拿起来（IMU）、前面有障碍（测距）、摸头（触摸）
+- [ ] Character art and more animations, stored in Flash (find artwork online when the time comes, put it in `assets/characters/`, and note the source and license)
+- [ ] Local pet behavior: when ignored it zones out, blinks, moves a little now and then, and still reacts with no network
+- [ ] Sensor reactions: being picked up (IMU), obstacle ahead (distance), head pat (touch)
 
-**🎤 聊得更顺**
+**🎤 Smoother conversation**
 
-- [ ] 离线唤醒词（ESP-SR WakeNet）
-- [ ] 流式识别和流式合成，边说边回，降延迟
-- [ ] Opus 编解码，减少传输量
-- [ ] 短期记忆：记得刚才聊过什么
+- [ ] Offline wake word (ESP-SR WakeNet)
+- [ ] Streaming recognition and streaming synthesis, replying while listening, to cut latency
+- [ ] Opus codec to reduce data sent
+- [ ] Short-term memory: remembers what was just talked about
 
 <a id="hard"></a>
 
-**🧠 难题也答得好**
+**🧠 Good answers to hard questions too**
 
-- [ ] 难题答长一点：闲聊保持短；遇到难题可以多说几句，开口前先说一句「让我想想」
-- [ ] 快慢两个模型：闲聊用快的，难题换强的
+- [ ] Longer answers for hard questions: keep small talk short; for hard questions it can say more, starting with "let me think"
+- [ ] Fast and slow models: a fast one for small talk, a stronger one for hard questions
 
-<img src="../docs/img/smart-answers.svg" alt="难题怎么答：闲聊用快的模型、回答短；难题换强的模型、可以多说几句，并且先说一句让我想想" width="100%">
+<img src="../docs/img/smart-answers.en.svg" alt="How hard questions get answered: small talk uses the fast model with short answers; hard questions switch to the stronger model, can say more, and start with let me think" width="100%">
 
-**🛞 走得更准**
+**🛞 More precise driving**
 
-- [ ] 读编码器测转速，PID 闭环，让两个轮子同速、转一圈就是 360°
+- [ ] Read the encoders to measure speed, closed-loop PID, so both wheels run at the same speed and one spin is exactly 360°
 
-**🔧 更好用**
+**🔧 Easier to use**
 
-- [ ] （可选）手机配网，不用把 Wi-Fi 密码写死在代码里
-- [ ] 把电源和接线做成自己的 PCB，替掉面包板
+- [ ] (Optional) Wi-Fi setup from a phone, so the Wi-Fi password isn't hard-coded
+- [ ] Turn the power and wiring into my own PCB, replacing the breadboard
 
-## 🪜 详细步骤
+## 🪜 Step-by-step
 
-_做哪一条，就在这里补哪一条。_
+_Whichever item I take on, I'll fill in its steps here._
 
-<img src="../assets/stickers/done.svg" alt="搞定啦" width="130" align="right">
+<img src="../assets/stickers/done.en.svg" alt="All done!" width="130" align="right">
 
-<img src="../assets/deco/divider-tracks.svg" alt="" width="100%">
+<img src="../assets/deco/divider-tracks.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="7-drive.md">← 第 7 关 · 下地跑</a> &nbsp;·&nbsp; <a href="README.md">🗺️ 计划</a> &nbsp;·&nbsp; <a href="../README.md">🏠 首页</a></sub></p>
+<p align="center"><sub><a href="7-drive.md">← Level 7 · Hit the Road</a> &nbsp;·&nbsp; <a href="README.md">🗺️ Roadmap</a> &nbsp;·&nbsp; <a href="../README.md">🏠 Home</a></sub></p>
