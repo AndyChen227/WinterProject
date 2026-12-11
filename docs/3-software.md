@@ -1,81 +1,81 @@
-<p align="right"><a href="3-software.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="3-software.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<sub>[🏠 首页](../README.md) › [📖 图解](README.md) › ③ 程序怎么分工</sub>
+<sub>[🏠 Home](../README.md) › [📖 Guide](README.md) › ③ How the software is split up</sub>
 
-# ③ 程序怎么分工
+# ③ How the software is split up
 
-<img src="img/software.svg" alt="程序怎么分工：小车上四个 FreeRTOS 任务用队列传消息，电脑上语音识别、大模型、语音合成，中间走 WebSocket" width="100%">
+<img src="img/software.en.svg" alt="How the software is split up: four FreeRTOS tasks on the car pass messages through queues; the computer does speech recognition, the LLM, and TTS; the two talk over WebSocket" width="100%">
 
 > [!NOTE]
-> 这是**计划中的结构**，做到[第 6 关](../plan/6-command.md)时落地。在那之前，每个模块先单独跑通。
+> This is the **planned structure**; it becomes real in [Level 6](../plan/6-command.md). Until then, each module is first made to work on its own.
 
-## 🚗 小车上：四个任务
+## 🚗 On the car: four tasks
 
-| 任务 | 干什么 | 来自哪个模块 |
+| Task | What it does | From module |
 | --- | --- | :-: |
-| 🎤 音频 | 录音、播放；播放时关掉麦克风，免得听到自己 | 4 |
-| 📡 网络 | 连 Wi-Fi，断了自动重连；和电脑收发消息 | 5 |
-| 😊 显示 | 切表情、放动画 | 2 |
-| 🛞 电机 | 从动作队列里取指令执行，每个动作到时就停 | 3 |
+| 🎤 Audio | Records and plays sound; mutes the mic during playback so it doesn't hear itself | 4 |
+| 📡 Network | Connects to Wi-Fi and reconnects automatically if dropped; sends and receives messages with the computer | 5 |
+| 😊 Display | Switches faces, plays animations | 2 |
+| 🛞 Motors | Takes commands from the move queue and runs them; each move stops when its time is up | 3 |
 
-<sub>任务之间不直接互相调用，用**队列**传消息。优先级怎么定、为什么，第 6 关时写在这里。</sub>
+<sub>Tasks don't call each other directly; they pass messages through **queues**. How priorities are set, and why, will be written here in Level 6.</sub>
 
-## 🔁 整机状态机
+## 🔁 Whole-car state machine
 
-| 状态 | 小车在干嘛 | 什么时候去下一个 |
+| State | What the car is doing | When it moves on |
 | :-: | --- | --- |
-| 待机 | 等你叫它 | 你按下按键 |
-| 听 | 录音 | 你松开按键 |
-| 想 | 等电脑回答 | 回答传回来了 |
-| 说 / 动 | 播放回答、执行动作 | 做完，回到待机 |
+| Idle | Waiting for you to call it | You press the button |
+| Listening | Recording | You release the button |
+| Thinking | Waiting for the computer's reply | The reply comes back |
+| Talking / Moving | Playing the reply, doing the moves | Done, back to Idle |
 
-<sub>每个状态配一个表情，图里的表情只是示意。切换条件是按「按键说话」写的，换成唤醒词以后会变。</sub>
+<sub>Each state gets its own face; the faces in the picture are just placeholders. The transitions are written for push-to-talk and will change once a wake word is added.</sub>
 
-## ☁️ 电脑上：三步，加几个工具
+## ☁️ On the computer: three steps, plus a few tools
 
-| 步骤 | 干什么 |
+| Step | What it does |
 | --- | --- |
-| 语音识别 | 声音 → 文字 |
-| 大模型 | DeepSeek / Claude，带着宠物人设：性格、说话风格、回答要短 |
-| 语音合成 | 文字 → 声音（edge-tts） |
+| Speech recognition (ASR) | Voice → text |
+| LLM | DeepSeek / Claude, with a pet persona: personality, speaking style, short replies |
+| Text-to-speech (TTS) | Text → voice (edge-tts) |
 
-大模型除了说话，还能「调用工具」让小车动起来：
+Besides talking, the LLM can also "call tools" to make the car move:
 
-| 工具 | 作用 |
+| Tool | What it does |
 | --- | --- |
-| `move(direction, duration_ms)` | 朝一个方向走一段时间 |
-| `spin(turns)` | 原地转几圈 |
-| `set_emotion(name)` | 换一个表情 |
+| `move(direction, duration_ms)` | Move in one direction for a set time |
+| `spin(turns)` | Spin in place a number of times |
+| `set_emotion(name)` | Switch to a different face |
 
 <a id="hard"></a>
 
-## 🤔 难题怎么答
+## 🤔 Handling hard questions
 
-<img src="img/smart-answers.svg" alt="难题怎么答：闲聊用快的模型、回答短；难题换强的模型、可以多说几句，并且先说一句让我想想" width="100%">
+<img src="img/smart-answers.en.svg" alt="Handling hard questions: small talk uses a fast model with short replies; hard questions switch to a stronger model that can say a bit more, and it first says something like let me think" width="100%">
 
-<sub>平时回答都很短，才像宠物；遇到难题再换一种答法。这是[第 8 关](../plan/8-pet.md#hard)的计划，怎么判断难不难、用哪两个模型，到时再定。</sub>
+<sub>Replies are normally short; that's what makes it feel like a pet. Hard questions get a different kind of answer. This is planned for [Level 8](../plan/8-pet.md#hard); how to tell if a question is hard and which two models to use will be decided then.</sub>
 
-## 📡 两边怎么说话
+## 📡 How the two sides talk
 
-一条不断开的 WebSocket 连接，上面跑四种消息：
+One always-open WebSocket connection carries four kinds of messages:
 
-| 消息 | 干什么用 |
+| Message | What it's for |
 | --- | --- |
-| 音频帧 | 你的录音传上去，合成好的回答传下来 |
-| 文字 | 待定 |
-| 动作指令（JSON） | 电脑告诉小车做什么，例如 `{"direction": "forward"}` |
-| 心跳 | 双方定时报平安 |
+| Audio frames | Your recording goes up; the synthesized reply comes down |
+| Text | TBD |
+| Move commands (JSON) | The computer tells the car what to do, e.g. `{"direction": "forward"}` |
+| Heartbeat | Both sides regularly check in to say "still here" |
 
-<sub>每种消息具体长什么样，第 6 关定协议时补在这里。</sub>
+<sub>The exact format of each message will be added here when the protocol is defined in Level 6.</sub>
 
-## 🛡️ 三道保险
+## 🛡️ Three safety nets
 
-| | 防什么 |
+| | Guards against |
 | --- | --- |
-| ⏲️ 动作限时 | 每个动作带时长，到点自动停，不会一直冲 |
-| 📴 断网停车 | 收不到心跳就停 |
-| 🐶 看门狗 | 程序卡死了自动重启 |
+| ⏲️ Move time limits | Every move has a duration and stops automatically when time's up, so it never charges off forever |
+| 📴 Stop on disconnect | Stops if heartbeats stop arriving |
+| 🐶 Watchdog | Automatically reboots if the program freezes |
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="2-hardware.md">← ② 身体里有什么</a> &nbsp;·&nbsp; <a href="README.md">📖 图解</a> &nbsp;·&nbsp; <a href="4-modules.md">④ 九个模块 →</a></sub></p>
+<p align="center"><sub><a href="2-hardware.md">← ② What's inside</a> &nbsp;·&nbsp; <a href="README.md">📖 Guide</a> &nbsp;·&nbsp; <a href="4-modules.md">④ Nine modules →</a></sub></p>
