@@ -4,6 +4,7 @@
 import random
 
 from kit import *
+import kit
 from icons import *
 from fig_stickers import ladybug, pencil
 
@@ -35,7 +36,13 @@ def cover(title, folder, sub, color, art, seed=1):
     b += T(60, 104, title, 60, 800, INK)
     fw = tw(folder, 21, 700, mono=True) + 30
     b += rect(60, 136, fw, 40, 12, WHITE, mid(color), 2.5) + Tm(60 + fw / 2, 163, folder, 21, 700, deep(color), "middle")
-    b += T(76 + fw, 163, sub, 21, 500, SUB)
+    b += T(76 + fw, 163, sub, 21, 500, SUB, maxw=780 - 76 - fw)
+    # 一道光从左往右扫过封面
+    b += ('<clipPath id="cc"><rect x="1" y="1" width="1198" height="208" rx="28"/></clipPath>'
+          '<linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>'
+          '<stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>'
+          '<g clip-path="url(#cc)"><rect x="0" y="-40" width="180" height="300" fill="url(#gl)" transform="skewX(-20)" class="glint"/></g>')
+    b += path("M 60 188 h 120", "none", mid(color), 4, cap="butt", extra='filter="url(#glow)" class="glowpulse"')
     b += art()
     return frame(1200, 210, b, back="none", title=f"{title} {folder}：{sub}")
 
@@ -174,8 +181,33 @@ def footer():
     return frame(1200, 160, b, back="soft", animate=True, title="明天接着开")
 
 
+# ── 语言切换按钮：每一页右上角那颗。中文页放 lang-zh.svg（亮的是中文），英文页放 lang-en.svg ──
+def lang_switch(cur):
+    W, H = 300, 52
+    on = {"zh": (110, 196), "en": (198, 292)}         # 两个格子的左右边界
+    b = path(chamfer(2, 2, W - 4, H - 4, 12), PAPER, "#334155", 2)
+    # 地球图标
+    b += (circle(30, 26, 13, "none", NEON, 2.4) + ellipse(30, 26, 5.5, 13, "none", NEON, 2)
+          + line(17, 26, 43, 26, NEON, 2) + path("M 19 19 h 22 M 19 33 h 22", "none", NEON, 1.6))
+    b += f'<text x="52" y="32" font-size="15" font-weight="700" fill="{SUB}" font-family="{MONO}">LANG</text>'
+    for k, label, fam in (("zh", "中文", FONT_ZH), ("en", "English", FONT_EN)):
+        x0, x1 = on[k]
+        act = k == cur
+        b += path(chamfer(x0, 8, x1 - x0 - 4, H - 16, 8), NEON if act else "none", NEON if act else "#475569", 2,
+                  extra='filter="url(#glow)"' if act else "")
+        b += (f'<text x="{(x0 + x1 - 4) / 2}" y="32" font-size="16" font-weight="800" text-anchor="middle" '
+              f'fill="{BLACK if act else INK}" font-family="{fam}">{label}</text>')
+        if not act:      # 没亮的那一格：下面一条小光点在跑，提示「点这里切换」
+            b += line(x0 + 10, H - 12, x1 - 14, H - 12, NEON, 2, "3 9", 'class="flow"')
+    title = "当前：中文 · 点击切换到 English" if cur == "zh" else "Current: English · click to switch to 中文"
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img">'
+            f'<title>{title}</title><defs>{DEFS}</defs><style>{ANIM}</style>{b}</svg>')
+
+
 def build(root):
     out = [save(f"{root}/{p}", cover(t, f, s, c, art, seed=i + 3)) for i, (p, t, f, s, c, art) in enumerate(COVERS)]
     d = f"{root}/assets/deco"
     out += [save(f"{d}/divider.svg", divider()), save(f"{d}/divider-tracks.svg", divider_tracks()), save(f"{d}/footer.svg", footer())]
+    if kit.LANG == "zh":          # 切换按钮两种语言各一张，只在第一遍画
+        out += [save(f"{d}/lang-zh.svg", lang_switch("zh")), save(f"{d}/lang-en.svg", lang_switch("en"))]
     return out

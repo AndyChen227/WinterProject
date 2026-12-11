@@ -1,5 +1,7 @@
 <!-- journal/ — Daily log and debugging notes -->
 
+<p align="right"><a href="README.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › 📅 每日记录</sub>
 
 <img src="img/cover.svg" alt="每日记录 journal/：每天几行，一周一页" width="100%">

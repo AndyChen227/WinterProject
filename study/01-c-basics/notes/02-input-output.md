@@ -1,3 +1,5 @@
+<p align="right"><a href="02-input-output.en.md"><img src="../../../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../../../README.md) › [📚 学习](../../README.md) › [📘 01 · C 入门](../README.md) › 笔记</sub>
 
 # 02 · 库、变量与输入输出

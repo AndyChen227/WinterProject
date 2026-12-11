@@ -1,5 +1,7 @@
 <!-- WinterProject — Home page: meet the AI pet car -->
 
+<p align="right"><a href="README.en.md"><img src="assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <div align="center">
 
 <img src="assets/home/banner.svg" alt="AI 电子宠物小车：会聊天、会做表情、会到处跑的桌面小伙伴" width="100%">

@@ -1,3 +1,5 @@
+<p align="right"><a href="1-conversation.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › [📖 图解](README.md) › ① 一次对话</sub>
 
 # ① 一次对话是怎么发生的

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="img"><title>Divider</title><defs>
+<linearGradient id="gsoft" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1324"/><stop offset="0.55" stop-color="#0A0F1E"/><stop offset="1" stop-color="#170F2E"/></linearGradient>
+<linearGradient id="gwarm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10131F"/><stop offset="1" stop-color="#1D0F1F"/></linearGradient>
+<linearGradient id="gscan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset="0.85" stop-color="#22D3EE" stop-opacity="0.04"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0.12"/></linearGradient>
+<radialGradient id="gglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 H 0 V 32" fill="none" stroke="#16213A" stroke-width="1"/><circle cx="0" cy="0" r="1.6" fill="#22324F"/></pattern>
+<clipPath id="visor" clipPathUnits="userSpaceOnUse"><path d="M 76.0 48.0 H 164.0 L 178.0 62.0 V 130.0 L 164.0 144.0 H 76.0 L 62.0 130.0 V 62.0 Z"/></clipPath>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="ds" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.5"/></filter>
+<filter id="cut" x="-12%" y="-12%" width="124%" height="128%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="7" result="fat"/><feGaussianBlur in="fat" stdDeviation="2" result="soft"/><feComponentTransfer in="soft" result="edge"><feFuncA type="linear" slope="9" intercept="-3.4"/></feComponentTransfer><feMorphology in="edge" operator="dilate" radius="2.5" result="ring0"/><feFlood flood-color="#22D3EE" result="cy"/><feComposite in="cy" in2="ring0" operator="in" result="ring"/><feFlood flood-color="#0B1120" result="dark"/><feComposite in="dark" in2="edge" operator="in" result="plate"/><feMerge><feMergeNode in="ring"/><feMergeNode in="plate"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><style>
+@keyframes blink{0%,91%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes roll{to{stroke-dashoffset:-56}}
+@keyframes flow{to{stroke-dashoffset:-44}}
+@keyframes scan{0%{transform:translateY(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(96px);opacity:0}}
+@keyframes sweep{0%{transform:translateY(-160px)}100%{transform:translateY(var(--h,700px))}}
+@keyframes led{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes glowpulse{0%,100%{opacity:1}50%{opacity:.45}}
+.face{transform-box:fill-box;transform-origin:center;animation:blink 4.6s infinite}
+.bob{animation:bob 3.2s ease-in-out infinite}
+.tw1{animation:twinkle 2.4s ease-in-out infinite}.tw2{animation:twinkle 3.1s ease-in-out .8s infinite}
+.roll{animation:roll 1.6s linear infinite}
+.flow{animation:flow 1.4s linear infinite}
+.scan{animation:scan 3.6s linear infinite}
+.sweep{animation:sweep 7s linear infinite}
+.led1{animation:led 1.3s steps(2,jump-none) infinite}.led2{animation:led 1.3s steps(2,jump-none) .65s infinite}
+.glowpulse{animation:glowpulse 2.2s ease-in-out infinite}
+@keyframes ping{0%{transform:scale(.8);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 1.6s ease-out infinite}
+@keyframes eq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+.eq{transform-box:fill-box;transform-origin:50% 100%;animation:eq .9s ease-in-out infinite}
+@keyframes glint{0%{transform:translateX(-400px)}60%,100%{transform:translateX(1500px)}}
+.glint{animation:glint 6s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+@keyframes rise{0%{transform:translateY(5px);opacity:.3}55%{opacity:1}100%{transform:translateY(-6px);opacity:.3}}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 2.4s linear infinite}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.7s ease-in-out infinite}
+.rise{animation:rise 2.8s ease-in-out infinite}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 2.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><line x1="70.0" y1="20.0" x2="520.0" y2="20.0" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 12" /><line x1="680.0" y1="20.0" x2="1130.0" y2="20.0" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 12" /><g ><path d="M 551.0 20.0 H 569.0 M 560.0 11.0 V 29.0" stroke="#FF3B6B" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/><path d="M 560 17.1 L 562.9 20 L 560 22.9 L 557.1 20 Z" fill="#FF3B6B"/></g><g ><path d="M 586.0 20.0 H 614.0 M 600.0 6.0 V 34.0" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/><path d="M 600 15.5 L 604.5 20 L 600 24.5 L 595.5 20 Z" fill="#FBBF24"/></g><g ><path d="M 631.0 20.0 H 649.0 M 640.0 11.0 V 29.0" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/><path d="M 640 17.1 L 642.9 20 L 640 22.9 L 637.1 20 Z" fill="#22D3EE"/></g></svg>
