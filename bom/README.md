@@ -1,5 +1,7 @@
 <!-- bom/ — Parts list: what to buy, price, and purpose -->
 
+<p align="right"><a href="README.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › 🛒 采购清单</sub>
 
 <img src="img/cover.svg" alt="采购清单 bom/：买什么、多少钱、干嘛用" width="100%">
