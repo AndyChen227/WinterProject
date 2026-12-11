@@ -1,3 +1,5 @@
+<p align="right"><a href="3-software.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › [📖 图解](README.md) › ③ 程序怎么分工</sub>
 
 # ③ 程序怎么分工

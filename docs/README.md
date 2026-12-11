@@ -1,5 +1,7 @@
 <!-- docs/ — Illustrated guide: how the pet car works -->
 
+<p align="right"><a href="README.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › 📖 图解</sub>
 
 <img src="img/cover.svg" alt="图解 docs/：四张图看懂这台小车" width="100%">

@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """采购清单的图：把要买的元件画成四层货架。输出到 bom/img/parts.svg。"""
 from kit import *
+import kit
 from icons import *
 
 PCB = "#3B3F58"
@@ -198,7 +199,11 @@ def parts():
         b += rect(x + 18, y + 128, w - 36, 9, 4.5, WHITE, INK, 2.5)
         for i, (fn, name) in enumerate(items):
             cx = x + 15 + cell * (i + 0.5)
-            b += g(fn(), f"translate({cx:.1f} {y + 82})") + T(cx, y + 166, name, 17, 700, INK, "middle")
+            b += g(fn(), f"translate({cx:.1f} {y + 82})")
+            names = wrap(name, 15, 700, cell - 10)          # 英文名字太长就拆两行
+            sz = 15 if kit.LANG == "en" else 17
+            for j, nm in enumerate(names):
+                b += T(cx, y + 166 - 9 * (len(names) - 1) + j * 18, nm, sz, 700, INK, "middle", maxw=cell - 8)
     return frame(1200, 714, b, back="paper", title="要买的东西：第一批桌面阶段，第二批装车阶段，可选传感器，基础工具")
 
 

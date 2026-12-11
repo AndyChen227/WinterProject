@@ -1,3 +1,5 @@
+<p align="right"><a href="orders.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › [🛒 采购清单](README.md) › 🧾 下单记录</sub>
 
 # 🧾 下单记录

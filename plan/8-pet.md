@@ -1,3 +1,5 @@
+<p align="right"><a href="8-pet.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › [🗺️ 计划](README.md) › 第 8 关</sub>
 
 # 第 8 关 · 像宠物（挑着做）

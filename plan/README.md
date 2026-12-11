@@ -1,5 +1,7 @@
 <!-- plan/ — Build roadmap: eight levels, one page each -->
 
+<p align="right"><a href="README.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › 🗺️ 计划</sub>
 
 <img src="img/cover.svg" alt="计划 plan/：八关，一关一页，做完打勾" width="100%">
