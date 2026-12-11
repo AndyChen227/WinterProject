@@ -1,30 +1,30 @@
 <!-- docs/ — Illustrated guide: how the pet car works -->
 
-<p align="right"><a href="README.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="README.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<sub>[🏠 首页](../README.md) › 📖 图解</sub>
+<sub>[🏠 Home](../README.md) › 📖 Guide</sub>
 
-<img src="img/cover.svg" alt="图解 docs/：四张图看懂这台小车" width="100%">
+<img src="img/cover.en.svg" alt="Guide docs/: understand this car in four pictures" width="100%">
 
-> 给第一次来的人：按 ① → ④ 的顺序看，一页一张图。不认识的词查 [📖 术语表](glossary.md)。
+> New here? Read them in order, ① → ④, one picture per page. For unfamiliar words, see the [📖 glossary](glossary.md).
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top"><a href="1-conversation.md"><img src="img/how-it-talks.svg" alt="一次对话是怎么发生的" width="100%"></a><br><b><a href="1-conversation.md">① 一次对话是怎么发生的</a></b><br><sub>你说一句话，到它回答、动起来，中间经过了什么</sub></td>
-<td width="50%" align="center" valign="top"><a href="2-hardware.md"><img src="img/hardware.svg" alt="身体里有什么" width="100%"></a><br><b><a href="2-hardware.md">② 身体里有什么</a></b><br><sub>每个元件是干嘛的，用什么线连到主控</sub></td>
+<td width="50%" align="center" valign="top"><a href="1-conversation.md"><img src="img/how-it-talks.en.svg" alt="How one conversation happens" width="100%"></a><br><b><a href="1-conversation.md">① How one conversation happens</a></b><br><sub>What goes on between you saying something and it answering and moving</sub></td>
+<td width="50%" align="center" valign="top"><a href="2-hardware.md"><img src="img/hardware.en.svg" alt="What's inside" width="100%"></a><br><b><a href="2-hardware.md">② What's inside</a></b><br><sub>What each part does and how it connects to the main board</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><a href="3-software.md"><img src="img/software.svg" alt="程序怎么分工" width="100%"></a><br><b><a href="3-software.md">③ 程序怎么分工</a></b><br><sub>小车上的四个任务，电脑上的三步，中间怎么说话</sub></td>
-<td width="50%" align="center" valign="top"><a href="4-modules.md"><img src="img/modules.svg" alt="九个模块" width="100%"></a><br><b><a href="4-modules.md">④ 九个模块</a></b><br><sub>整个项目拆成九块，谁先谁后，各练到什么</sub></td>
+<td width="50%" align="center" valign="top"><a href="3-software.md"><img src="img/software.en.svg" alt="How the software is split up" width="100%"></a><br><b><a href="3-software.md">③ How the software is split up</a></b><br><sub>Four tasks on the car, three steps on the computer, and how they talk</sub></td>
+<td width="50%" align="center" valign="top"><a href="4-modules.md"><img src="img/modules.en.svg" alt="Nine modules" width="100%"></a><br><b><a href="4-modules.md">④ Nine modules</a></b><br><sub>The project split into nine pieces: what comes first, and what each one teaches</sub></td>
 </tr>
 </table>
 
-| 看完还想知道 | 去哪里 |
+| Still curious about | Go to |
 | --- | --- |
-| 🗺️ 每一关具体做什么 | [plan/](../plan) |
-| 🧵 线怎么接、电怎么供 | [hardware/](../hardware) |
-| 🛒 要买什么、多少钱 | [bom/](../bom) |
+| 🗺️ What exactly happens in each level | [plan/](../plan/README.md) |
+| 🧵 Wiring and power | [hardware/](../hardware/README.md) |
+| 🛒 What to buy and what it costs | [bom/](../bom/README.md) |
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="1-conversation.md">① 一次对话 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🏠 Home</a> &nbsp;·&nbsp; <a href="1-conversation.md">① One conversation →</a></sub></p>

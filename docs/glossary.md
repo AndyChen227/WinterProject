@@ -1,165 +1,165 @@
-<p align="right"><a href="glossary.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="glossary.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<sub>[🏠 首页](../README.md) › [📖 图解](README.md) › 📖 术语表</sub>
+<sub>[🏠 Home](../README.md) › [📖 Guide](README.md) › 📖 Glossary</sub>
 
-<img src="../assets/stickers/think.svg" alt="想一想" width="120" align="right">
+<img src="../assets/stickers/think.en.svg" alt="Hmm, let me think" width="120" align="right">
 
-# 📖 术语表
+# 📖 Glossary
 
-> 文档里出现的缩写和名词，每个用一句话说个大概。
+> Abbreviations and terms that show up in the docs, each explained roughly in one sentence.
 
-读计划和清单时遇到不认识的词，先来这里查。这里只求「大概知道是什么」，真正学到的时候，以自己写的[课程笔记](../study)为准。
+If you hit an unfamiliar word while reading the plans and checklists, look here first. The goal is just "roughly know what it is"; once I actually study a topic, my own [course notes](../study/README.md) are the real reference.
 
-[学习与仓库](#learn) · [芯片与开发环境](#chip) · [外设与接口](#periph) · [RTOS](#rtos) · [屏幕](#screen) · [音频](#audio) · [电机与电源](#motor) · [网络与 AI](#net) · [动手做硬件](#make)
+[Study & repo](#learn) · [Chips & dev environment](#chip) · [Peripherals & interfaces](#periph) · [RTOS](#rtos) · [Screen](#screen) · [Audio](#audio) · [Motors & power](#motor) · [Network & AI](#net) · [Hands-on hardware](#make)
 
 <a id="learn"></a>
 
-## 🎓 学习与仓库
+## 🎓 Study & repo
 
-| 术语 | 是什么 |
+| Term | What it is |
 | --- | --- |
-| **CS50** | 哈佛大学的计算机入门公开课。C 入门和 C 进阶跟着它的 Week 1–5 学 |
-| **cs50.dev** | CS50 提供的网页版 VS Code，打开浏览器就能写 C，不用自己装编译器 |
-| **problem set** | CS50 每周的作业。答案不能公开，所以不放进这个仓库 |
-| **LeetCode** | 在线刷算法题的网站，面试常从里面出题 |
-| **README** | 每个文件夹的“首页”说明文件，GitHub 会把它显示在文件列表下面 |
-| **commit / push** | Git 的两步：commit 是在本地存下一个版本，push 是把它传到 GitHub |
-| **journal / pitfalls** | 每日记录 / 踩坑记录：前者每天几行，后者一个问题写一篇 |
+| **CS50** | Harvard's free intro computer science course. C Basics and Advanced C follow its Weeks 1–5 |
+| **cs50.dev** | CS50's in-browser VS Code: open a browser and write C, no need to install a compiler |
+| **problem set** | CS50's weekly assignments. Solutions can't be made public, so they're not in this repo |
+| **LeetCode** | A website for practicing algorithm problems; interviews often draw questions from it |
+| **README** | Each folder's "front page" file; GitHub shows it below the file list |
+| **commit / push** | Two Git steps: commit saves a version locally, push uploads it to GitHub |
+| **journal / pitfalls** | Journal / pitfall notes: the first is a few lines a day, the second is one write-up per problem |
 
 <a id="chip"></a>
 
-## 🔌 芯片与开发环境
+## 🔌 Chips & dev environment
 
-| 术语 | 是什么 |
+| Term | What it is |
 | --- | --- |
-| **单片机（MCU）** | 把 CPU、内存和各种外设做进一颗芯片里的小电脑，嵌入式开发写的就是它的程序 |
-| **ESP32-S3** | 乐鑫（Espressif）的一款单片机，自带 Wi-Fi 和蓝牙，是小车的主控 |
-| **开发板** | 把芯片、USB 口和引脚做在一块小板上，插上电脑就能开发。这里用的是乐鑫 ESP32-S3-DevKitC-1-N16R8 |
-| **N16R8** | 型号后缀：16 MB Flash + 8 MB PSRAM；末尾多一个 V（N16R8V）表示 1.8 V 版本 |
-| **Flash** | 掉电不丢的存储空间，放程序和图片 |
-| **PSRAM** | 外扩的运行内存，掉电就清空，用来放一整屏图像、音频这类大块数据 |
-| **STM32** | 意法半导体的单片机系列，面试常问。中断、定时器、I2C / SPI 这些概念和 ESP32 是通用的 |
-| **ESP-IDF** | 乐鑫官方的开发框架，编译工具、驱动库和 FreeRTOS 都在里面，用 C 语言写 |
-| **`idf.py`** | ESP-IDF 的命令行工具：`build` 编译，`flash` 烧录，`monitor` 看串口输出 |
-| **menuconfig** | ESP-IDF 的配置菜单，用来打开或关闭功能，比如开启 PSRAM |
-| **烧录** | 把编译好的程序写进芯片的 Flash |
-| **串口日志** | 芯片通过串口（UART）传回电脑的文字输出，相当于芯片的 `printf` 窗口 |
-| **裸机** | 不用操作系统，整个程序就是一个大循环 |
-| **NVS** | ESP-IDF 里掉电也能保存小数据的存储区，比如保存 Wi-Fi 密码 |
-| **brownout** | 欠压保护：供电电压掉得太低时，芯片会自动重启 |
-| **数据手册** | 厂家给每个芯片或模块写的说明书（datasheet），引脚、电压、用法都在里面 |
+| **单片机 (MCU, microcontroller)** | A tiny computer with the CPU, memory, and peripherals all on one chip; embedded development means writing programs for it |
+| **ESP32-S3** | A microcontroller from Espressif (乐鑫) with built-in Wi-Fi and Bluetooth; it's the car's main board chip |
+| **开发板 (dev board)** | A small board with the chip, a USB port, and pins, ready to plug into a computer and develop on. This project uses Espressif's ESP32-S3-DevKitC-1-N16R8 |
+| **N16R8** | Model suffix: 16 MB Flash + 8 MB PSRAM; an extra V at the end (N16R8V) means the 1.8 V version |
+| **Flash** | Storage that keeps its contents without power; holds the program and images |
+| **PSRAM** | Extra external working memory that's wiped when power is off; used for big chunks of data like a full screen image or audio |
+| **STM32** | STMicroelectronics' microcontroller family, often asked about in interviews. Concepts like interrupts, timers, and I2C / SPI carry over to the ESP32 |
+| **ESP-IDF** | Espressif's official development framework, written in C; it includes the build tools, driver libraries, and FreeRTOS |
+| **`idf.py`** | ESP-IDF's command-line tool: `build` compiles, `flash` flashes, `monitor` shows serial output |
+| **menuconfig** | ESP-IDF's configuration menu for turning features on or off, such as enabling PSRAM |
+| **烧录 (flashing)** | Writing the compiled program into the chip's Flash |
+| **串口日志 (serial log)** | Text the chip sends back to the computer over the serial port (UART), basically the chip's `printf` window |
+| **裸机 (bare metal)** | No operating system; the whole program is one big loop |
+| **NVS** | A storage area in ESP-IDF that keeps small data across power-offs, such as the Wi-Fi password |
+| **brownout** | Undervoltage protection: when the supply voltage drops too low, the chip resets itself |
+| **数据手册 (datasheet)** | The manual a manufacturer writes for each chip or module; pins, voltages, and usage are all in there |
 
 <a id="periph"></a>
 
-## 🧲 外设与接口
+## 🧲 Peripherals & interfaces
 
-| 术语 | 是什么 |
+| Term | What it is |
 | --- | --- |
-| **外设** | 芯片里 CPU 以外的功能模块，比如 GPIO、定时器、SPI |
-| **GPIO** | 通用输入输出引脚：可以输出高低电平（点灯），也可以读电平（读按键） |
-| **中断** | 事情一发生（比如按键按下）就立刻打断当前程序去处理，处理完再回来 |
-| **轮询** | 程序自己一遍遍去问“好了没有”，和中断相对 |
-| **DMA** | 让硬件自己搬运大量数据，不占用 CPU，适合音频和屏幕 |
-| **PWM** | 用很快的开和关来控制平均功率。开的时间占比叫占空比，调它就能调电机转速 |
-| **LEDC / MCPWM** | ESP32 里两种产生 PWM 的外设 |
-| **UART** | 串口：两根线（一收一发）的通信方式，最常用来打印日志 |
-| **I2C** | 两根线（SDA、SCL）的总线，一条总线上可以挂多个器件，常接传感器（比如陀螺仪） |
-| **SPI** | 速度更快的总线，常用来驱动屏幕 |
-| **I2S** | 专门传数字音频的接口，接麦克风和功放 |
-| **ADC** | 模数转换器：把电压变成数字，比如用来测电池电压 |
-| **PCNT** | ESP32 的脉冲计数外设，用来数编码器的脉冲 |
-| **看门狗** | 一个倒计时器：程序卡死、没有按时“喂狗”，芯片就自动重启 |
+| **外设 (peripheral)** | A functional block on the chip other than the CPU, such as GPIO, timers, or SPI |
+| **GPIO** | General-purpose input/output pin: can output high or low (light an LED) or read a level (read a button) |
+| **中断 (interrupt)** | The moment something happens (like a button press), the current program is paused to handle it, then resumes |
+| **轮询 (polling)** | The program keeps asking "done yet?" over and over; the opposite of interrupts |
+| **DMA** | Lets hardware move large amounts of data on its own without using the CPU; great for audio and screens |
+| **PWM** | Controls average power by switching on and off very fast. The fraction of time it's on is the duty cycle; changing it changes motor speed |
+| **LEDC / MCPWM** | Two ESP32 peripherals that generate PWM |
+| **UART** | Serial port: a two-wire (one receive, one transmit) link, most often used for printing logs |
+| **I2C** | A two-wire bus (SDA, SCL) that can have several devices on it; commonly used for sensors (like a gyroscope) |
+| **SPI** | A faster bus, commonly used to drive screens |
+| **I2S** | An interface made specifically for digital audio; connects the microphone and amp |
+| **ADC** | Analog-to-digital converter: turns a voltage into a number, e.g. to measure battery voltage |
+| **PCNT** | The ESP32's pulse counter peripheral, used to count encoder pulses |
+| **看门狗 (watchdog)** | A countdown timer: if the program freezes and doesn't "feed the dog" in time, the chip reboots itself |
 
 <a id="rtos"></a>
 
 ## ⚙️ RTOS
 
-| 术语 | 是什么 |
+| Term | What it is |
 | --- | --- |
-| **RTOS** | 实时操作系统：让一颗芯片“同时”做好几件事，并保证重要的事被及时处理 |
-| **FreeRTOS** | 最常用的开源 RTOS，ESP-IDF 底层就是它 |
-| **任务** | RTOS 里一段独立运行的程序，有自己的优先级和栈。小车会拆成音频、网络、显示、电机几个任务 |
-| **调度** | RTOS 决定此刻让哪个任务运行。抢占式是指高优先级任务可以随时打断低优先级任务 |
-| **队列** | 任务之间传数据的管道，先放进去的先取出来 |
-| **信号量** | 任务之间（或中断给任务）发的“可以开始了”的通知 |
-| **互斥量** | 一把锁：保证同一时间只有一个任务在用某个资源 |
-| **优先级反转** | 高优先级任务在等低优先级任务手里的锁，结果被中优先级任务抢了先 |
-| **`FromISR`** | FreeRTOS 里专门给中断函数（ISR）用的 API 后缀，中断里只能调用这一类 |
-| **状态机** | 把系统描述成几个状态（待机、听、想、说）和状态之间的切换条件 |
+| **RTOS** | Real-time operating system: lets one chip do several things "at once" while making sure important things get handled on time |
+| **FreeRTOS** | The most widely used open-source RTOS; ESP-IDF is built on it |
+| **任务 (task)** | An independently running piece of a program in an RTOS, with its own priority and stack. The car will be split into audio, network, display, and motor tasks |
+| **调度 (scheduling)** | The RTOS deciding which task runs right now. Preemptive means a higher-priority task can interrupt a lower-priority one at any time |
+| **队列 (queue)** | A pipe for passing data between tasks; first in, first out |
+| **信号量 (semaphore)** | A "you can start now" signal sent between tasks (or from an interrupt to a task) |
+| **互斥量 (mutex)** | A lock: makes sure only one task uses a resource at a time |
+| **优先级反转 (priority inversion)** | A high-priority task waits for a lock held by a low-priority task, and a medium-priority task cuts in ahead of both |
+| **`FromISR`** | The FreeRTOS API suffix for functions meant for interrupt handlers (ISRs); inside an interrupt you can only call these |
+| **状态机 (state machine)** | Describing a system as a few states (idle, listening, thinking, talking) and the conditions for switching between them |
 
 <a id="screen"></a>
 
-## 🖥️ 屏幕
+## 🖥️ Screen
 
-| 术语 | 是什么 |
+| Term | What it is |
 | --- | --- |
-| **ST7789** | 小尺寸彩屏常用的驱动芯片，通过 SPI 接收要显示的画面；这里的 2.0 寸屏用它 |
-| **IPS** | 一种液晶面板，从侧面看颜色也不发白 |
-| **LVGL** | 开源的嵌入式图形库，用来显示图片、做界面和动画 |
-| **RGB565** | 一种颜色格式，每个像素占 2 字节 |
-| **帧缓存** | 内存里存放一整屏画面的那块区域 |
-| **局部刷新** | 只重画变化的那一小块，而不是整屏 |
+| **ST7789** | A driver chip common in small color screens; it receives the image to display over SPI. The 2.0" screen here uses it |
+| **IPS** | A type of LCD panel whose colors don't wash out when viewed from the side |
+| **LVGL** | An open-source embedded graphics library for showing images and building UIs and animations |
+| **RGB565** | A color format that uses 2 bytes per pixel |
+| **帧缓存 (frame buffer)** | The area in memory that holds one full screen of image |
+| **局部刷新 (partial refresh)** | Redrawing only the small part that changed, not the whole screen |
 
 <a id="audio"></a>
 
-## 🎤 音频
+## 🎤 Audio
 
-| 术语 | 是什么 |
+| Term | What it is |
 | --- | --- |
-| **MEMS 麦克风** | 做在芯片里的微型麦克风。ICS-43434 直接输出 I2S 数字信号 |
-| **功放** | 把声音信号放大到能推动喇叭。MAX98357A 是 I2S 输入的功放 |
-| **采样率 / 位深** | 每秒记录多少个点（例如 16000 Hz）／每个点用多少位来表示 |
-| **WAV** | 不压缩的音频文件格式 |
-| **Opus** | 一种音频压缩编码，体积小、延迟低 |
-| **环形缓冲区** | 首尾相接的缓冲区，写到末尾就回到开头接着写，适合边录边传 |
-| **唤醒词** | 喊一声名字，它就开始听。ESP-SR 是乐鑫的离线语音库，WakeNet 是其中负责唤醒词的模型 |
+| **MEMS 麦克风 (MEMS microphone)** | A tiny microphone built into a chip. The ICS-43434 outputs an I2S digital signal directly |
+| **功放 (amplifier)** | Boosts the audio signal enough to drive a speaker. The MAX98357A is an amp with I2S input |
+| **采样率 / 位深 (sample rate / bit depth)** | How many points are recorded per second (e.g. 16000 Hz) / how many bits represent each point |
+| **WAV** | An uncompressed audio file format |
+| **Opus** | An audio compression codec: small size, low latency |
+| **环形缓冲区 (ring buffer)** | A buffer whose end wraps around to its start, so writing continues from the beginning; good for recording and sending at the same time |
+| **唤醒词 (wake word)** | Call its name and it starts listening. ESP-SR is Espressif's offline speech library, and WakeNet is its wake-word model |
 
 <a id="motor"></a>
 
-## 🛞 电机与电源
+## 🛞 Motors & power
 
-| 术语 | 是什么 |
+| Term | What it is |
 | --- | --- |
-| **TB6612** | 双路电机驱动芯片：单片机给它 PWM 和方向信号，它来驱动两个电机。VM 是它接电机电源的引脚 |
-| **减速电机** | 带齿轮箱的电机，转得慢但力气大。50:1 是减速比 |
-| **编码器** | 装在电机上、用脉冲报告转了多少的传感器。CPR 是每转一圈的计数 |
-| **PID / 闭环** | 闭环是边测边调：根据目标和实测的差距不断修正输出。PID 是最常用的闭环算法 |
-| **2S 锂电** | 两节锂聚合物电芯串联，标称 7.4 V |
-| **降压模块** | 把电池电压稳定地降到 5 V 的小电路板 |
-| **去耦电容** | 接在电源上的电容，吸收瞬间的电流波动，让电压更稳 |
-| **平衡充电** | 充电时让每节电芯的电压保持一致，多节锂电池要这样充 |
-| **IMU** | 惯性测量单元（陀螺仪 + 加速度计），能感觉到被拿起、倾斜、摔倒 |
+| **TB6612** | A dual motor driver chip: the microcontroller gives it PWM and direction signals, and it drives two motors. VM is its motor power supply pin |
+| **减速电机 (gear motor)** | A motor with a gearbox: slow but strong. 50:1 is the gear ratio |
+| **编码器 (encoder)** | A sensor on the motor that reports how far it has turned using pulses. CPR is counts per revolution |
+| **PID / 闭环 (closed loop)** | Closed loop means measuring while adjusting: keep correcting the output based on the gap between target and measurement. PID is the most common closed-loop algorithm |
+| **2S 锂电 (2S lithium battery)** | Two lithium-polymer cells in series, nominal 7.4 V |
+| **降压模块 (buck converter module)** | A small board that steadily steps the battery voltage down to 5 V |
+| **去耦电容 (decoupling capacitor)** | A capacitor on the power line that absorbs sudden current swings to keep the voltage steady |
+| **平衡充电 (balance charging)** | Keeping every cell at the same voltage while charging; multi-cell lithium batteries need to be charged this way |
+| **IMU** | Inertial measurement unit (gyroscope + accelerometer); it can sense being picked up, tilted, or knocked over |
 
 <a id="net"></a>
 
-## 📡 网络与 AI
+## 📡 Network & AI
 
-| 术语 | 是什么 |
+| Term | What it is |
 | --- | --- |
-| **WebSocket** | 一条保持不断开的双向连接，小车和电脑用它互传音频和指令 |
-| **JSON** | 用文字表示结构化数据的格式，例如 `{"direction": "forward"}` |
-| **心跳** | 双方定时互发的“我还在”消息，收不到就当作断线 |
-| **大模型** | DeepSeek、Claude 这类能理解和生成文字的 AI 模型 |
-| **语音识别 / 语音合成** | 声音转文字／文字转声音。edge-tts 是一个做语音合成的 Python 库 |
-| **function calling** | 让大模型除了说话，还能按约定的格式“调用工具”，比如 `move(...)` |
-| **system prompt** | 提前写给大模型的人设和规则 |
-| **流式** | 边产生边传，不等全部做完再发，用来降低延迟 |
-| **端到端延迟** | 从你说完话到小车开始回答，中间总共花的时间 |
+| **WebSocket** | A two-way connection that stays open; the car and computer use it to send audio and commands back and forth |
+| **JSON** | A text format for structured data, e.g. `{"direction": "forward"}` |
+| **心跳 (heartbeat)** | "I'm still here" messages both sides send each other regularly; if they stop arriving, the link counts as dropped |
+| **大模型 (large language model, LLM)** | AI models like DeepSeek and Claude that can understand and generate text |
+| **语音识别 / 语音合成 (speech recognition (ASR) / text-to-speech (TTS))** | Voice to text / text to voice. edge-tts is a Python library for text-to-speech |
+| **function calling** | Lets the LLM do more than talk: it can "call tools" in an agreed format, like `move(...)` |
+| **system prompt** | The persona and rules written for the LLM in advance |
+| **流式 (streaming)** | Sending data as it's produced instead of waiting until everything is done; used to cut latency |
+| **端到端延迟 (end-to-end latency)** | The total time from when you finish speaking to when the car starts answering |
 
 <a id="make"></a>
 
-## 🛠️ 动手做硬件
+## 🛠️ Hands-on hardware
 
-| 术语 | 是什么 |
+| Term | What it is |
 | --- | --- |
-| **BOM** | Bill of Materials，元件清单 |
-| **面包板** | 不用焊接、把元件插上去就能搭电路的板子 |
-| **排针** | 模块上的一排金属针，焊上之后才能插进面包板 |
-| **跳线** | 两头带插针或插孔的连接线，也叫杜邦线 |
-| **PCB** | 印刷电路板：把面包板上的连线做成一块正式的板子 |
-| **万用表** | 量电压、电流和通断的工具 |
-| **MILL** | UW 的学生创客空间（makerspace），有焊台可以用 |
+| **BOM** | Bill of Materials, the parts list |
+| **面包板 (breadboard)** | A board you can build circuits on by just plugging parts in, no soldering |
+| **排针 (pin headers)** | A row of metal pins on a module; they have to be soldered on before it can plug into a breadboard |
+| **跳线 (jumper wire)** | A wire with a pin or socket at each end, also called a Dupont wire |
+| **PCB** | Printed circuit board: turning the breadboard wiring into a proper board |
+| **万用表 (multimeter)** | A tool for measuring voltage, current, and continuity |
+| **MILL** | UW's student makerspace, which has soldering stations you can use |
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="README.md">← 📖 图解</a> &nbsp;·&nbsp; <a href="../README.md">🏠 首页</a> &nbsp;·&nbsp; <a href="../plan">🗺️ 计划</a> &nbsp;·&nbsp; <a href="../bom">🛒 采购</a></sub></p>
+<p align="center"><sub><a href="README.md">← 📖 Guide</a> &nbsp;·&nbsp; <a href="../README.md">🏠 Home</a> &nbsp;·&nbsp; <a href="../plan/README.md">🗺️ Roadmap</a> &nbsp;·&nbsp; <a href="../bom/README.md">🛒 Parts</a></sub></p>
