@@ -1,3 +1,5 @@
+<p align="right"><a href="3-wheels.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › [🗺️ 计划](README.md) › 第 3 关</sub>
 
 # 第 3 关 · 会动
