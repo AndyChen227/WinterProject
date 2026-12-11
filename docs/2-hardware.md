@@ -1,3 +1,5 @@
+<p align="right"><a href="2-hardware.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › [📖 图解](README.md) › ② 身体里有什么</sub>
 
 # ② 身体里有什么

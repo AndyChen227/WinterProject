@@ -1,3 +1,5 @@
+<p align="right"><a href="glossary.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › [📖 图解](README.md) › 📖 术语表</sub>
 
 <img src="../assets/stickers/think.svg" alt="想一想" width="120" align="right">
