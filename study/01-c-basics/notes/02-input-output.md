@@ -1,67 +1,67 @@
-<p align="right"><a href="02-input-output.en.md"><img src="../../../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="02-input-output.zh.md"><img src="../../../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<sub>[🏠 首页](../../../README.md) › [📚 学习](../../README.md) › [📘 01 · C 入门](../README.md) › 笔记</sub>
+<sub>[🏠 Home](../../../README.md) › [📚 Study](../../README.md) › [📘 01 · C Basics](../README.md) › Notes</sub>
 
-# 02 · 库、变量与输入输出
+# 02 · Libraries, variables, and input/output
 
 `🗓️ 2026-11-27` · `🎬 CS50 Week 1` · `★★★☆☆` · [`💾 02-input-output.c`](../code/02-input-output.c)
 
 > [!NOTE]
-> **一句话**：库是别人写好的函数，`#include` 之后就能用；用户输入的东西装进**带类型的变量**里，再用 `printf` 的占位符打印出来。
+> **In one line**: A library is functions someone else already wrote; after `#include` you can use them. What the user types goes into a **typed variable**, then `printf` prints it through placeholders.
 
-<img src="img/02-variable-box.svg" alt="变量是带类型的盒子：返回值装进变量，printf 再按顺序把值填进占位符" width="100%">
+<img src="img/02-variable-box.en.svg" alt="A variable is a typed box: the return value goes into the variable, then printf fills the values into the placeholders in order" width="100%">
 
-## 🧠 要点
+## 🧠 Key points
 
-**1. 库（library）= 别人写好、可以直接用的一堆函数。**
+**1. Library = a bunch of ready-made functions you can use directly.**
 
-| 头文件 | 里面有什么 | 来源 |
+| Header | What's inside | Source |
 | --- | --- | --- |
-| `stdio.h` | 输入输出：`printf` | C 自带 |
-| `string.h` | 处理字符串：`strlen` | C 自带 |
-| `math.h` | 数学：`sqrt`、`pow` | C 自带 |
-| `cs50.h` | 读取输入：`get_string`、`get_int`，还有 `string` 类型 | CS50 课程专用 |
+| `stdio.h` | Input/output: `printf` | Built into C |
+| `string.h` | String handling: `strlen` | Built into C |
+| `math.h` | Math: `sqrt`, `pow` | Built into C |
+| `cs50.h` | Reading input: `get_string`, `get_int`, plus the `string` type | CS50 course only |
 
-**2. 头文件（`.h`）是库的「目录」。** 里面是函数的**声明**，只说怎么用，不写怎么实现：
+**2. A header file (`.h`) is the library's "table of contents".** It holds function **declarations**: it only says how to use a function, not how it's implemented:
 
 ```c
 int get_int(string prompt);
-// 返回类型  函数名  (参数)
+// return type  function name  (parameters)
 ```
 
-真正的代码在另一个编译好的文件里，编译的最后一步会把它**链接**进来。不写 `#include`，编译器就不认识这个函数。
+The real code lives in another, already-compiled file, and the last step of compiling **links** it in. Without `#include`, the compiler doesn't know the function exists.
 
-**3. 变量 = 带类型的盒子。** 写法是 `类型 名字 = 值;`，**从右往左读**：
+**3. Variable = a typed box.** The form is `type name = value;`, **read right to left**:
 
 ```c
 string answer = get_string("what's your name? ");
 ```
 
-先调用 `get_string`（括号里是**参数**）→ 用户输入后它交回一个**返回值** → `=` 把它装进叫 `answer` 的盒子。`=` 是**赋值**，不是「等于」。和 Python 不同，C 必须写出变量的类型。
+First `get_string` is called (what's in the parentheses is the **argument**) → after the user types, it hands back a **return value** → `=` puts it into the box named `answer`. `=` means **assignment**, not "equals". Unlike Python, C requires you to write out the variable's type.
 
-**4. 类型、读取函数、占位符是配套的。**
+**4. Types, read functions, and placeholders come in sets.**
 
-| 类型 | 装什么 | 读取 | 占位符 | 大小 <sub>cs50.dev</sub> |
+| Type | Holds | Read with | Placeholder | Size <sub>cs50.dev</sub> |
 | --- | --- | --- | :-: | :-: |
-| `char` | 一个字符 `'y'` | `get_char` | `%c` | 1 字节 |
-| `int` | 整数，最大约 21 亿 | `get_int` | `%i` | 4 字节 |
-| `long` | 更大的整数 | `get_long` | `%li` | 8 字节 |
-| `float` | 小数 | `get_float` | `%f` | 4 字节 |
-| `double` | 更精确的小数 | `get_double` | `%f` | 8 字节 |
-| `string` | 一串文字 `"Chan"` | `get_string` | `%s` | |
+| `char` | One character `'y'` | `get_char` | `%c` | 1 byte |
+| `int` | Integer, max about 2.1 billion | `get_int` | `%i` | 4 bytes |
+| `long` | Bigger integer | `get_long` | `%li` | 8 bytes |
+| `float` | Decimal number | `get_float` | `%f` | 4 bytes |
+| `double` | More precise decimal | `get_double` | `%f` | 8 bytes |
+| `string` | A run of text `"Chan"` | `get_string` | `%s` | |
 
-**5. `printf` 按顺序把值填进占位符。**
+**5. `printf` fills values into placeholders in order.**
 
 ```c
 printf("%s is %i years old\n", name, age);
 ```
 
-第一个占位符 `%s` 配第一个值 `name`，第二个 `%i` 配 `age`，数量和顺序都要对上。
+The first placeholder `%s` pairs with the first value `name`, the second `%i` with `age`. Both the count and the order have to match.
 
-## 💻 代码
+## 💻 Code
 
 ```c
-#include <cs50.h>   // get_string、get_int、string 类型
+#include <cs50.h>   // get_string, get_int, the string type
 #include <stdio.h>  // printf
 
 int main(void)
@@ -80,38 +80,38 @@ How old is it? 3
 Cora is 3 years old
 ```
 
-## 🐛 容易踩的坑
+## 🐛 Easy pitfalls
 
-| 现象 | 原因 | 怎么改 |
+| Symptom | Cause | Fix |
 | --- | --- | --- |
-| 编译器说不认识 `string` 或 `get_string` | 忘了 `#include <cs50.h>` | 在文件开头加上 |
-| `error: format specifies type 'int' but the argument has type ...` | 占位符和值的类型对不上，比如 `%i` 配了一个 `string` | 对照上面的表，类型和占位符要配套 |
-| 算出来的数变成奇怪的负数 | 结果超过了 `int` 的上限（约 21 亿） | 换成 `long` 和 `%li` |
+| Compiler doesn't recognize `string` or `get_string` | Forgot `#include <cs50.h>` | Add it at the top of the file |
+| `error: format specifies type 'int' but the argument has type ...` | Placeholder and value type don't match, e.g. `%i` paired with a `string` | Check the table above; type and placeholder must match |
+| A computed number turns into a weird negative | The result went over `int`'s limit (about 2.1 billion) | Switch to `long` and `%li` |
 
-## 🔌 嵌入式里怎么用
+## 🔌 How it's used in embedded
 
-- 芯片上没有键盘，也没有 `cs50.h`。`#include` 的会换成芯片厂商的库，比如 ESP-IDF 的 `driver/gpio.h`，用法一样：包含头文件，然后调用函数。
-- 类型的大小**跟着芯片变**：`long` 在 cs50.dev 上是 8 字节，在 ESP32 上只有 4 字节。所以嵌入式代码常用 `stdint.h` 里写明位数的类型，比如 `uint8_t`、`int32_t`。
+- The chip has no keyboard and no `cs50.h`. What you `#include` becomes the chip vendor's libraries, e.g. ESP-IDF's `driver/gpio.h`, used the same way: include the header, then call the functions.
+- Type sizes **depend on the chip**: `long` is 8 bytes on cs50.dev but only 4 bytes on the ESP32. That's why embedded code often uses the fixed-width types from `stdint.h`, such as `uint8_t` and `int32_t`.
 
-## ✅ 自测
+## ✅ Self-check
 
 <details>
-<summary>❓ <code>string answer = get_string("name? ");</code> 这一行做了哪几件事？</summary>
+<summary>❓ What does the line <code>string answer = get_string("name? ");</code> actually do?</summary>
 
-1. 调用 `get_string`，把提示语 `"name? "` 作为参数传进去
-2. 函数打印提示语，等用户输入，再把输入的文字作为返回值交回来
-3. 声明一个 `string` 类型的变量 `answer`
-4. `=` 把返回值装进 `answer`
+1. Calls `get_string`, passing the prompt `"name? "` in as the argument
+2. The function prints the prompt, waits for the user to type, then hands the typed text back as the return value
+3. Declares a variable `answer` of type `string`
+4. `=` puts the return value into `answer`
 
 </details>
 
 <details>
-<summary>❓ 头文件（.h）里放的是什么？为什么要 #include？</summary>
+<summary>❓ What goes in a header file (.h)? Why #include it?</summary>
 
-放的是函数的**声明**（返回类型、函数名、参数），还有类型定义和常量，**不包含**函数的具体实现。`#include` 之后编译器才知道这个函数存在、该怎么调用；真正的代码在编译的链接阶段才加进来。
+It holds function **declarations** (return type, function name, parameters), plus type definitions and constants, but **not** the actual implementations. After `#include`, the compiler knows the function exists and how to call it; the real code is only added in the linking stage of compilation.
 
 </details>
 
 ---
 
-<p align="center"><sub><a href="../README.md">↩ 回到 📘 01 · C 入门</a></sub></p>
+<p align="center"><sub><a href="../README.md">↩ Back to 📘 01 · C Basics</a></sub></p>
