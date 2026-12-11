@@ -1,3 +1,5 @@
+<p align="right"><a href="README.en.md"><img src="../../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../../README.md) › [📚 学习](../README.md) › 03 · ESP32 入门</sub>
 
 # 🔌 03 · ESP32 入门
