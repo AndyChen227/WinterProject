@@ -1,43 +1,43 @@
 <!-- firmware/ — Code that runs on the car (C + FreeRTOS) -->
 
-<p align="right"><a href="README.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="README.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<sub>[🏠 首页](../README.md) › 💾 固件</sub>
+<sub>[🏠 Home](../README.md) › 💾 Firmware</sub>
 
-<img src="img/cover.svg" alt="固件 firmware/：小车上的程序，C + FreeRTOS" width="100%">
+<img src="img/cover.en.svg" alt="Firmware firmware/: the program on the car, C + FreeRTOS" width="100%">
 
-| 📍 现在 | 🚩 什么时候开始 | 📖 整体结构 |
+| 📍 Now | 🚩 Starts at | 📖 Big picture |
 | :-: | :-: | :-: |
-| 还没开始 | [第 1 关](../plan/1-light.md)在这里建 ESP-IDF 工程 | [③ 程序怎么分工](../docs/3-software.md) |
+| Not started | [Level 1](../plan/1-light.md) creates the ESP-IDF project here | [③ How the software splits the work](../docs/3-software.md) |
 
-## 📁 打算长这样
+## 📁 Planned layout
 
-<sub>第 1 关建工程时可以再调。原则：一个模块一个文件夹，`main/` 里只负责把它们启动起来。</sub>
+<sub>Can be adjusted when the project is created in Level 1. Rule: one folder per module; `main/` only starts them up.</sub>
 
 ```
 firmware/
-├── CMakeLists.txt        # 工程入口
-├── sdkconfig.defaults    # 默认配置，比如打开 PSRAM
-├── main/                 # app_main：启动各个模块
+├── CMakeLists.txt        # Project entry point
+├── sdkconfig.defaults    # Default config, e.g. enabling PSRAM
+├── main/                 # app_main: starts each module
 └── components/
-    ├── face/             # 😊 表情显示
-    ├── motion/           # 🛞 运动控制
-    ├── audio/            # 🎤 音频
-    ├── net/              # 📡 网络通信
-    └── pet/              # 🧩 状态机和宠物行为
+    ├── face/             # 😊 Expression display
+    ├── motion/           # 🛞 Motion control
+    ├── audio/            # 🎤 Audio
+    ├── net/              # 📡 Networking
+    └── pet/              # 🧩 State machine and pet behavior
 ```
 
-| 文件夹 | 对外提供什么 | 第几关做 |
+| Folder | What it provides | Level |
 | --- | --- | :-: |
-| 😊 `face/` | `set_emotion(name)` | [2 · 有脸](../plan/2-face.md) |
-| 🛞 `motion/` | `move(direction, duration_ms)`、`spin(turns)` | [3 · 会动](../plan/3-wheels.md) |
-| 🎤 `audio/` | 录音、播放 | [4 · 会听会说](../plan/4-voice.md) |
-| 📡 `net/` | Wi-Fi、WebSocket 收发 | [5 · 会聊天](../plan/5-chat.md)<br>[6 · 听指挥](../plan/6-command.md) |
-| 🧩 `pet/` | 整机状态机、安全保护 | [6 · 听指挥](../plan/6-command.md)<br>[7 · 下地跑](../plan/7-drive.md) |
+| 😊 `face/` | `set_emotion(name)` | [2 · Get a Face](../plan/2-face.md) |
+| 🛞 `motion/` | `move(direction, duration_ms)`, `spin(turns)` | [3 · Get Moving](../plan/3-wheels.md) |
+| 🎤 `audio/` | Record, play back | [4 · Hear & Speak](../plan/4-voice.md) |
+| 📡 `net/` | Wi-Fi, WebSocket send/receive | [5 · Chat](../plan/5-chat.md)<br>[6 · Follow Orders](../plan/6-command.md) |
+| 🧩 `pet/` | Whole-car state machine, safety protection | [6 · Follow Orders](../plan/6-command.md)<br>[7 · Hit the Road](../plan/7-drive.md) |
 
 > [!NOTE]
-> **练习和正式程序分开放**：为了学某个外设写的小实验，放 [`study/03-esp32-basics/code/`](../study/03-esp32-basics)；小车真正要跑的程序，才放这里。
+> **Keep practice and real code apart**: small experiments for learning a peripheral go in [`study/03-esp32-basics/code/`](../study/03-esp32-basics/README.md); only code the car actually runs goes here.
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="../server">☁️ 服务端 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🏠 Home</a> &nbsp;·&nbsp; <a href="../server/README.md">☁️ AI Service →</a></sub></p>
