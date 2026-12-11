@@ -1,35 +1,35 @@
-<p align="right"><a href="orders.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+<p align="right"><a href="orders.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<sub>[🏠 首页](../README.md) › [🛒 采购清单](README.md) › 🧾 下单记录</sub>
+<sub>[🏠 Home](../README.md) › [🛒 Parts](README.md) › 🧾 Order log</sub>
 
-# 🧾 下单记录
+# 🧾 Order log
 
-> **每下一单、每到一件货，就改这一页。** 同一家店的东西凑一单，省运费。
+> **Update this page every time something is ordered or arrives.** Group items from the same store into one order to save on shipping.
 
-| 📍 现在（2026-12-06） |
+| 📍 Now (2026-12-06) |
 | --- |
-| 第一批已全部下单，Pololu、DigiKey 已发货，Adafruit 还没发，Mouser 等主控。只差一根 Micro-USB 线。第二批做到第 5 关快结束时再买。焊接工具先不买，等问完学校能不能焊。 |
+| Batch 1 is fully ordered. Pololu and DigiKey have shipped, Adafruit hasn't yet, and Mouser is waiting on the main board. Only a Micro-USB cable is still missing. Batch 2 gets bought near the end of Level 5. Holding off on soldering tools until I find out whether I can solder at school. |
 
-| | 在哪买 | 买什么 | 哪天 | 实付 | 备注 |
+| | Where | What | Date | Paid | Notes |
 | :-: | --- | --- | :-: | --: | --- |
-| 🟨 | **Adafruit** | 麦克风、功放、喇叭、面包板、练习板、排针 | 12-03 | $47.71 | 含运费 $7.46、税 $4.55。跳线缺货，改在 DigiKey 买。12-08 还没发货（官网说 USPS 单略有延迟）。收货地址原来写成 1809 房，12-06 客服回信已改成 1803 |
-| 🟨 | **Pololu** | 电机驱动、电机 ×2、编码器线 ×2、电机支架 | 12-03 | $88.72 | 含运费 $6.45、税 $8.47。12-04 发货，USPS Ground Advantage `9300110579800001986980`。12-08 已在派送中 |
-| 🟨 | **DigiKey** | 跳线 ×2、斜口钳 | 12-03 | $22.32 | 含运费 $4.99、税 $2.13。12-04 发货，USPS Ground Advantage `9200190106460365807928`，USPS 预计 12-11 前送到 |
-| 🟨 | **Mouser** | 主控（预订）、屏幕 | 12-04 | $46.08 | 含运费 $8.49、税 $4.40。屏幕有现货，但整单等主控到齐一起发，预计 12-11 发货，UPS Ground。12-06 官网仍显示主控缺货、预计 12-11 |
-| ⬜ | **Amazon** | Micro-USB 数据线 | | | [第 1 关](../plan/1-light.md)就要用。主控到货后再买，要写明能传数据的 |
-| ⬜ | **Pololu** | 第二批：轮子、万向球、降压模块 | | | 第 5 关快结束时 |
-| ⬜ | **DigiKey** | 剥线钳；第二批再加电容、开关、接头、助焊剂笔 | | | 剥线钳等第 3 关接编码器线时买 |
-| ⬜ | **航模店**<br><sub>GetFPV / GensTattu</sub> | 第二批：电池、充电器、防爆袋 | | | 第 5 关快结束时 |
-| ⬜ | **SparkFun / TEquipment** | 焊台、焊锡 | | | 先不买，等问完学校能不能焊 |
+| 🟨 | **Adafruit** | Mic, amp, speaker, breadboard, practice board, pin headers | 12-03 | $47.71 | Includes $7.46 shipping, $4.55 tax. Jumper wires were out of stock, so I bought them at DigiKey instead. Not shipped as of 12-08 (site says USPS orders are slightly delayed). Shipping address was originally entered as room 1809; support replied on 12-06 and changed it to 1803 |
+| 🟨 | **Pololu** | Motor driver, motors ×2, encoder cables ×2, motor bracket | 12-03 | $88.72 | Includes $6.45 shipping, $8.47 tax. Shipped 12-04, USPS Ground Advantage `9300110579800001986980`. Out for delivery as of 12-08 |
+| 🟨 | **DigiKey** | Jumper wires ×2, flush cutters | 12-03 | $22.32 | Includes $4.99 shipping, $2.13 tax. Shipped 12-04, USPS Ground Advantage `9200190106460365807928`, USPS expects delivery by 12-11 |
+| 🟨 | **Mouser** | Main board (backorder), screen | 12-04 | $46.08 | Includes $8.49 shipping, $4.40 tax. The screen is in stock, but the whole order ships together once the main board arrives — expected to ship 12-11, UPS Ground. As of 12-06 the site still shows the main board out of stock, expected 12-11 |
+| ⬜ | **Amazon** | Micro-USB data cable | | | Needed for [Level 1](../plan/1-light.md). Buy after the main board arrives; must say it supports data |
+| ⬜ | **Pololu** | Batch 2: wheels, ball caster, regulator module | | | Near the end of Level 5 |
+| ⬜ | **DigiKey** | Wire strippers; with batch 2, add capacitors, switch, connectors, flux pen | | | Buy the strippers in Level 3 when wiring the encoder cables |
+| ⬜ | **RC hobby shop**<br><sub>GetFPV / GensTattu</sub> | Batch 2: battery, charger, LiPo safe bag | | | Near the end of Level 5 |
+| ⬜ | **SparkFun / TEquipment** | Soldering station, solder | | | Not yet — waiting to find out whether I can solder at school |
 
-<sub>⬜ 没下单 · 🟨 已下单 · ✅ 已到货。万用表已经有了，不用下单。</sub>
+<sub>⬜ Not ordered · 🟨 Ordered · ✅ Arrived. Already have a multimeter, no need to order one.</sub>
 
-## 💸 已经花了
+## 💸 Spent so far
 
-| Adafruit | Pololu | DigiKey | Mouser | 合计 |
+| Adafruit | Pololu | DigiKey | Mouser | Total |
 | --: | --: | --: | --: | --: |
 | $47.71 | $88.72 | $22.32 | $46.08 | **$204.83** |
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="README.md">← 🛒 采购清单</a> &nbsp;·&nbsp; <a href="tools.md">🧰 工具 →</a></sub></p>
+<p align="center"><sub><a href="README.md">← 🛒 Parts</a> &nbsp;·&nbsp; <a href="tools.md">🧰 Tools →</a></sub></p>
