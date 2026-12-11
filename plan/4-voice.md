@@ -1,3 +1,5 @@
+<p align="right"><a href="4-voice.en.md"><img src="../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › [🗺️ 计划](README.md) › 第 4 关</sub>
 
 # 第 4 关 · 会听会说
