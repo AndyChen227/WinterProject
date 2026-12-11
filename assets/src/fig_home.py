@@ -15,8 +15,7 @@ def banner():
     b += ellipse(214, 322, 100, 9, INK, extra='opacity="0.10"')
     b += '<g class="bob">' + mascot(70, 38, 1.2, "happy", shadow=False, halo=12) + "</g>"
     b += bubble(326, 56, 156, 56, "你好呀！", 25, tail="bl")
-    for i, h in enumerate((18, 34, 26, 42, 22, 30, 14)):          # 说话时的声波，一跳一跳
-        b += rect(410 + i * 12, 156 - h * 0.8, 6, h * 0.8, 2, NEON, extra=f'class="eq" style="animation-delay:{i * 0.13:.2f}s" opacity="0.8"')
+    b += gdots(1084, 66, 7, 22)          # 右上角谷歌四色小点，一个接一个跳
     b += T(520, 172, "AI 电子宠物小车", 66, 800, INK)
     b += T(523, 224, "会聊天 · 会做表情 · 会到处跑的桌面小伙伴", 26, 500, SUB)
     x = 522
