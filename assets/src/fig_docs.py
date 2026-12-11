@@ -204,7 +204,7 @@ def smart_answers():
     for cy, c, q, kind, model, m_sub, how, h_sub, face, f_name in rows:
         b += _ask(136, cy - 28, 250, q, up=cy > 190)
         b += arrow(398, cy, 420, cy, INK, 4, 10)
-        b += rect(432, cy - 24, 84, 48, 24, mid(c), INK, 3) + T(474, cy + 8, kind, 21, 800, BLACK, "middle", maxw=74)
+        b += rect(432, cy - 24, 84, 48, 24, mid(c), INK, 3) + T(474, cy + 8, kind, 21, 800, WHITE, "middle", maxw=74)
         b += arrow(528, cy, 550, cy, INK, 4, 10)
         b += card(562, cy - 44, 226, 88, c, rx=20)
         b += circle(606, cy, 27, WHITE, INK, 3) + ic_ai(606, cy + 1, 0.62)

@@ -9,41 +9,18 @@ from icons import *
 from fig_stickers import ladybug, pencil
 
 
-def _pattern(color, seed):
-    """封面右半边撒一点小图案：加号、圆圈、小星星。"""
-    rnd = random.Random(seed)
-    c, o = mid(color), ""
-    for _ in range(26):
-        x, y = rnd.uniform(430, 1180), rnd.uniform(14, 196)
-        if 760 < x < 1170 and 34 < y < 180:
-            continue
-        k = rnd.choice("pcs")
-        if k == "p":
-            o += path(f"M {x - 6:.0f} {y:.0f} h 12 M {x:.0f} {y - 6:.0f} v 12", "none", c, 3, extra='opacity="0.6"')
-        elif k == "c":
-            o += circle(x, y, rnd.choice((4, 6)), "none", c, 3, extra='opacity="0.6"')
-        else:
-            o += sparkle(x, y, rnd.choice((7, 9)), c, 'opacity="0.7"')
-    return o
-
-
 def cover(title, folder, sub, color, art, seed=1):
-    gid = "cg"
-    b = (f'<defs><linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{bg(color)}"/>'
-         f'<stop offset="1" stop-color="{PAPER}"/></linearGradient></defs>')
-    b += rect(1, 1, 1198, 208, 28, f"url(#{gid})", mid(color), 2)
-    b += _pattern(color, seed)
-    b += T(60, 104, title, 60, 800, INK)
-    fw = tw(folder, 21, 700, mono=True) + 30
-    b += rect(60, 136, fw, 40, 12, WHITE, mid(color), 2.5) + Tm(60 + fw / 2, 163, folder, 21, 700, deep(color), "middle")
-    b += T(76 + fw, 163, sub, 21, 500, SUB, maxw=780 - 76 - fw)
-    # 一道光从左往右扫过封面
-    b += ('<clipPath id="cc"><rect x="1" y="1" width="1198" height="208" rx="28"/></clipPath>'
-          '<linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>'
-          '<stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>'
-          '<g clip-path="url(#cc)"><rect x="0" y="-40" width="180" height="300" fill="url(#gl)" transform="skewX(-20)" class="glint"/></g>')
-    b += path("M 60 188 h 120", "none", mid(color), 4, cap="butt", extra='filter="url(#glow)" class="glowpulse"')
-    b += art()
+    """封面：白底大圆角，右边两块浅色的大圆当背景，上面放一张小画。"""
+    b = ('<clipPath id="cc"><rect x="1" y="1" width="1198" height="208" rx="24"/></clipPath>')
+    b += rect(1, 1, 1198, 208, 24, PAPER, LINE, 2)
+    b += ('<g clip-path="url(#cc)">' + circle(1010, 40, 190, bg(color)) + circle(1170, 200, 110, bg(color), extra='opacity="0.8"')
+          + "</g>")
+    b += rect(60, 46, 44, 6, 3, mid(color))
+    b += T(60, 112, title, 56, 800, INK)
+    fw = tw(folder, 20, 700, mono=True) + 30
+    b += rect(60, 138, fw, 38, 19, bg(color)) + Tm(60 + fw / 2, 163, folder, 20, 700, deep(color), "middle")
+    b += T(76 + fw, 163, sub, 21, 500, SUB, maxw=760 - 76 - fw)
+    b += '<g class="bob">' + art() + "</g>"
     return frame(1200, 210, b, back="none", title=f"{title} {folder}：{sub}")
 
 
@@ -181,27 +158,33 @@ def footer():
     return frame(1200, 160, b, back="soft", animate=True, title="明天接着开")
 
 
-# ── 语言切换按钮：每一页右上角那颗。中文页放 lang-zh.svg（亮的是中文），英文页放 lang-en.svg ──
+# ── 语言切换按钮：每一页右上角那颗。中文页放 lang-zh.svg（选中的是中文），英文页放 lang-en.svg ──
 def lang_switch(cur):
-    W, H = 300, 52
-    on = {"zh": (110, 196), "en": (198, 292)}         # 两个格子的左右边界
-    b = path(chamfer(2, 2, W - 4, H - 4, 12), PAPER, "#334155", 2)
-    # 地球图标
-    b += (circle(30, 26, 13, "none", NEON, 2.4) + ellipse(30, 26, 5.5, 13, "none", NEON, 2)
-          + line(17, 26, 43, 26, NEON, 2) + path("M 19 19 h 22 M 19 33 h 22", "none", NEON, 1.6))
-    b += f'<text x="52" y="32" font-size="15" font-weight="700" fill="{SUB}" font-family="{MONO}">LANG</text>'
+    """Material 3 的分段按钮：外面一圈细线，选中的那一格是浅蓝底 + 对勾。"""
+    W, H = 268, 48
+    b = rect(1, 1, W - 2, H - 2, H / 2 - 1, WHITE, "#747775", 1.5)
+    b += line(134, 1, 134, H - 1, "#747775", 1.5)
+    # 左边：地球图标；中间分成「中文」「English」两格
+    segs = {"zh": (1, 134), "en": (134, W - 1)}
     for k, label, fam in (("zh", "中文", FONT_ZH), ("en", "English", FONT_EN)):
-        x0, x1 = on[k]
+        x0, x1 = segs[k]
         act = k == cur
-        b += path(chamfer(x0, 8, x1 - x0 - 4, H - 16, 8), NEON if act else "none", NEON if act else "#475569", 2,
-                  extra='filter="url(#glow)"' if act else "")
-        b += (f'<text x="{(x0 + x1 - 4) / 2}" y="32" font-size="16" font-weight="800" text-anchor="middle" '
-              f'fill="{BLACK if act else INK}" font-family="{fam}">{label}</text>')
-        if not act:      # 没亮的那一格：下面一条小光点在跑，提示「点这里切换」
-            b += line(x0 + 10, H - 12, x1 - 14, H - 12, NEON, 2, "3 9", 'class="flow"')
+        cx = (x0 + x1) / 2
+        if act:
+            clip = (f'<clipPath id="seg"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="{H / 2 - 1}"/></clipPath>')
+            b += clip + f'<g clip-path="url(#seg)">' + rect(x0, 1, x1 - x0, H - 2, 0, "#D3E3FD") + "</g>"
+            b += line(134, 1, 134, H - 1, "#747775", 1.5)
+            tx = cx + 10
+            b += path(f"M {tx - 44} 24 l 5 5 l 10 -11", "none", "#041E49", 2.4)
+            b += (f'<text x="{tx}" y="30" font-size="16" font-weight="500" text-anchor="middle" fill="#041E49" '
+                  f'font-family="{fam}">{label}</text>')
+        else:
+            b += (f'<text x="{cx}" y="30" font-size="16" font-weight="500" text-anchor="middle" fill="#1F1F1F" '
+                  f'font-family="{fam}">{label}</text>')
+            b += circle(cx, 40, 2.5, G_BLUE, extra='class="hop"')     # 没选中的那一格下面一颗小蓝点在跳：点这里切换
     title = "当前：中文 · 点击切换到 English" if cur == "zh" else "Current: English · click to switch to 中文"
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img">'
-            f'<title>{title}</title><defs>{DEFS}</defs><style>{ANIM}</style>{b}</svg>')
+            f'<title>{title}</title><style>{ANIM}</style>{b}</svg>')
 
 
 def build(root):

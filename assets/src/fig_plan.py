@@ -73,7 +73,7 @@ PX, PW, PY, PH = [36, 424, 838], [342, 368, 326], 62, 236
 
 def _head(x, text, c):
     w = tw(text, 17, 800) + 32
-    return rect(x + 20, PY - 17, w, 34, 17, mid(c), INK, 3) + T(x + 20 + w / 2, PY + 6, text, 17, 800, INK, "middle")
+    return rect(x + 20, PY - 17, w, 34, 17, mid(c)) + T(x + 20 + w / 2, PY + 6, text, 17, 800, INK if c == "yellow" else WHITE, "middle")
 
 
 def _parts_panel(c, items, note):
