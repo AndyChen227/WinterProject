@@ -6,7 +6,7 @@
 
 > Every illustration in the repo is an SVG drawn by these scripts, so the colors, lines, and the car all look the same. Python standard library only, nothing to install.
 >
-> Style: dark background, neon lines and chamfered panels, like a mech's dashboard; light pulses flow along the arrows, a scan line sweeps each panel, and the car blinks.
+> Style: Google-like and minimal: white background, big rounded corners, soft color blocks, thin lines, only Google blue/red/yellow/green. Motion is sparse and smooth: the car blinks, four colored dots hop, and a small dot travels along each arrow in turn.
 > Every picture is drawn twice: Chinese `xxx.svg` and English `xxx.en.svg`.
 
 ```bash
