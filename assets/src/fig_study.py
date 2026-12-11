@@ -35,7 +35,7 @@ def journey():
     b += ic_puzzle(92, 388, 0.5) + T(122, 395, "LeetCode：每天 1 题，用 C 写", 19, 700, deep("purple"))
     b += line(430, 388, 930, 388, mid("purple"), 3, "2 12") + T(1118, 395, "寒假结束前 50 题", 18, 600, deep("purple"), "end")
     b += rect(730, 420, 410, 44, 22, bg("orange"), mid("orange"), 2.5)
-    b += T(756, 449, "面试准备", 19, 700, deep("orange")) + line(850, 442, 1000, 442, mid("orange"), 3, "2 12")
+    b += T(756, 449, "面试准备", 19, 700, deep("orange"), maxw=120) + line(884, 442, 1000, 442, mid("orange"), 3, "2 12")
     b += T(1118, 449, "2027.01 – 03", 18, 600, deep("orange"), "end")
     b += T(60, 449, "这两条线一直陪着跑", 17, 500, FAINT)
     return frame(1200, 490, b, back="paper", title="学习路线：C 入门 → C 进阶 → ESP32 入门 → FreeRTOS → AI 宠物小车")
@@ -58,7 +58,7 @@ def note_compile():
     b += rect(746, 62, 108, 34, 17, WHITE, INK, 2.5) + Tm(800, 85, "./hello", 17, 800, deep("yellow"), "middle")
     b += T(800, 168, "运行", 17, 700, SUB, "middle")
     b += carrow(600, 204, 400, 276, 200, 204, deep("pink"), 4, 12, dash="3 9")
-    b += rect(250, 236, 300, 38, 19, bg("pink"), mid("pink"), 2.5) + T(400, 262, "改了代码？一定要重新 make", 17, 700, deep("pink"), "middle")
+    b += rect(250, 236, 300, 38, 19, bg("pink"), mid("pink"), 2.5) + T(400, 262, "改了代码？一定要重新 make", 17, 700, deep("pink"), "middle", maxw=280)
     return frame(1200, 300, b, back="paper", title="写 → 编译 → 运行：hello.c 经过 make 变成程序 hello，再用 ./hello 运行")
 
 

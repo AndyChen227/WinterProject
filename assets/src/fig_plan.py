@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """计划用的图：台阶总览，每一关一张卡片（用到什么 + 学什么 = 看到什么）。输出到 plan/img/。"""
 from kit import *
+import kit
 from icons import *
 from levels import LEVELS, REAL
 import fig_bom as P        # 零件小画，和采购清单那张货架图是同一套
@@ -40,15 +41,19 @@ def stairs():
         b += path(d, mid(c), INK, 3) + rect(x + 1.5, t + 16, sw_ - 3, ground - t - 17.5, 0, bg(c))
         cx = x + sw_ / 2
         b += circle(cx, t, 20, WHITE, INK, 3) + T(cx, t + 8, lv["key"], 23, 800, deep(c), "middle")
-        b += T(cx, t + 54, lv["name"], 20, 800, INK, "middle")
-        w = tw(lv["skill"], 15, 700) + 24
-        b += rect(cx - w / 2, t + 68, w, 28, 14, WHITE, mid(c), 2.5) + T(cx, t + 88, lv["skill"], 15, 700, deep(c), "middle")
-        b += _stars(cx, t + 114, lv["stars"], more=lv["key"] == "8")
+        names = wrap(lv["name"], 18, 800, sw_ - 16)
+        k = 0 if len(names) == 1 else 20                  # 英文名字拆成两行时，下面往下挪
+        for j, nm in enumerate(names):
+            b += T(cx, t + 54 + j * 21, nm, 20 if k == 0 and kit.LANG != "en" else 18, 800, INK, "middle", maxw=sw_ - 12)
+        w = tw(lv["skill"], 15, 700, maxw=sw_ - 30) + 24
+        b += rect(cx - w / 2, t + 68 + k, w, 28, 14, WHITE, mid(c), 2.5) + T(cx, t + 88 + k, lv["skill"], 15, 700, deep(c), "middle", maxw=sw_ - 30)
+        b += _stars(cx, t + 114 + k, lv["stars"], more=lv["key"] == "8")
     # 检查站的小路牌：插在第 1 关和第 2 关之间
     px = x0 + sw_ - 22
     b += line(px, top(0), px, top(0) - 44, INK, 3.5)
-    b += rect(px - 56, top(0) - 70, 112, 30, 15, WHITE, INK, 2.5, extra='stroke-dasharray="6 4"')
-    b += T(px, top(0) - 49, "检查站 · 验货", 14, 700, INK, "middle")
+    sw2 = max(112, tw("检查站 · 验货", 14, 700, maxw=150) + 24)
+    b += rect(px - sw2 / 2, top(0) - 70, sw2, 30, 15, WHITE, INK, 2.5, extra='stroke-dasharray="6 4"')
+    b += T(px, top(0) - 49, "检查站 · 验货", 14, 700, INK, "middle", maxw=150)
     # 起点的小车，终点的旗
     b += mascot(22, ground - 113, 0.5, "fire", shadow=False)
     b += bubble(24, 326, 104, 40, "出发！", 20, tail="bl")
@@ -80,8 +85,8 @@ def _parts_panel(c, items, note):
     for i, (fn, name) in enumerate(items):
         cx = x + 14 + cell * (i + 0.5)
         b += g(fn(), f"translate({cx:.1f} {PY + 92}) scale({s})")
-        b += T(cx, PY + 172, name, 15 if n > 3 else 16, 700, INK, "middle")
-    b += T(x + w / 2, PY + 210, note, 15, 500, SUB, "middle")
+        b += T(cx, PY + 172, name, rowsize([nm for _, nm in items], 15 if n > 3 else 16, 700, cell - 8), 700, INK, "middle", maxw=cell - 8)
+    b += T(x + w / 2, PY + 210, note, 15, 500, SUB, "middle", maxw=w - 30)
     return b
 
 
@@ -91,7 +96,7 @@ def _concept_panel(c, name, full, text, diagram, head="只学一样新东西"):
     b += T(x + 26, PY + 64, name, 34, 800, deep(c))
     if full:
         b += T(x + 26 + tw(name, 34, 800) + 12, PY + 62, full, 16, 600, SUB)
-    b += T(x + 26, PY + 94, text, 16, 600, INK)
+    b += T(x + 26, PY + 94, text, 16, 600, INK, maxw=w - 44)
     b += g(diagram(c), f"translate({x + 20} {PY + 110})")       # 小图：328 × 112
     return b
 
@@ -100,7 +105,8 @@ def _scene_panel(c, scene, cap1, cap2):
     x, w = PX[2], PW[2]
     b = card(x, PY, w, PH, "white") + _head(x, "做完你会看到", c)
     b += g(scene(c), f"translate({x + 14} {PY + 26})")          # 小画：298 × 146
-    b += T(x + w / 2, PY + PH - 36, cap1, 16, 800, INK, "middle") + T(x + w / 2, PY + PH - 13, cap2, 15, 500, SUB, "middle")
+    b += (T(x + w / 2, PY + PH - 36, cap1, 16, 800, INK, "middle", maxw=w - 24)
+          + T(x + w / 2, PY + PH - 13, cap2, 15, 500, SUB, "middle", maxw=w - 24))
     return b
 
 
@@ -277,13 +283,14 @@ def s_chat(c):
 # ───────────────────────── 第 6 关 · 听指挥 ─────────────────────────
 def d_rtos(c):
     b = ""
+    lw = 62 if kit.LANG == "en" else 40          # 英文的任务名长一点，左边多留点地方
     for i, (name, lc) in enumerate((("音频", "pink"), ("网络", "green"), ("显示", "yellow"), ("电机", "purple"))):
         y = 2 + i * 28
         b += T(0, y + 16, name, 14, 800, INK)
-        b += rect(40, y, 218, 22, 11, WHITE, INK, 2.2)
-        b += line(54, y + 11, 244, y + 11, mid(lc), 9, "14 14", 'class="roll"')
+        b += rect(lw, y, 258 - lw, 22, 11, WHITE, INK, 2.2)
+        b += line(lw + 14, y + 11, 244, y + 11, mid(lc), 9, "14 14", 'class="roll"')
     b += path("M 268 4 q 10 0 10 10 v 30 q 0 10 9 10 q -9 0 -9 10 v 30 q 0 10 -10 10", "none", SUB, 2.5)
-    for i, ch in enumerate("同时跑"):
+    for i, ch in enumerate(["all", "at", "once"] if kit.LANG == "en" else "同时跑"):
         b += T(308, 38 + i * 20, ch, 16, 800, INK, "middle")
     return b
 
@@ -325,12 +332,22 @@ def d_menu(c):
             (("记得聊过啥", "green"), ("会发呆", "gray"), ("摸头有反应", "orange")),
             (("更多动画", "blue"), ("手机配网", "green"), ("自己的 PCB", "purple")))
     b = ""
+    fs = 12 if kit.LANG == "en" else 14
+    mw = 200 if kit.LANG == "en" else None
+    if kit.LANG == "en":                     # 英文词长短不一，按 328 宽重新排成三行
+        items, rows, cur, cw = [it for row in rows for it in row], [], [], 0
+        for it in items:
+            w = tw(it[0], fs, 700, maxw=mw) + 20
+            if cur and cw + w > 370:          # 估宽偏保守，实际比估的窄
+                rows.append(cur); cur, cw = [], 0
+            cur.append(it); cw += w + 6
+        rows.append(cur)
     for r, row in enumerate(rows):
         x = 0
         for text, cc in row:
-            w = tw(text, 14, 700) + 24
-            b += rect(x, r * 37, w, 29, 14.5, WHITE, deep(cc), 2) + T(x + w / 2, r * 37 + 20, text, 14, 700, deep(cc), "middle")
-            x += w + 8
+            w = tw(text, fs, 700, maxw=mw) + (20 if kit.LANG == "en" else 24)
+            b += rect(x, r * 37, w, 29, 14.5, WHITE, deep(cc), 2) + T(x + w / 2, r * 37 + 20, text, fs, 700, deep(cc), "middle", maxw=mw)
+            x += w + (6 if kit.LANG == "en" else 8)
     return b
 
 

@@ -47,7 +47,7 @@ def how_it_talks():
         b += circle(x + 46, 493, 28, WHITE, INK, 3) + icon(x + 46, 493) + T(x + 86, 501, label, 21, 800, INK)
     # 延迟
     b += rect(830, 452, 320, 82, 20, PAPER, FAINT, 2.5, extra='stroke-dasharray="7 7"')
-    b += T(852, 486, "从你说完到它开口的这段时间", 17, 500, SUB) + T(852, 514, "叫「端到端延迟」，越短越自然", 17, 700, INK)
+    b += T(852, 486, "从你说完到它开口的这段时间", 17, 500, SUB, maxw=282) + T(852, 514, "叫「端到端延迟」，越短越自然", 17, 700, INK, maxw=282)
     return frame(1200, 566, b, back="paper", title="一次对话：你说话 → 小车录音发给电脑 → 电脑识别、思考、合成 → 小车开口、换表情、动起来")
 
 
@@ -55,7 +55,7 @@ def how_it_talks():
 def _part(x, y, color, icon, name, sub, dash=None, w=290, h=92):
     o = card(x, y, w, h, color, dash=dash)
     o += circle(x + 50, y + h / 2, 31, WHITE, INK, 3) + icon(x + 50, y + h / 2)
-    o += T(x + 94, y + h / 2 - 5, name, 21, 800, INK) + T(x + 94, y + h / 2 + 22, sub, 16, 500, SUB)
+    o += T(x + 94, y + h / 2 - 5, name, 21, 800, INK, maxw=w - 106) + T(x + 94, y + h / 2 + 22, sub, 16, 500, SUB, maxw=w - 106)
     return o
 
 
@@ -107,7 +107,7 @@ def software():
     b = ""
     # 左：小车上
     b += rect(40, 44, 690, 566, 26, "#FFF7FA", mid("pink"), 2.5, extra='stroke-dasharray="9 8"')
-    b += mini_face(86, 92, 24, "happy") + T(124, 92, "小车上的程序", 25, 800, INK) + Tm(292, 91, "firmware/", 18, 700, deep("pink"))
+    b += mini_face(86, 92, 24, "happy") + T(124, 92, "小车上的程序", 25, 800, INK) + Tm(138 + tw("小车上的程序", 25, 800), 91, "firmware/", 18, 700, deep("pink"))
     b += T(124, 118, "C + FreeRTOS：四个任务同时跑", 16, 500, SUB)
     tasks = [(66, 142, "pink", lambda x, y: ic_mic(x, y, 0.75), "音频任务", "录音、播放"),
              (404, 142, "green", lambda x, y: ic_wifi(x, y - 2, 0.7), "网络任务", "连 Wi-Fi、收发消息"),
@@ -119,7 +119,7 @@ def software():
     for (x1, y1, x2, y2) in ((330, 250, 300, 240), (440, 250, 470, 240), (330, 288, 300, 298), (440, 288, 470, 298)):
         b += line(x1, y1, x2, y2, deep("yellow"), 3.5)
     # 状态机
-    b += T(66, 434, "整机状态机", 19, 800, INK) + T(172, 434, "每个状态一个表情", 16, 500, SUB)
+    b += T(66, 434, "整机状态机", 19, 800, INK) + T(80 + tw("整机状态机", 19, 800), 434, "每个状态一个表情", 16, 500, SUB)
     states = [(132, "待机", "sleepy"), (300, "听", "happy"), (468, "想", "think"), (636, "说 / 动", "joy")]
     for i, (x, name, face) in enumerate(states):
         b += circle(x, 512, 40, WHITE, INK, 3) + mini_face(x, 518, 27, face) + T(x, 580, name, 18, 800, INK, "middle")
@@ -172,7 +172,7 @@ def modules():
         x, y = cx[col], cy[r]
         b += card(x, y, W, H, c)
         b += circle(x + 34, y + 36, 21, mid(c), INK, 3) + T(x + 34, y + 45, n, 24, 800, INK, "middle")
-        b += T(x + 64, y + 44, name, 21, 800, INK)
+        b += T(x + 64, y + 44, name, 21, 800, INK, maxw=W - 74)
         b += pill(x + W - 16 - (tw(stage, 15, 700) + 24) / 2, y + 76, stage, "white", 15, 12, h=26)
     lx = 40
     b += T(lx, 492, "颜色 = 主要在第几关做：", 16, 600, SUB)
@@ -204,14 +204,14 @@ def smart_answers():
     for cy, c, q, kind, model, m_sub, how, h_sub, face, f_name in rows:
         b += _ask(136, cy - 28, 250, q, up=cy > 190)
         b += arrow(398, cy, 420, cy, INK, 4, 10)
-        b += rect(432, cy - 24, 84, 48, 24, mid(c), INK, 3) + T(474, cy + 8, kind, 21, 800, INK, "middle")
+        b += rect(432, cy - 24, 84, 48, 24, mid(c), INK, 3) + T(474, cy + 8, kind, 21, 800, BLACK, "middle", maxw=74)
         b += arrow(528, cy, 550, cy, INK, 4, 10)
         b += card(562, cy - 44, 226, 88, c, rx=20)
         b += circle(606, cy, 27, WHITE, INK, 3) + ic_ai(606, cy + 1, 0.62)
-        b += T(644, cy - 4, model, 21, 800, INK) + T(644, cy + 22, m_sub, 15, 500, SUB)
+        b += T(644, cy - 4, model, 21, 800, INK, maxw=136) + T(644, cy + 22, m_sub, 15, 500, SUB, maxw=136)
         b += arrow(800, cy, 822, cy, INK, 4, 10)
         b += card(834, cy - 44, 236, 88, "white", rx=20)
-        b += T(856, cy - 4, how, 21, 800, deep(c)) + T(856, cy + 22, h_sub, 15, 500, SUB)
+        b += T(856, cy - 4, how, 21, 800, deep(c), maxw=200) + T(856, cy + 22, h_sub, 15, 500, SUB, maxw=200)
         b += mini_face(1122, cy - 6, 30, face) + T(1122, cy + 46, f_name, 15, 700, SUB, "middle")
     b += rect(136, 340, 934, 44, 22, PAPER, FAINT, 2.5, extra='stroke-dasharray="7 7"')
     b += T(603, 368, "谁来判断难不难、具体用哪两个模型：做到第 8 关再定，按当时的速度和价格挑", 16, 600, SUB, "middle")

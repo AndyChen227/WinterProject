@@ -1,5 +1,7 @@
 <!-- assets/ — Shared artwork and the scripts that draw it -->
 
+<p align="right"><a href="README.en.md"><img src="deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../README.md) › 🎨 图库</sub>
 
 <img src="img/cover.svg" alt="图库 assets/：贴纸、插图和画它们的脚本" width="100%">
@@ -8,7 +10,7 @@
 | :-: | --- | --- |
 | 🏠 | 首页用的图：横幅、认识小车、路线图、仓库地图 | [`home/`](home) |
 | 🐱 | 六张小车贴纸 | [`stickers/`](stickers) |
-| 〰️ | 分隔线和页脚 | [`deco/`](deco) |
+| 〰️ | 分隔线、页脚、中英切换按钮 | [`deco/`](deco) |
 | 🖌️ | 画这些图的脚本 | [`src/`](src) |
 
 <sub>只有一页用的图不放这里，放在那一页旁边的 <code>img/</code> 里：比如每个文件夹的封面、图解的四张图、采购清单的货架图。</sub>
