@@ -1,3 +1,5 @@
+<p align="right"><a href="README.en.md"><img src="../../assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
+
 <sub>[🏠 首页](../../README.md) › [📅 每日记录](../README.md) › 🐛 踩坑记录</sub>
 
 <img src="img/cover.svg" alt="踩坑记录 journal/pitfalls/：一个问题一篇" width="100%">
