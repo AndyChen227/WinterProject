@@ -6,7 +6,7 @@
   这段注释在 GitHub 上不会显示，可以留着也可以删
 -->
 
-<sub>[🏠 首页](../../../README.md) › [📚 学习](../../README.md) › [<📘 01 · C 入门>](../README.md) › 笔记</sub>
+<sub>[🏠 首页](../../../README.zh.md) › [📚 学习](../../README.zh.md) › [<📘 01 · C 入门>](../README.zh.md) › 笔记</sub>
 
 # <编号> · <知识点名称>
 
@@ -51,4 +51,4 @@
 
 ---
 
-<p align="center"><sub><a href="../README.md">↩ 回到 <📘 01 · C 入门></a></sub></p>
+<p align="center"><sub><a href="../README.zh.md">↩ 回到 <📘 01 · C 入门></a></sub></p>

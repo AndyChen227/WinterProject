@@ -1,53 +1,55 @@
 <!-- plan/ — Build roadmap: eight levels, one page each -->
 
-<sub>[🏠 首页](../README.md) › 🗺️ 计划</sub>
+<p align="right"><a href="README.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<img src="img/cover.svg" alt="计划 plan/：八关，一关一页，做完打勾" width="100%">
+<sub>[🏠 Home](../README.md) › 🗺️ Roadmap</sub>
 
-> 从「灯会亮」到「像宠物」，分成八关，一关一页。**做完一条打一个勾，一页全勾完，就把[首页的路线图](../README.md#now)往前挪一格。**
+<img src="img/cover.en.svg" alt="Roadmap plan/: eight levels, one page each, check items off as you go" width="100%">
 
-<img src="img/stairs.svg" alt="八关台阶：会亮、有脸、会动、会听会说、会聊天、听指挥、下地跑、像宠物，一关只学一样新东西" width="100%">
+> From "the light turns on" to "it's like a pet", split into eight levels, one page each. **Check off each item when it's done. Once a page is fully checked, move the [roadmap on Home](../README.md#now) forward one step.**
 
-| 关 | 名字 | 做完你会看到 | 只学一样新东西 | 难度 |
+<img src="img/stairs.en.svg" alt="The eight-level staircase: Light Up, Get a Face, Get Moving, Hear & Speak, Chat, Follow Orders, Hit the Road, Be a Pet; each level teaches only one new thing" width="100%">
+
+| Level | Name | When it's done you'll see | The one new thing | Difficulty |
 | :-: | --- | --- | --- | :-: |
-| 1 | [**会亮**](1-light.md) | 按一下按键，灯换颜色；电脑上能看到它打印的字 | GPIO | ★ |
-| 🔍 | [**验货**](1.5-checkout.md)<br><sub>检查站</sub> | 烧上别人做好的小智固件，麦克风、喇叭、屏幕都是好的 | 不学新的，也不写代码 | — |
-| 2 | [**有脸**](2-face.md) | 屏幕上有一张脸，会换表情、会眨眼 | SPI，加现成的图形库 | ★★ |
-| 3 | [**会动**](3-wheels.md) | 一条命令，电机就转：前进、后退、转圈，到时间自己停 | PWM | ★★ |
-| 4 | [**会听会说**](4-voice.md) | 录 3 秒你的声音，再原样播出来 | I2S，加数组和缓冲区 | ★★★ |
-| 5 | [**会聊天**](5-chat.md) | 按住按键说一句话，它用声音回答你<br><sub>回答来自 DeepSeek / Claude</sub> | Wi-Fi，加电脑上的 Python 服务 | ★★★ |
-| 6 | [**听指挥**](6-command.md) | 说「转个圈」它就转，说话时表情跟着变 | FreeRTOS 多任务 | ★★★★ |
-| 7 | [**下地跑**](7-drive.md) | 拔掉线在桌上跑，不重启，断网自己停 | 供电 | ★★★ |
-| 8 | [**像宠物**](8-pet.md)<br><sub>挑着做</sub> | 喊名字就醒，没人理会发呆，摸头有反应，难题也答得好 | 每条各学一样 | ★★★&nbsp;起 |
+| 1 | [**Light Up**](1-light.md) | Press the button and the light changes color; text it prints shows up on the computer | GPIO | ★ |
+| 🔍 | [**Parts Check**](1.5-checkout.md)<br><sub>Checkpoint</sub> | Flash the ready-made Xiaozhi firmware; the mic, speaker and screen all work | Nothing new, and no code to write | — |
+| 2 | [**Get a Face**](2-face.md) | A face on the screen that changes expressions and blinks | SPI, plus an off-the-shelf graphics library | ★★ |
+| 3 | [**Get Moving**](3-wheels.md) | One command and the motors turn: forward, backward, spin, and stop on their own when time's up | PWM | ★★ |
+| 4 | [**Hear & Speak**](4-voice.md) | Record 3 seconds of your voice and play it back exactly | I2S, plus arrays and buffers | ★★★ |
+| 5 | [**Chat**](5-chat.md) | Hold the button, say something, and it answers out loud<br><sub>Answers come from DeepSeek / Claude</sub> | Wi-Fi, plus a Python service on the computer | ★★★ |
+| 6 | [**Follow Orders**](6-command.md) | Say "spin around" and it spins; its expression changes as it talks | FreeRTOS multitasking | ★★★★ |
+| 7 | [**Hit the Road**](7-drive.md) | Unplugged, it drives around the desk without rebooting, and stops by itself if the network drops | Power | ★★★ |
+| 8 | [**Be a Pet**](8-pet.md)<br><sub>pick and choose</sub> | Wakes when you call its name, zones out when ignored, reacts to head pats, handles hard questions well | One new thing per item | ★★★&nbsp;+ |
 
-## 📏 三条规矩
+## 📏 Three rules
 
-| 1️⃣ 一关只学一样新东西 | 2️⃣ 做完要看得见、听得到 | 3️⃣ 只把正在做的这一关写细 |
+| 1️⃣ One new thing per level | 2️⃣ Results you can see and hear | 3️⃣ Only detail the current level |
 | :-: | :-: | :-: |
-| 上一关没做稳，不开下一关 | 拍下来，记进 [`journal/`](../journal) | 后面的关，做到了再补详细步骤 |
+| Don't start the next level until the last one is solid | Film it and log it in [`journal/`](../journal/README.md) | Later levels get their step-by-step once I reach them |
 
 > [!TIP]
-> **为什么是这个顺序**：先在面包板上把每样东西单独跑通（第 1–6 关），软件全能用了再装上车身（第 7 关）。做成的开源项目（小智 xiaozhi-esp32、ESP-SparkBot、aibot、esp32-s3-ai-robot 等）都是这么走的，调研见[这份文档](https://claude.ai/artifact/2MzYh5NDjD8tnHYwonAe8V)。
+> **Why this order**: first get each part working on its own on a breadboard (Levels 1–6), and only once all the software works, put it on the car body (Level 7). Successful open-source projects (Xiaozhi AI xiaozhi-esp32, ESP-SparkBot, aibot, esp32-s3-ai-robot, etc.) all went this way; my research is in [this document](https://claude.ai/artifact/2MzYh5NDjD8tnHYwonAe8V).
 >
-> **为什么先点灯、后验货**：第 1 关只要一块主控板和一根线，板子一到就能开始；验货要等麦克风、功放、屏幕到货并焊好排针。
+> **Why the light comes before the Parts Check**: Level 1 needs just one main board and a cable, so I can start the day the board arrives. The Parts Check has to wait until the mic, amp and screen arrive and their pin headers are soldered on.
 
-<sub>每一关属于[九个模块](../docs/4-modules.md)里的哪一个，写在那一页上方的小表里。</sub>
+<sub>Which of the [nine modules](../docs/4-modules.md) each level belongs to is shown in the small table at the top of its page.</sub>
 
 <a id="show"></a>
 
-## 🎬 一路上都在做：把它讲清楚
+## 🎬 All along the way: explain it clearly
 
-<img src="../assets/stickers/go.svg" alt="开工！" width="120" align="right">
+<img src="../assets/stickers/go.en.svg" alt="Let's go!" width="120" align="right">
 
-这是第 9 个模块「文档与展示」，不属于哪一关，从第一天起随手做：
+This is module 9, "Docs & Demo". It doesn't belong to any level; I do it as I go, from day one:
 
-- [ ] 每个模块做完写一篇踩坑记录（[`journal/pitfalls/`](../journal/pitfalls)）：遇到什么问题、怎么定位、怎么解决
-- [ ] 系统框图和接线图（[`hardware/`](../hardware)）
-- [ ] 实测数据：对话延迟、峰值电流、续航、帧率
-- [ ] 演示视频（传到 B 站 / YouTube，链接放首页成绩单）
-- [ ] [首页「成绩单」](../README.md#results)填上数据
-- [ ] 中英文简历各写一条项目经历
+- [ ] A pitfall note for each finished module ([`journal/pitfalls/`](../journal/pitfalls/README.md)): what went wrong, how I tracked it down, how I fixed it
+- [ ] System block diagram and wiring diagrams ([`hardware/`](../hardware/README.md))
+- [ ] Measured data: conversation latency, peak current, battery life, frame rate
+- [ ] Demo video (uploaded to Bilibili / YouTube, link on the Home Scorecard)
+- [ ] Fill in the data on the [Home "Scorecard"](../README.md#results)
+- [ ] A project entry for my résumé, in both Chinese and English
 
-<img src="../assets/deco/divider-tracks.svg" alt="" width="100%">
+<img src="../assets/deco/divider-tracks.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="1-light.md">第 1 关 · 会亮 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🏠 Home</a> &nbsp;·&nbsp; <a href="1-light.md">Level 1 · Light Up →</a></sub></p>

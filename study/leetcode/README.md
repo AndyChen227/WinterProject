@@ -1,48 +1,50 @@
-<sub>[🏠 首页](../../README.md) › [📚 学习](../README.md) › 🧩 刷题</sub>
+<p align="right"><a href="README.zh.md"><img src="../../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-# 🧩 LeetCode（C 语言）
+<sub>[🏠 Home](../../README.md) › [📚 Study](../README.md) › 🧩 LeetCode practice</sub>
 
-> 每天 1 题，用 C 写，一题一个文件。
+# 🧩 LeetCode (in C)
 
-| 🎯 目标 | 📄 文件名 | 💬 开头注释 |
+> One problem a day, written in C, one file per problem.
+
+| 🎯 Goal | 📄 File name | 💬 Header comment |
 | --- | --- | --- |
-| 每天 1 题<br>寒假结束前 50 题 | `<题号>-<题目英文名>.c`<br><sub>例如 `0001-two-sum.c`</sub> | 题目链接、思路<br>时间 / 空间复杂度 |
+| 1 problem a day<br>50 problems before winter break ends | `<number>-<english-title>.c`<br><sub>e.g. `0001-two-sum.c`</sub> | Problem link, approach<br>Time / space complexity |
 
 > [!TIP]
-> 嵌入式面试最常考：数组、链表、字符串、位运算、栈和队列。先刷这几类，再碰树和动态规划。
+> Most common in embedded interviews: arrays, linked lists, strings, bit manipulation, stacks and queues. Do these first, then move on to trees and dynamic programming.
 
 <a id="flow"></a>
 
-## 🔁 每刷完一题
+## 🔁 After each problem
 
-| | 步骤 | 做什么 |
+| | Step | What to do |
 | :-: | --- | --- |
-| 📄 | **1.&nbsp;建文件** | 复制 [`TEMPLATE.c`](TEMPLATE.c)，按 `<题号>-<题目英文名>.c` 命名<br><sub>例如 `0001-two-sum.c`</sub> |
-| ⌨️ | **2.&nbsp;写题解** | 先填开头注释，再写代码，在 LeetCode 上提交通过<br><sub>开头注释：题目链接、思路、时间 / 空间复杂度</sub> |
-| 📒 | **3.&nbsp;记一行** | 在下面的 [记录](#log) 表里加一行，把「已刷」的数字加 1 |
-| 🚀 | **4.&nbsp;提交** | `git add . && git commit -m "leetcode: 0001 two sum" && git push` |
+| 📄 | **1.&nbsp;Create the file** | Copy [`TEMPLATE.c`](TEMPLATE.c), name it `<number>-<english-title>.c`<br><sub>e.g. `0001-two-sum.c`</sub> |
+| ⌨️ | **2.&nbsp;Write the solution** | Fill in the header comment first, then the code, and get it accepted on LeetCode<br><sub>Header comment: problem link, approach, time / space complexity</sub> |
+| 📒 | **3.&nbsp;Log a row** | Add a row to the [Log](#log) table below and bump the "Solved" count by 1 |
+| 🚀 | **4.&nbsp;Commit** | `git add . && git commit -m "leetcode: 0001 two sum" && git push` |
 
 <a id="log"></a>
 
-## 📒 记录
+## 📒 Log
 
-**已刷 0 / 50**
+**Solved 0 / 50**
 
-| # | 题目 | 难度 | 类型 | 代码 | 日期 |
+| # | Problem | Difficulty | Type | Code | Date |
 | :-: | --- | :-: | --- | :-: | :-: |
-| | <sub>还没有记录，刷完第一题后在这里加一行</sub> | | | | |
+| | <sub>Nothing yet; add a row here after the first problem</sub> | | | | |
 
-<sub>难度：🟢 简单 · 🟡 中等 · 🔴 困难　｜　类型：数组 · 链表 · 字符串 · 位运算 · 栈和队列 · 树 · 动态规划</sub>
+<sub>Difficulty: 🟢 Easy · 🟡 Medium · 🔴 Hard　｜　Type: Array · Linked list · String · Bit manipulation · Stack & queue · Tree · Dynamic programming</sub>
 
 <details>
-<summary>📋 <b>一行记录怎么写</b>（点开复制）</summary>
+<summary>📋 <b>How to write a log row</b> (click to copy)</summary>
 
 ```
-| 0001 | [Two Sum](题目链接) | 🟢 | 数组 | [💾](0001-two-sum.c) | 12-01 |
+| 0001 | [Two Sum](problem-link) | 🟢 | Array | [💾](0001-two-sum.c) | 12-01 |
 ```
 
 </details>
 
-<img src="../../assets/deco/divider.svg" alt="" width="100%">
+<img src="../../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 📚 学习</a> &nbsp;·&nbsp; <a href="../../README.md">🏠 首页</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 📚 Study</a> &nbsp;·&nbsp; <a href="../../README.md">🏠 Home</a></sub></p>

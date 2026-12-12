@@ -1,86 +1,88 @@
-<sub>[🏠 首页](../README.md) › [🗺️ 计划](README.md) › 第 2 关</sub>
+<p align="right"><a href="2-face.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-# 第 2 关 · 有脸
+<sub>[🏠 Home](../README.md) › [🗺️ Roadmap](README.md) › Level 2</sub>
 
-<img src="../assets/home/roadmap/at-2.svg" alt="路线图：现在在第 2 关「有脸」" width="100%">
+# Level 2 · Get a Face
 
-> 🎯 **做完之后**：屏幕上有一张脸，会换表情、会眨眼。别的模块喊一声 `set_emotion("happy")`，它就换。
+<img src="../assets/home/roadmap/at-2.en.svg" alt="Roadmap: currently at Level 2, Get a Face" width="100%">
 
-<img src="img/level-2.svg" alt="第 2 关：用到屏幕和主控板；只学 SPI，跟着节拍一位一位把画面送给屏幕；做完屏幕上有一张脸，会换表情、会眨眼" width="100%">
+> 🎯 **When it's done**: a face on the screen that changes expressions and blinks. When another module calls `set_emotion("happy")`, it switches.
 
-| ⭐ 难度 | 📚 先学会 | 🧩 模块 |
+<img src="img/level-2.en.svg" alt="Level 2: uses the screen and the main board; teaches only SPI, sending the image to the screen bit by bit in time with a clock; when done, the screen shows a face that changes expressions and blinks" width="100%">
+
+| ⭐ Difficulty | 📚 Learn first | 🧩 Module |
 | :-: | --- | --- |
-| ★★ | [C 进阶](../study/02-c-advanced)：结构体、指针<br>[ESP32 入门](../study/03-esp32-basics)：SPI、LVGL、Flash 和 PSRAM 的区别 | 😊 2 表情显示 |
+| ★★ | [Advanced C](../study/02-c-advanced/README.md): structs, pointers<br>[ESP32 Basics](../study/03-esp32-basics/README.md): SPI, LVGL, Flash vs. PSRAM | 😊 2 Facial expressions |
 
-<sub>屏幕的线不用动，还是[验货时的接法](../hardware/wiring)。</sub>
+<sub>No need to touch the screen wiring; it stays [as wired for the Parts Check](../hardware/wiring/README.md).</sub>
 
-## ✅ 清单
+## ✅ Checklist
 
-**① 让屏幕亮**
+**① Get the screen to light up**
 
-- [ ] SPI 驱动 ST7789 屏（320×240），刷一张图
+- [ ] Drive the ST7789 screen (320×240) over SPI and draw an image
 
-**② 画出几张脸**
+**② Draw a few faces**
 
-- [ ] 接入 LVGL，显示 3–4 个静态表情（开心、难过、思考、困）
+- [ ] Hook up LVGL and show 3–4 static expressions (happy, sad, thinking, sleepy)
 
-**③ 让脸动起来**
+**③ Bring the face to life**
 
-- [ ] 表情动画：眨眼、说话时嘴巴动。身体整张图只画一次，之后只重画眼睛和嘴巴那一小块（局部刷新）
+- [ ] Expression animation: blinking, mouth moving while talking. Draw the full body image only once, then redraw only the small eye and mouth areas (partial refresh)
 
-**④ 留一个接口**
+**④ Leave an interface**
 
-- [ ] 对外提供 `set_emotion(name)` 接口，供 AI 和状态机调用
+- [ ] Expose a `set_emotion(name)` interface for the AI and the state machine to call
 
-## 🧪 怎么算过关
+## 🧪 How to pass
 
-| | 看到什么 |
+| | What you see |
 | :-: | --- |
-| 🖥️ | 屏幕上的脸是自己的程序画的，不是小智固件的 |
-| 😊 | 一条命令换一个表情 |
-| 👀 | 放着不管，它自己会眨眼 |
-| 📸 | 拍一小段，记进当天的[记录](../journal) |
+| 🖥️ | The face on screen is drawn by my own program, not the Xiaozhi firmware |
+| 😊 | One command, one expression change |
+| 👀 | Left alone, it blinks on its own |
+| 📸 | Film a short clip and log it in that day's [journal](../journal/README.md) |
 
 <details>
-<summary>🧷 <b>小智在这块屏上用的设置（可以当起点）</b></summary>
+<summary>🧷 <b>Settings Xiaozhi uses for this screen (a good starting point)</b></summary>
 
-| | 小智的值 |
+| | Xiaozhi's value |
 | --- | --- |
-| 分辨率 | 宽 240 × 高 320（竖着的） |
-| 反色 | 开 |
-| 颜色顺序 | RGB |
-| 镜像、交换 XY | 都关 |
-| SPI | 模式 0，40 MHz |
+| Resolution | 240 wide × 320 high (portrait) |
+| Invert colors | On |
+| Color order | RGB |
+| Mirror, swap XY | Both off |
+| SPI | Mode 0, 40 MHz |
 
-<sub>来源：小智固件 <a href="https://github.com/78/xiaozhi-esp32/blob/64fce182127080bcb7854c13206dc37a60ccd217/main/boards/bread-compact-wifi-lcd/config.h"><code>config.h</code></a> 里 <code>ST7789 240*320, IPS</code> 那一段，和同一文件夹的 <code>compact_wifi_board_lcd.cc</code>（2026-12-06 读的版本）。</sub>
+<sub>Source: the <code>ST7789 240*320, IPS</code> section of the Xiaozhi firmware's <a href="https://github.com/78/xiaozhi-esp32/blob/64fce182127080bcb7854c13206dc37a60ccd217/main/boards/bread-compact-wifi-lcd/config.h"><code>config.h</code></a>, and <code>compact_wifi_board_lcd.cc</code> in the same folder (version read on 2026-12-06).</sub>
 
 </details>
 
 <details>
-<summary>📐 <b>算一算：屏幕要多少内存、能刷多快</b></summary>
+<summary>📐 <b>Quick math: how much memory the screen needs, how fast it can refresh</b></summary>
 
 | | |
 | --- | --- |
-| 一整屏 | 320×240 × 2 字节（RGB565）≈ 150 KB |
-| 放哪 | 芯片内部 512 KB 内存放得下但会很挤，所以帧缓存放 PSRAM（N16R8 有 8 MB，够用） |
-| 多快 | SPI 40 MHz 时整屏刷新最多约 30 帧/秒；只刷眼睛、嘴巴的小区域能轻松几十帧 |
-| 图存哪 | 角色图压缩后存 Flash；图太多就用屏幕板上的 microSD 卡槽 |
-| 几根线 | 屏幕 6 根（SCK、MOSI、CS、DC、RST、背光）。屏幕不带触摸，「摸摸头」用可选的电容触摸模块 |
+| One full screen | 320×240 × 2 bytes (RGB565) ≈ 150 KB |
+| Where it goes | It fits in the chip's internal 512 KB RAM but would be tight, so the frame buffer goes in PSRAM (the N16R8 has 8 MB, plenty) |
+| How fast | At 40 MHz SPI, a full-screen refresh tops out around 30 fps; refreshing only the small eye and mouth areas easily gets several tens of fps |
+| Where images live | Character images are compressed and stored in Flash; if there are too many, use the microSD slot on the screen board |
+| How many wires | 6 for the screen (SCK, MOSI, CS, DC, RST, backlight). The screen has no touch; "head pats" use the optional capacitive touch module |
 
 </details>
 
-## ⚠️ 先知道这几个坑
+## ⚠️ Known pitfalls
 
-| 可能遇到 | 怎么办 |
+| You might hit | What to do |
 | --- | --- |
-| 屏幕不亮，或者花屏 | 先烧回小智固件，看屏幕还好不好（验货时是好的），再查自己的引脚和初始化 |
-| 颜色像底片，或者红蓝反了 | 是「反色」和「颜色顺序」两个设置，对照上面小智用的值 |
-| 想横着显示，画面却是竖的 | 这块屏本身是竖的。横着用要打开「交换 XY」，再按需要镜像 |
+| Screen stays dark, or shows garbage | First flash the Xiaozhi firmware back to see if the screen is still OK (it was fine at the Parts Check), then check my own pins and init code |
+| Colors look like a photo negative, or red and blue are swapped | It's the "invert colors" and "color order" settings; compare with Xiaozhi's values above |
+| Want landscape, but the image is portrait | This screen is natively portrait. For landscape, turn on "swap XY", then mirror as needed |
 
-## 🪜 详细步骤
+## 🪜 Step-by-step
 
-_开始做这一关时，在这里一步一步补。_
+_When I start this level, I'll fill this in one step at a time._
 
-<img src="../assets/deco/divider-tracks.svg" alt="" width="100%">
+<img src="../assets/deco/divider-tracks.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="1.5-checkout.md">← 检查站 · 验货</a> &nbsp;·&nbsp; <a href="README.md">🗺️ 计划</a> &nbsp;·&nbsp; <a href="3-wheels.md">第 3 关 · 会动 →</a></sub></p>
+<p align="center"><sub><a href="1.5-checkout.md">← Checkpoint · Parts Check</a> &nbsp;·&nbsp; <a href="README.md">🗺️ Roadmap</a> &nbsp;·&nbsp; <a href="3-wheels.md">Level 3 · Get Moving →</a></sub></p>

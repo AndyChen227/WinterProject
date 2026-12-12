@@ -6,7 +6,7 @@
   这段注释在 GitHub 上不会显示
 -->
 
-<sub>[🏠 首页](../../README.md) › [📅 每日记录](../README.md) › [🐛 踩坑记录](README.md) › <问题简述></sub>
+<sub>[🏠 首页](../../README.zh.md) › [📅 每日记录](../README.zh.md) › [🐛 踩坑记录](README.zh.md) › <问题简述></sub>
 
 # <问题简述>
 

@@ -1,82 +1,84 @@
 <!-- bom/ — Parts list: what to buy, price, and purpose -->
 
-<sub>[🏠 首页](../README.md) › 🛒 采购清单</sub>
+<p align="right"><a href="README.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<img src="img/cover.svg" alt="采购清单 bom/：买什么、多少钱、干嘛用" width="100%">
+<sub>[🏠 Home](../README.md) › 🛒 Parts</sub>
 
-<img src="img/parts.svg" alt="要买的东西：第一批桌面阶段，第二批装车阶段，可选传感器，基础工具" width="100%">
+<img src="img/cover.en.svg" alt="Parts bom/: what to buy, what it costs, what it's for" width="100%">
 
-## 💰 一共多少钱
+<img src="img/parts.en.svg" alt="What to buy: batch 1 for the desktop stage, batch 2 for building the car, optional sensors, basic tools" width="100%">
 
-<img src="../assets/stickers/buy.svg" alt="买买买" width="130" align="right">
+## 💰 Total cost
 
-| 买什么 | 大约 |
+<img src="../assets/stickers/buy.en.svg" alt="Shopping time" width="130" align="right">
+
+| What | About |
 | --- | --: |
-| 📦 [第一批](#batch1)：在桌上用的 | $126 |
-| 🚗 [第二批](#batch2)：装车用的 | $155 |
-| 🧰 [基础工具](tools.md)<br><sub>万用表已经有了，没算</sub> | $39 |
-| **合计**<br><sub>焊接去学校 MILL 免费做</sub> | **$320**<br><sub>含税和运费按 $365 准备</sub> |
-| 🔥 如果自己买一套[焊接工具](tools.md#solder-tools) | +$215<br><sub>合计 $535，按 $600 准备</sub> |
-| ✨ [可选传感器](#optional) | +$33 |
+| 📦 [Batch 1](#batch1): for the desk | $126 |
+| 🚗 [Batch 2](#batch2): for building the car | $155 |
+| 🧰 [Basic tools](tools.md)<br><sub>Already have a multimeter, not counted</sub> | $39 |
+| **Total**<br><sub>Soldering done for free at the school's MILL</sub> | **$320**<br><sub>Budgeting $365 with tax and shipping</sub> |
+| 🔥 If I buy my own [soldering tools](tools.md#solder-tools) | +$215<br><sub>$535 total, budgeting $600</sub> |
+| ✨ [Optional sensors](#optional) | +$33 |
 
-<sub>单价是下单前在官网或授权店查到的（美元，不含税和运费，2026-11-26 到 12-04 查的），标「约」的是还没核实的估价。</sub>
+<sub>Unit prices were checked on official sites or authorized stores before ordering (USD, before tax and shipping, checked 2026-11-26 to 12-04). Prices marked "~" are unverified estimates.</sub>
 
 <a id="batch1"></a>
 
-## 📦 第一批：桌面阶段
+## 📦 Batch 1: desktop stage
 
-<sub>第 1–6 关在面包板上要用的（电机在第 3 关先空转）。**已全部下单**，进度看 [🧾 下单记录](orders.md)。</sub>
+<sub>Everything needed on the breadboard for Levels 1–6 (the motors just spin freely in Level 3). **All ordered** — see the [🧾 order log](orders.md) for progress.</sub>
 
-| 元件 | 用来干嘛 | 型号 | 单价 | 数量 |
+| Part | What it's for | Model | Unit price | Qty |
 | --- | --- | --- | --: | :-: |
-| 主控板 | 小车的「大脑」 | [乐鑫 ESP32-S3-DevKitC-1-N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D) | $13.24 | 1 |
-| 麦克风 | 听你说话 | [Adafruit ICS-43434 #6049](https://www.adafruit.com/product/6049) | $8.95 | 1 |
-| 功放 | 推动喇叭 | [Adafruit MAX98357A #3006](https://www.adafruit.com/products/3006) | $5.95 | 1 |
-| 喇叭 | 说话 | [Adafruit 带腔体喇叭 3 W 4 Ω #3351](https://www.adafruit.com/products/3351) | $3.95 | 1 |
-| 屏幕 | 显示动漫角色的大头照和表情 | [Adafruit 2.0" 320×240 IPS #4311](https://www.adafruit.com/product/4311) | $19.95 | 1 |
-| 电机驱动 | 控制两个电机 | [Pololu TB6612FNG #713](https://www.pololu.com/product/713) | $4.95 | 1 |
-| 电机 | 让轮子转，编码器测转速 | [Pololu 50:1 微型减速电机，带编码器 #5160](https://www.pololu.com/product/5160) | $29.95 | 2 |
-| 编码器线 | 连接电机和编码器 | [Pololu 6 芯 JST SH 线 30 cm #4763](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | $3.00 | 2 |
-| 电机支架 | 把两个电机固定在底盘上 | [Pololu 电机支架 #989](https://www.pololu.com/product/989) | $2.95 | 1 对 |
-| | | | **约 $126** | |
+| Main board | The car's "brain" | [Espressif ESP32-S3-DevKitC-1-N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D) | $13.24 | 1 |
+| Microphone | Hears you talk | [Adafruit ICS-43434 #6049](https://www.adafruit.com/product/6049) | $8.95 | 1 |
+| Amplifier | Drives the speaker | [Adafruit MAX98357A #3006](https://www.adafruit.com/products/3006) | $5.95 | 1 |
+| Speaker | Talks | [Adafruit enclosed speaker 3 W 4 Ω #3351](https://www.adafruit.com/products/3351) | $3.95 | 1 |
+| Screen | Shows the anime character's portrait and expressions | [Adafruit 2.0" 320×240 IPS #4311](https://www.adafruit.com/product/4311) | $19.95 | 1 |
+| Motor driver | Controls the two motors | [Pololu TB6612FNG #713](https://www.pololu.com/product/713) | $4.95 | 1 |
+| Motor | Turns the wheels; encoder measures speed | [Pololu 50:1 micro metal gearmotor with encoder #5160](https://www.pololu.com/product/5160) | $29.95 | 2 |
+| Encoder cable | Connects motor and encoder | [Pololu 6-pin JST SH cable 30 cm #4763](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | $3.00 | 2 |
+| Motor bracket | Holds both motors on the chassis | [Pololu motor bracket #989](https://www.pololu.com/product/989) | $2.95 | 1 pair |
+| | | | **~$126** | |
 
 <a id="batch2"></a>
 
-## 🚗 第二批：装车阶段
+## 🚗 Batch 2: building the car
 
-<sub>第 7 关装车才用，**做到第 5 关快结束时再下单**。</sub>
+<sub>Only needed for Level 7 when the car gets built. **Order near the end of Level 5.**</sub>
 
-| 元件 | 用来干嘛 | 型号 | 单价 | 数量 |
+| Part | What it's for | Model | Unit price | Qty |
 | --- | --- | --- | --: | :-: |
-| 轮子 | 驱动轮 | [Pololu 32×7 mm 轮子 #1087](https://www.pololu.com/product/1087) | $4.45 | 1 对 |
-| 万向球 | 第三个支点 | [Pololu 3/8" 金属万向球 #951](https://www.pololu.com/product/951) | $2.95 | 1 |
-| 电池 | 整车供电 | [Gens ace 2S 7.4 V 1000 mAh](https://genstattu.com/gens-ace-2s-1000mah-45c-lipo-battery-pack-with-deans-plug/) | $13.19 | 1 |
-| 充电器 | 安全地给锂电池充电 | [ISDT 608AC 平衡充电器](https://www.getfpv.com/isdt-608ac-smart-battery-charger-ac-50w-dc-200w-8a-w-detachable-power-supply.html) | $64.99 | 1 |
-| 防爆袋 | 充电和存放电池 | 锂电池防爆袋 | 约 $10 | 1 |
-| 5 V 降压 | 电池电压 → 5 V 给主控和功放 | [Pololu D24V50F5 #2851](https://www.pololu.com/product/2851) | $32.95 | 1 |
-| 电容、开关、接头 | 稳压、总开关、接电池 | 470 µF 和 100 µF 电解电容、船型开关、XT30 / Deans 接头 | 约 $15 | 若干 |
-| 底盘 | 把所有东西固定在一起 | 亚克力板或 3D 打印 + 铜柱螺丝 | 约 $10 | 1 |
-| | | | **约 $155** | |
+| Wheels | Drive wheels | [Pololu 32×7 mm wheels #1087](https://www.pololu.com/product/1087) | $4.45 | 1 pair |
+| Ball caster | Third point of support | [Pololu 3/8" metal ball caster #951](https://www.pololu.com/product/951) | $2.95 | 1 |
+| Battery | Powers the whole car | [Gens ace 2S 7.4 V 1000 mAh](https://genstattu.com/gens-ace-2s-1000mah-45c-lipo-battery-pack-with-deans-plug/) | $13.19 | 1 |
+| Charger | Charges the LiPo safely | [ISDT 608AC balance charger](https://www.getfpv.com/isdt-608ac-smart-battery-charger-ac-50w-dc-200w-8a-w-detachable-power-supply.html) | $64.99 | 1 |
+| LiPo safe bag | For charging and storing the battery | LiPo fireproof bag | ~$10 | 1 |
+| 5 V regulator | Battery voltage → 5 V for the main board and amp | [Pololu D24V50F5 #2851](https://www.pololu.com/product/2851) | $32.95 | 1 |
+| Capacitors, switch, connectors | Smoothing, main power switch, battery hookup | 470 µF and 100 µF electrolytic caps, rocker switch, XT30 / Deans connectors | ~$15 | Several |
+| Chassis | Holds everything together | Acrylic plate or 3D print + brass standoffs and screws | ~$10 | 1 |
+| | | | **~$155** | |
 
 <a id="optional"></a>
 
-## ✨ 可选：让它更像宠物
+## ✨ Optional: make it more pet-like
 
-| 元件 | 用来干嘛 | 型号 | 单价 |
+| Part | What it's for | Model | Unit price |
 | --- | --- | --- | --: |
-| 陀螺仪 | 知道自己被拿起来、摔倒 | [Adafruit LSM6DSOX #4438](https://www.adafruit.com/products/4438) | $11.95 |
-| 测距 | 前面有障碍就停 | Adafruit VL53L0X | 约 $15 |
-| 触摸 | 摸摸头有反应 | Adafruit 电容触摸模块 | 约 $6 |
-| | | | **约 $33** |
+| IMU (gyroscope) | Knows when it's picked up or tips over | [Adafruit LSM6DSOX #4438](https://www.adafruit.com/products/4438) | $11.95 |
+| Distance sensor | Stops when something's in front | Adafruit VL53L0X | ~$15 |
+| Touch | Reacts to a head pat | Adafruit capacitive touch module | ~$6 |
+| | | | **~$33** |
 
-## 📚 还有三页
+## 📚 Three more pages
 
-| | 想知道 | 去哪里 |
+| | Want to know | Go to |
 | :-: | --- | --- |
-| 🧾 | 哪些下单了、花了多少、到货没有 | [orders.md](orders.md) |
-| 🧰 | 要哪些工具，焊接工具买不买 | [tools.md](tools.md) |
-| 📝 | 为什么选这个型号、下单前注意什么、到货后哪些要焊 | [details.md](details.md) |
+| 🧾 | What's ordered, what it cost, what's arrived | [orders.md](orders.md) |
+| 🧰 | Which tools I need, and whether to buy soldering tools | [tools.md](tools.md) |
+| 📝 | Why these models, what to watch before ordering, what needs soldering on arrival | [details.md](details.md) |
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="orders.md">🧾 下单记录 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🏠 Home</a> &nbsp;·&nbsp; <a href="orders.md">🧾 Order log →</a></sub></p>

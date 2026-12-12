@@ -1,77 +1,79 @@
-<sub>[🏠 首页](../README.md) › [🗺️ 计划](README.md) › 第 4 关</sub>
+<p align="right"><a href="4-voice.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-# 第 4 关 · 会听会说
+<sub>[🏠 Home](../README.md) › [🗺️ Roadmap](README.md) › Level 4</sub>
 
-<img src="../assets/home/roadmap/at-4.svg" alt="路线图：现在在第 4 关「会听会说」" width="100%">
+# Level 4 · Hear & Speak
 
-> 🎯 **做完之后**：按住按键说 3 秒，松开后它把你的声音原样播出来。不联网，全在板子上完成。
+<img src="../assets/home/roadmap/at-4.en.svg" alt="Roadmap: currently at Level 4, Hear & Speak" width="100%">
 
-<img src="img/level-4.svg" alt="第 4 关：用到麦克风、功放、喇叭；只学 I2S，声音是一长串数字，按节拍一个个传；做完按住按键说话，松开后它把你的声音原样播出来" width="100%">
+> 🎯 **When it's done**: hold the button and talk for 3 seconds; when you let go, it plays your voice back exactly. No network; it all happens on the board.
 
-| ⭐ 难度 | 📚 先学会 | 🧩 模块 |
+<img src="img/level-4.en.svg" alt="Level 4: uses the mic, amp and speaker; teaches only I2S, where sound is a long string of numbers sent one by one in time with a clock; when done, hold the button and talk, let go and it plays your voice back exactly" width="100%">
+
+| ⭐ Difficulty | 📚 Learn first | 🧩 Module |
 | :-: | --- | --- |
-| ★★★ | [C 入门](../study/01-c-basics)：数组<br>[C 进阶](../study/02-c-advanced)：指针和数组、`malloc`<br>[ESP32 入门](../study/03-esp32-basics)：I2S，轮询、中断、DMA 的区别 | 🎤 4 音频 |
+| ★★★ | [C Basics](../study/01-c-basics/README.md): arrays<br>[Advanced C](../study/02-c-advanced/README.md): pointers and arrays, `malloc`<br>[ESP32 Basics](../study/03-esp32-basics/README.md): I2S; polling vs. interrupts vs. DMA | 🎤 4 Audio |
 
-<sub>麦克风和功放的线不用动，还是[验货时的接法](../hardware/wiring)。</sub>
+<sub>No need to touch the mic and amp wiring; it stays [as wired for the Parts Check](../hardware/wiring/README.md).</sub>
 
-## ✅ 清单
+## ✅ Checklist
 
-**① 录**
+**① Record**
 
-- [ ] I2S 读麦克风，录 3 秒存进内存
+- [ ] Read the mic over I2S and record 3 seconds into memory
 
-**② 播**
+**② Play**
 
-- [ ] I2S 写功放，把刚录的 3 秒原样播出来，不卡顿
+- [ ] Write to the amp over I2S and play back those 3 seconds exactly, without stutter
 
-**③ 接上按键**
+**③ Hook up the button**
 
-- [ ] 按住按键录音，松开播放
-- [ ] 播放时关麦，避免听到自己说话
+- [ ] Hold the button to record, release to play
+- [ ] Mute the mic during playback so it doesn't hear itself
 
-## 🧪 怎么算过关
+## 🧪 How to pass
 
-| | 看到什么 |
+| | What you see |
 | :-: | --- |
-| 🎤 | 串口里打印的数字跟着声音变：对着麦克风吹口气，数字变大 |
-| 🔊 | 播出来的就是刚说的那句话，听得清，不变调 |
-| 🔘 | 按住说、松开播，连着玩十次不死机 |
-| 📸 | 录一小段，记进当天的[记录](../journal) |
+| 🎤 | The numbers printed on the serial console follow the sound: blow on the mic and they get bigger |
+| 🔊 | What plays back is exactly what was just said, clear and at the right pitch |
+| 🔘 | Hold to talk, release to play, ten times in a row without crashing |
+| 📸 | Record a short clip and log it in that day's [journal](../journal/README.md) |
 
 <details>
-<summary>📐 <b>算一算：3 秒录音要多少内存</b></summary>
+<summary>📐 <b>Quick math: how much memory 3 seconds of audio needs</b></summary>
 
 | | |
 | --- | --- |
-| 一秒采多少次 | 16000 次（小智固件录音用的采样率，先照它来） |
-| 一次多大 | 2 字节（16 位） |
-| 3 秒一共 | 16000 × 2 × 3 = 96 000 字节，约 94 KB |
-| 放哪 | PSRAM（8 MB），和屏幕的帧缓存放一起也够 |
+| Samples per second | 16000 (the sample rate the Xiaozhi firmware records at; I'll follow it for now) |
+| Size of one sample | 2 bytes (16-bit) |
+| Total for 3 seconds | 16000 × 2 × 3 = 96 000 bytes, about 94 KB |
+| Where it goes | PSRAM (8 MB); there's room even alongside the screen's frame buffer |
 
 </details>
 
-## ⚠️ 先知道这几个坑
+## ⚠️ Known pitfalls
 
-| 可能遇到 | 怎么办 |
+| You might hit | What to do |
 | --- | --- |
-| 录到的数很小，或者乱跳 | 小智固件是按 32 位一格读麦克风，再右移 12 位当 16 位用。照着它的写法对一下 |
-| 播出来变调，变快或变慢 | 录和播的采样率没对上，先都用 16000 Hz |
-| 喇叭一响，板子就重启 | 多半是 USB 供电不够或线不好，先把音量调小 |
+| Recorded values are tiny, or jump around randomly | The Xiaozhi firmware reads the mic in 32-bit slots, then shifts right by 12 bits to use as 16-bit. Compare with how it does it |
+| Playback is off-pitch, too fast or too slow | The record and playback sample rates don't match; use 16000 Hz for both to start |
+| The board reboots as soon as the speaker sounds | Most likely not enough USB power or a bad cable; turn the volume down first |
 
 <details>
-<summary>📎 <b>这一页的数是从哪来的</b></summary>
+<summary>📎 <b>Where the numbers on this page come from</b></summary>
 
-| 内容 | 来源 |
+| What | Source |
 | --- | --- |
-| 录音采样率 16000 Hz | 小智固件 [`config.h`](https://github.com/78/xiaozhi-esp32/blob/64fce182127080bcb7854c13206dc37a60ccd217/main/boards/bread-compact-wifi-lcd/config.h) 里的 `AUDIO_INPUT_SAMPLE_RATE` |
-| 32 位读入、右移 12 位 | 小智固件 [`no_audio_codec.cc`](https://github.com/78/xiaozhi-esp32/blob/64fce182127080bcb7854c13206dc37a60ccd217/main/audio/codecs/no_audio_codec.cc)（2026-12-06 读的版本） |
+| Recording sample rate 16000 Hz | `AUDIO_INPUT_SAMPLE_RATE` in the Xiaozhi firmware's [`config.h`](https://github.com/78/xiaozhi-esp32/blob/64fce182127080bcb7854c13206dc37a60ccd217/main/boards/bread-compact-wifi-lcd/config.h) |
+| 32-bit reads, right shift by 12 | Xiaozhi firmware [`no_audio_codec.cc`](https://github.com/78/xiaozhi-esp32/blob/64fce182127080bcb7854c13206dc37a60ccd217/main/audio/codecs/no_audio_codec.cc) (version read on 2026-12-06) |
 
 </details>
 
-## 🪜 详细步骤
+## 🪜 Step-by-step
 
-_开始做这一关时，在这里一步一步补。_
+_When I start this level, I'll fill this in one step at a time._
 
-<img src="../assets/deco/divider-tracks.svg" alt="" width="100%">
+<img src="../assets/deco/divider-tracks.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="3-wheels.md">← 第 3 关 · 会动</a> &nbsp;·&nbsp; <a href="README.md">🗺️ 计划</a> &nbsp;·&nbsp; <a href="5-chat.md">第 5 关 · 会聊天 →</a></sub></p>
+<p align="center"><sub><a href="3-wheels.md">← Level 3 · Get Moving</a> &nbsp;·&nbsp; <a href="README.md">🗺️ Roadmap</a> &nbsp;·&nbsp; <a href="5-chat.md">Level 5 · Chat →</a></sub></p>

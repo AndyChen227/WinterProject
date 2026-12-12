@@ -1,29 +1,31 @@
-<sub>[🏠 首页](../../README.md) › [📅 每日记录](../README.md) › 🐛 踩坑记录</sub>
+<p align="right"><a href="README.zh.md"><img src="../../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<img src="img/cover.svg" alt="踩坑记录 journal/pitfalls/：一个问题一篇" width="100%">
+<sub>[🏠 Home](../../README.md) › [📅 Journal](../README.md) › 🐛 Pitfalls</sub>
 
-<img src="../../assets/stickers/oops.svg" alt="翻车了" width="130" align="right">
+<img src="img/cover.en.svg" alt="Pitfalls journal/pitfalls/: one note per problem" width="100%">
 
-> 把踩过的坑变成以后能讲的故事。每日记录里只写一句「卡在哪」，值得展开的才来这里开一篇。
+<img src="../../assets/stickers/oops.en.svg" alt="Oops" width="130" align="right">
 
-| 📄 文件名 | ✍️ 怎么开始 |
+> Turn every pitfall into a story worth telling later. The Journal only gets one line on "where I got stuck"; only the ones worth expanding get their own note here.
+
+| 📄 File name | ✍️ How to start |
 | --- | --- |
-| `年-月-日-问题简述.md`<br><sub>例如 <code>2027-01-05-screen-dark.md</code></sub> | 复制 [`TEMPLATE.md`](TEMPLATE.md)，写完在下面的表里加一行 |
+| `year-month-day-short-description.md` (Chinese copy: `.zh.md`)<br><sub>e.g. <code>2027-01-05-screen-dark.md</code></sub> | Copy [`TEMPLATE.md`](TEMPLATE.md); when done, add a row to the table below |
 
-## ✍️ 每篇写三件事
+## ✍️ Three things in every note
 
-| | 写什么 | 具体是 |
+| | What | Meaning |
 | :-: | --- | --- |
-| 😵 | **现象** | 看到了什么 |
-| 🔍 | **定位** | 怎么一步步找到原因的 |
-| 🛠️ | **解决** | 怎么改好的，以后怎么避免 |
+| 😵 | **Symptom** | What I saw |
+| 🔍 | **Diagnosis** | How I tracked down the cause, step by step |
+| 🛠️ | **Fix** | How I fixed it, and how to avoid it next time |
 
-## 📒 记录
+## 📒 Log
 
-| 日期 | 问题 | 模块 | 记录 |
+| Date | Problem | Module | Note |
 | :-: | --- | --- | :-: |
-| | <sub>还没有记录，遇到第一个问题后在这里加一行</sub> | | |
+| | <sub>Nothing yet; add a row here after the first problem</sub> | | |
 
-<img src="../../assets/deco/divider.svg" alt="" width="100%">
+<img src="../../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 📅 每日记录</a> &nbsp;·&nbsp; <a href="../../README.md">🏠 首页</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 📅 Journal</a> &nbsp;·&nbsp; <a href="../../README.md">🏠 Home</a></sub></p>

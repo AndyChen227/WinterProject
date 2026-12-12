@@ -1,39 +1,41 @@
 <!-- study/ — Supporting course notes and LeetCode practice -->
 
-<sub>[🏠 首页](../README.md) › 📚 学习</sub>
+<p align="right"><a href="README.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<img src="img/cover.svg" alt="学习 study/：辅助，课程笔记和刷题" width="100%">
+<sub>[🏠 Home](../README.md) › 📚 Study</sub>
 
-> 这里是**配角**：学这些，是为了把[小车](../README.md)做出来。所以只留路线、进度和模板，笔记写短一点。
+<img src="img/cover.en.svg" alt="Study study/: supporting role, course notes and LeetCode practice" width="100%">
 
-<img src="img/journey.svg" alt="学习路线：C 入门 → C 进阶 → ESP32 入门 → FreeRTOS → AI 宠物小车，LeetCode 和面试准备全程陪跑" width="100%">
+> This is the **supporting cast**: I study these so I can actually build [the car](../README.md). So this folder only keeps the path, progress, and templates, and the notes stay short.
 
-## 🗺️ 学到哪了
+<img src="img/journey.en.svg" alt="Study path: C Basics → Advanced C → ESP32 Basics → FreeRTOS → AI Pet Car, with LeetCode practice and Interview Prep running alongside the whole way" width="100%">
 
-| | 课 | 时间 | 学完能做什么 | 笔记 | 状态 |
+## 🗺️ Where I am
+
+| | Course | When | What I can do after | Notes | Status |
 | :-: | --- | --- | --- | :-: | :-: |
-| 📘 | [**01 · C 入门**](01-c-basics) | 2026.11 – 12 中 | 不看答案独立写出 20 道简单题 | 2 | 🟨 |
-| 📗 | [**02 · C 进阶**](02-c-advanced) | 寒假第 1 周 | 用指针写单链表，用位运算操作某一位 | 0 | ⬜ |
-| 🔌 | [**03 · ESP32 入门**](03-esp32-basics) | 寒假第 1–3 周 | 屏幕显示表情，电机前进后退转圈 | 0 | ⬜ |
-| ⚙️ | [**04 · FreeRTOS**](04-freertos) | 2027.01 | 小车代码拆成多个任务，用队列传指令 | 0 | ⬜ |
-| 💼 | [**05 · 面试准备**](05-interview-prep) | 2027.01 – 03 | 每个常见问题能用中文讲 1–2 分钟 | 0 | ⬜ |
-| 🧩 | [**刷题**](leetcode) | 全程，每天 1 题 | 寒假结束前 50 题，用 C 写 | 0 / 50 | ⬜ |
+| 📘 | [**01 · C Basics**](01-c-basics/README.md) | 2026.11 – mid-12 | Write 20 easy problems on my own without looking at answers | 2 | 🟨 |
+| 📗 | [**02 · Advanced C**](02-c-advanced/README.md) | Winter break week 1 | Write a singly linked list with pointers; manipulate a single bit with bitwise ops | 0 | ⬜ |
+| 🔌 | [**03 · ESP32 Basics**](03-esp32-basics/README.md) | Winter break weeks 1–3 | Show faces on the screen; drive the motors forward, backward, and in circles | 0 | ⬜ |
+| ⚙️ | [**04 · FreeRTOS**](04-freertos/README.md) | 2027.01 | Split the car's code into tasks that pass commands through queues | 0 | ⬜ |
+| 💼 | [**05 · Interview Prep**](05-interview-prep/README.md) | 2027.01 – 03 | Talk through each common question in Chinese for 1–2 minutes | 0 | ⬜ |
+| 🧩 | [**LeetCode practice**](leetcode/README.md) | Throughout, 1 a day | 50 problems in C before winter break ends | 0 / 50 | ⬜ |
 
-<sub>⬜ 没开始 · 🟨 进行中 · ✅ 完成。每周日更新一次。</sub>
+<sub>⬜ Not started · 🟨 In progress · ✅ Done. Updated every Sunday.</sub>
 
 <a id="flow"></a>
 
-## 🔁 每学完一个知识点
+## 🔁 After each new topic
 
-| 📝 笔记 | → | ⌨️ 代码 | → | ✅ 打勾 | → | 🚀 提交 |
+| 📝 Note | → | ⌨️ Code | → | ✅ Tick | → | 🚀 Commit |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 复制 [`NOTE_TEMPLATE.md`](NOTE_TEMPLATE.md)<br>放进课程的 `notes/` | | 例子自己敲一遍<br>放进 `code/`，和笔记同名 | | 课程页的清单打勾<br>笔记表加一行 | | 记进[每日记录](../journal)<br>`git push` |
+| Copy [`NOTE_TEMPLATE.md`](NOTE_TEMPLATE.md)<br>into the course's `notes/` | | Type the example out myself<br>into `code/`, same name as the note | | Tick the course page checklist<br>add a row to the notes table | | Log it in the [Journal](../journal/README.md)<br>`git push` |
 
-<sub>文件名按学习顺序编号：<code>03-loops.md</code> 配 <code>03-loops.c</code>。刷题的流程在 <a href="leetcode">leetcode/</a>。</sub>
+<sub>Number files in study order: <code>03-loops.md</code> goes with <code>03-loops.c</code>. The LeetCode flow lives in <a href="leetcode/README.md">leetcode/</a>.</sub>
 
 > [!IMPORTANT]
-> CS50 的 problem set 答案**不要**放进这个公开仓库：CS50 的学术诚信政策不允许公开答案。这里只放笔记和自己写的练习。
+> Do **not** put CS50 problem set solutions in this public repo: CS50's academic honesty policy doesn't allow publishing them. Only notes and my own practice code go here.
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="01-c-basics">📘 01 · C 入门 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🏠 Home</a> &nbsp;·&nbsp; <a href="01-c-basics/README.md">📘 01 · C Basics →</a></sub></p>

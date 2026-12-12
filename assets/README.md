@@ -1,37 +1,39 @@
 <!-- assets/ — Shared artwork and the scripts that draw it -->
 
-<sub>[🏠 首页](../README.md) › 🎨 图库</sub>
+<p align="right"><a href="README.zh.md"><img src="deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<img src="img/cover.svg" alt="图库 assets/：贴纸、插图和画它们的脚本" width="100%">
+<sub>[🏠 Home](../README.md) › 🎨 Artwork</sub>
 
-| | 这里放什么 | 在哪 |
+<img src="img/cover.en.svg" alt="Artwork assets/: stickers, illustrations, and the scripts that draw them" width="100%">
+
+| | What goes here | Where |
 | :-: | --- | --- |
-| 🏠 | 首页用的图：横幅、认识小车、路线图、仓库地图 | [`home/`](home) |
-| 🐱 | 六张小车贴纸 | [`stickers/`](stickers) |
-| 〰️ | 分隔线和页脚 | [`deco/`](deco) |
-| 🖌️ | 画这些图的脚本 | [`src/`](src) |
+| 🏠 | Home page images: banner, meet the car, roadmap, repo map | [`home/`](home) |
+| 🐱 | Six car stickers | [`stickers/`](stickers) |
+| 〰️ | Dividers, footers, the language switch | [`deco/`](deco) |
+| 🖌️ | Scripts that draw all of these | [`src/`](src/README.md) |
 
-<sub>只有一页用的图不放这里，放在那一页旁边的 <code>img/</code> 里：比如每个文件夹的封面、图解的四张图、采购清单的货架图。</sub>
+<sub>Images used on only one page don't go here; they go in the <code>img/</code> next to that page: e.g. each folder's cover, the Guide's four diagrams, the parts list's shelf picture.</sub>
 
-## 🐱 贴纸
+## 🐱 Stickers
 
-| <img src="stickers/hi.svg" width="110"> | <img src="stickers/go.svg" width="110"> | <img src="stickers/done.svg" width="110"> | <img src="stickers/think.svg" width="110"> | <img src="stickers/buy.svg" width="110"> | <img src="stickers/oops.svg" width="110"> |
+| <img src="stickers/hi.en.svg" width="110"> | <img src="stickers/go.en.svg" width="110"> | <img src="stickers/done.en.svg" width="110"> | <img src="stickers/think.en.svg" width="110"> | <img src="stickers/buy.en.svg" width="110"> | <img src="stickers/oops.en.svg" width="110"> |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | `hi` | `go` | `done` | `think` | `buy` | `oops` |
 
 ```html
-<img src="assets/stickers/done.svg" alt="搞定啦" width="120" align="right">
+<img src="assets/stickers/done.svg" alt="Done!" width="120" align="right">
 ```
 
-## ➕ 想加新图
+## ➕ Adding new artwork
 
-| 想要 | 怎么做 |
+| I want to | How |
 | --- | --- |
-| 改一张图上的字或颜色 | 改 [`src/`](src) 里对应的脚本，运行 `python3 assets/src/build.py` |
-| 加一张同样风格的新图 | 在 `src/` 里照着写一个函数，用同一套配色和小车 |
-| 放自己拍的照片 | 放在用到它的那一页旁边的 `img/` 里，不放这里 |
-| 屏幕上的角色形象 | 先不放。做到后面再从网上找素材，放 `characters/`，旁边记下来源和授权 |
+| Change the text or colors on an image | Edit the matching script in [`src/`](src/README.md), then run `python3 assets/src/build.py` |
+| Add a new image in the same style | Write a new function in `src/` following the others, using the same palette and car |
+| Add my own photos | Put them in the `img/` next to the page that uses them, not here |
+| On-screen character artwork | Not for now. Later I'll find artwork online, put it in `characters/`, and note the source and license next to it |
 
-<img src="deco/divider.svg" alt="" width="100%">
+<img src="deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="src">🖌️ 画图脚本 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🏠 Home</a> &nbsp;·&nbsp; <a href="src/README.md">🖌️ Drawing scripts →</a></sub></p>

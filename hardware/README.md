@@ -1,29 +1,31 @@
 <!-- hardware/ — Wiring diagrams, pin map, and power design -->
 
-<sub>[🏠 首页](../README.md) › 🔌 硬件</sub>
+<p align="right"><a href="README.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<img src="img/cover.svg" alt="硬件 hardware/：怎么接线、怎么供电" width="100%">
+<sub>[🏠 Home](../README.md) › 🔌 Hardware</sub>
 
-| | 这里放什么 | 在哪 | 什么时候开始用 |
+<img src="img/cover.en.svg" alt="Hardware hardware/: how it's wired, how it's powered" width="100%">
+
+| | What's here | Where | Starts at |
 | :-: | --- | --- | :-: |
-| 🧵 | 接线图、引脚分配表 | [`wiring/`](wiring) | 验货 |
-| 🚙 | 底盘和车身的图纸、照片 | `chassis/` | 第 7 关 <sub>到时再建</sub> |
-| 🟩 | 自己画的电源 / 主板 PCB | `pcb/` | 第 8 关 <sub>到时再建</sub> |
+| 🧵 | Wiring diagrams, pin assignment table | [`wiring/`](wiring/README.md) | Parts Check |
+| 🚙 | Chassis and body drawings, photos | `chassis/` | Level 7 <sub>created then</sub> |
+| 🟩 | My own power / main PCB | `pcb/` | Level 8 <sub>created then</sub> |
 
-<sub>要买哪些元件 → [🛒 采购清单](../bom) ｜ 每个元件是干嘛的 → [② 身体里有什么](../docs/2-hardware.md)</sub>
+<sub>Which parts to buy → [🛒 Parts](../bom/README.md) ｜ What each part does → [② What's inside](../docs/2-hardware.md)</sub>
 
 <a id="power"></a>
 
-## 🔋 供电
+## 🔋 Power
 
-<img src="img/power.svg" alt="供电：电池直接给电机驱动，另一路降压到 5 V 给主控和功放" width="100%">
+<img src="img/power.en.svg" alt="Power: the battery feeds the motor driver directly; a second branch steps down to 5 V for the main board and amp" width="100%">
 
-| | 为什么 |
+| | Why |
 | --- | --- |
-| **两路分开** | 电机启动的一瞬间很吃电。分开以后，它不会把电压拉低、害主控重启 |
-| **电机是 6 V 的** | 电池有 7.4 V，所以在软件里限制 PWM 占空比来保护电机 |
-| **还在桌面上时** | 主控用 USB 供电。电池要到第 7 关才有，这之前电机的电从哪来，在[第 3 关](../plan/3-wheels.md#motor-power)定 |
+| **Two separate branches** | Motors draw a big surge the moment they start. Keeping them separate stops that from dragging the voltage down and resetting the main board |
+| **The motors are 6 V** | The battery is 7.4 V, so the PWM duty cycle is limited in software to protect the motors |
+| **While still on the desk** | The main board runs on USB power. The battery doesn't come until Level 7; where the motors get power before then is decided in [Level 3](../plan/3-wheels.md#motor-power) |
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="wiring">🧵 接线和引脚 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🏠 Home</a> &nbsp;·&nbsp; <a href="wiring/README.md">🧵 Wiring and pins →</a></sub></p>

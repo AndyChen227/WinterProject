@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """首页的图：横幅、认识一下它、路线图（小车每到一处一张）、仓库地图。输出到 assets/home/。"""
 from kit import *
+import kit
 from icons import *
 from levels import LEVELS      # 八关 + 检查站的名字，只在 levels.py 里改
 
@@ -14,6 +15,7 @@ def banner():
     b += ellipse(214, 322, 100, 9, INK, extra='opacity="0.10"')
     b += '<g class="bob">' + mascot(70, 38, 1.2, "happy", shadow=False, halo=12) + "</g>"
     b += bubble(326, 56, 156, 56, "你好呀！", 25, tail="bl")
+    b += gdots(1084, 66, 7, 22)          # 右上角谷歌四色小点，一个接一个跳
     b += T(520, 172, "AI 电子宠物小车", 66, 800, INK)
     b += T(523, 224, "会聊天 · 会做表情 · 会到处跑的桌面小伙伴", 26, 500, SUB)
     x = 522
@@ -28,8 +30,8 @@ def banner():
 def _callout(x, y, w, h, color, icon, name, eq, sub):
     o = card(x, y, w, h, color)
     o += circle(x + 54, y + h / 2, 34, WHITE, INK, 3) + icon(x + 54, y + h / 2)
-    o += Tspans(x + 102, y + h / 2 - 4, [(name + " ", INK), (eq, deep(color))], 25)
-    o += T(x + 102, y + h / 2 + 26, sub, 17, 500, SUB)
+    o += Tspans(x + 102, y + h / 2 - 4, [(name + " ", INK), (eq, deep(color))], 25, maxw=w - 116)
+    o += T(x + 102, y + h / 2 + 26, sub, 17, 500, SUB, maxw=w - 116)
     return o
 
 
@@ -85,6 +87,10 @@ def roadmap(pos):
     b += line(62, ry, 1146, ry, WHITE, 3, "14 14")
     b += ic_flag(start - 42, ry - 40, 0.62, "#FFC94D") if pos >= 0 else ""
     b += ic_finish(finish + 34, ry - 42, 0.7) if pos < n else ""
+    en = kit.LANG == "en"
+    s_sub = rowsize([lv[k] for lv in LEVELS for k in ("l1", "l2")], 15, 500, 104)
+    s_tag = rowsize([lv["tag"] for lv in LEVELS], 16, 700, 80)
+    dy = 18 if en else 0                       # 英文版名字可能拆成两行，下面整体往下挪一点
     for i, lv in enumerate(LEVELS):
         x = ROAD_XS[i]
         stop = lv["stars"] == 0                     # 检查站画成菱形，和八关区分开
@@ -93,19 +99,25 @@ def roadmap(pos):
             b += ic_check(x, ry, 16)
             pc, ink, sub = "green", INK, SUB
         elif state == "now":
+            b += circle(x, ry, 22, "none", mid("pink"), 3, extra='class="ping"')
             b += _diamond(x, ry, 19, WHITE, mid("pink"), 7) if stop else circle(x, ry, 17, WHITE, mid("pink"), 7)
             pc, ink, sub = "pink", INK, SUB
         else:
             b += _diamond(x, ry, 16, WHITE, "#D8CCC2", 5) if stop else circle(x, ry, 15, WHITE, "#D8CCC2", 5)
             pc, ink, sub = "gray", SUB, "#A2958C"
-        w = tw(lv["tag"], 16, 700) + 26
+        w = tw(lv["tag"], s_tag, 700, maxw=80) + 26
         if stop:
-            b += rect(x - w / 2, 233, w, 30, 15, WHITE, mid(pc), 2.5, extra='stroke-dasharray="5 4"')
-            b += T(x, 254, lv["tag"], 16, 700, deep(pc), "middle")
+            b += path(chamfer(x - w / 2, 233, w, 30, 8), WHITE, mid(pc), 2.5, extra='stroke-dasharray="5 4"')
+            b += T(x, 254, lv["tag"], s_tag, 700, deep(pc), "middle", maxw=80)
         else:
-            b += pill(x, 248, lv["tag"], pc, 16, 13, h=30, solid=state != "todo")
-        b += T(x, 292, lv["name"], 20, 800, ink, "middle")
-        b += T(x, 319, lv["l1"], 15, 500, sub, "middle") + T(x, 341, lv["l2"], 15, 500, sub, "middle")
+            b += pill(x, 248, lv["tag"], pc, s_tag, 13, h=30, solid=state != "todo")
+        names = wrap(lv["name"], 17, 800, 100) if en else [lv["name"]]
+        if len(names) == 1:
+            b += T(x, 292 + dy / 2, names[0], 17 if en else 20, 800, ink, "middle", maxw=104)
+        else:
+            b += T(x, 286, names[0], 17, 800, ink, "middle", maxw=104) + T(x, 305, names[1], 17, 800, ink, "middle", maxw=104)
+        b += (T(x, 319 + dy, lv["l1"], s_sub, 500, sub, "middle", maxw=104)
+              + T(x, 341 + dy, lv["l2"], s_sub, 500, sub, "middle", maxw=104))
     at_stop = 0 <= pos < n and LEVELS[pos]["stars"] == 0
     face = "happy" if pos < 0 else "star" if pos >= n else "glasses" if at_stop else "fire"
     word = "准备出发" if pos < 0 else "全部完成！" if pos >= n else "现在在这"
@@ -113,12 +125,12 @@ def roadmap(pos):
     b += _tag(here, 22, word, "pink")
     lx = 60
     for label, fill, stroke in (("做完了", mid("green"), INK), ("正在做", mid("pink"), INK), ("还没到", WHITE, "#D8CCC2")):
-        b += circle(lx + 8, 380, 8, fill, stroke, 3) + T(lx + 24, 386, label, 16, 500, SUB)
-        lx += 100
-    b += _diamond(lx + 8, 380, 8, WHITE, "#D8CCC2", 3) + T(lx + 24, 386, "检查站：不写代码，只验货", 16, 500, SUB)
-    b += T(1140, 386, "每一关要做什么，写在 plan/ 里对应的那一页", 16, 500, "#A2958C", "end")
+        b += circle(lx + 8, 380 + dy, 8, fill, stroke, 3) + T(lx + 24, 386 + dy, label, 16, 500, SUB)
+        lx += max(100, tw(label, 16) + 48)
+    b += _diamond(lx + 8, 380 + dy, 8, WHITE, "#D8CCC2", 3) + T(lx + 24, 386 + dy, "检查站：不写代码，只验货", 16, 500, SUB)
+    b += T(1140, 386 + dy, "每一关要做什么，写在 plan/ 里对应的那一页", 16, 500, "#A2958C", "end")
     name = "还没出发" if pos < 0 else "全部完成" if pos >= n else f"现在在{LEVELS[pos]['tag']}「{LEVELS[pos]['name']}」"
-    return frame(1200, 410, b, back="paper", title=f"小车路线图：{name}")
+    return frame(1200, 410 + dy, b, back="paper", title=f"小车路线图：{name}")
 
 
 # ───────────────────────── 仓库地图 ─────────────────────────
@@ -131,7 +143,7 @@ def repo_map():
     # 第一排：图解
     b += card(60, 44, 1080, 96, "blue")
     b += circle(118, 92, 34, WHITE, INK, 3) + ic_book(118, 92, 0.95)
-    b += T(170, 104, "图解", 34, 800, deep("blue")) + Tm(252, 101, "docs/", 20, 700, INK)
+    b += T(170, 104, "图解", 34, 800, deep("blue")) + Tm(186 + tw("图解", 34, 800), 101, "docs/", 20, 700, INK)
     b += T(1112, 100, "第一次来先看这里：四张图看懂小车", 19, 500, SUB, "end")
     # 第二排：动手的五步
     row = [
@@ -145,15 +157,16 @@ def repo_map():
         x = 60 + i * 221
         b += card(x, 176, 196, 168, c)
         b += circle(x + 44, 222, 30, WHITE, INK, 3) + icon(x + 44, 222)
-        b += T(x + 86, 234, zh, 32, 800, deep(c))
-        b += Tm(x + 18, 290, folder, 19, 700, INK) + T(x + 18, 320, sub, 16, 500, SUB)
+        b += T(x + 86, 234, zh, 32, 800, deep(c), maxw=100)
+        b += Tm(x + 18, 290, folder, 19, 700, INK) + T(x + 18, 320, sub, 16, 500, SUB, maxw=164)
         if i < 4:
             b += _chev(x + 208.5, 260)
     # 第三排：记录
     b += card(60, 380, 1080, 96, "yellow")
     b += circle(118, 428, 34, WHITE, INK, 3) + ic_calendar(118, 430, 0.92)
-    b += T(170, 440, "记录", 34, 800, deep("yellow")) + Tm(252, 437, "journal/", 20, 700, INK)
-    b += T(380, 437, "每天做了什么 + 踩过的坑", 19, 500, SUB)
+    jx = 186 + tw("记录", 34, 800)
+    b += T(170, 440, "记录", 34, 800, deep("yellow")) + Tm(jx, 437, "journal/", 20, 700, INK)
+    b += T(jx + 128, 437, "每天做了什么 + 踩过的坑", 19, 500, SUB)
     for i in range(7):
         x = 812 + i * 44
         on = i in (0, 1, 3, 4)
@@ -162,11 +175,13 @@ def repo_map():
             b += path(f"M {x + 8} 429 l 7 7 l 11 -13", "none", WHITE, 3.5)
     # 第四排：两个小的
     b += rect(60, 508, 440, 58, 29, bg("purple"), mid("purple"), 2.5)
-    b += ic_puzzle(98, 538, 0.5) + T(126, 546, "学习", 22, 800, deep("purple")) + Tm(180, 545, "study/", 18, 700, INK)
-    b += T(258, 545, "辅助：课程笔记和刷题", 16, 500, SUB)
+    sx = 136 + tw("学习", 22, 800)
+    b += ic_puzzle(98, 538, 0.5) + T(126, 546, "学习", 22, 800, deep("purple")) + Tm(sx, 545, "study/", 18, 700, INK)
+    b += T(sx + 78, 545, "辅助：课程笔记和刷题", 16, 500, SUB, maxw=480 - sx - 78)
     b += rect(520, 508, 380, 58, 29, bg("green"), mid("green"), 2.5)
-    b += ic_palette(558, 538, 0.55) + T(586, 546, "图库", 22, 800, deep("green")) + Tm(640, 545, "assets/", 18, 700, INK)
-    b += T(726, 545, "贴纸和插图", 16, 500, SUB)
+    ax = 596 + tw("图库", 22, 800)
+    b += ic_palette(558, 538, 0.55) + T(586, 546, "图库", 22, 800, deep("green")) + Tm(ax, 545, "assets/", 18, 700, INK)
+    b += T(ax + 86, 545, "贴纸和插图", 16, 500, SUB, maxw=884 - ax - 86)
     b += T(1140, 534, "每个文件夹点进去", 16, 500, "#A2958C", "end") + T(1140, 556, "第一眼都是一页 README", 16, 500, "#A2958C", "end")
     return frame(1200, 600, b, back="paper", title="仓库地图：docs 图解，plan 计划，bom 采购，hardware 硬件，firmware 固件，server 服务，journal 记录，study 学习，assets 图库")
 

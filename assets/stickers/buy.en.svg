@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 344" width="340" height="344" role="img"><title>Shopping</title><defs>
+<linearGradient id="gsoft" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E8F0FE"/></linearGradient>
+<linearGradient id="gwarm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FEF7E0"/></linearGradient>
+<filter id="ds" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#3C4043" flood-opacity="0.18"/><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#3C4043" flood-opacity="0.10"/></filter>
+<filter id="cut" x="-12%" y="-12%" width="124%" height="128%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="fat"/><feGaussianBlur in="fat" stdDeviation="2.4" result="soft"/><feComponentTransfer in="soft" result="edge"><feFuncA type="linear" slope="9" intercept="-3.4"/></feComponentTransfer><feFlood flood-color="#FFFFFF" result="white"/><feComposite in="white" in2="edge" operator="in" result="outline"/><feDropShadow in="outline" dx="0" dy="2" stdDeviation="3" flood-color="#3C4043" flood-opacity="0.22" result="cutout"/><feMerge><feMergeNode in="cutout"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><style>
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes look{0%,40%,100%{transform:translateX(0)}48%,58%{transform:translateX(-6px)}66%,76%{transform:translateX(6px)}84%{transform:translateX(0)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes hop{0%,60%,100%{transform:translateY(0)}20%{transform:translateY(-9px)}40%{transform:translateY(0)}}
+@keyframes ant{0%,22%{fill:#4285F4}25%,47%{fill:#EA4335}50%,72%{fill:#FBBC04}75%,97%{fill:#34A853}100%{fill:#4285F4}}
+@keyframes ripple{0%{transform:scale(.9);opacity:.55}100%{transform:scale(2.1);opacity:0}}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes roll{to{stroke-dashoffset:-56}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes rise{0%{transform:translateY(4px);opacity:.4}55%{opacity:1}100%{transform:translateY(-5px);opacity:.4}}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.face{transform-box:fill-box;transform-origin:center;animation:blink 4.6s cubic-bezier(.2,0,0,1) infinite}
+.look{animation:look 9s cubic-bezier(.2,0,0,1) infinite}
+.bob{animation:bob 4s cubic-bezier(.45,0,.55,1) infinite}
+.hop{animation:hop 1.6s cubic-bezier(.2,0,0,1) infinite}
+.ant{animation:ant 8s steps(1) infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ripple 2s cubic-bezier(.2,0,0,1) infinite}
+.tw1{animation:twinkle 2.8s ease-in-out infinite}.tw2{animation:twinkle 3.4s ease-in-out .8s infinite}
+.roll{animation:roll 1.6s linear infinite}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 2.4s linear infinite}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s cubic-bezier(.2,0,0,1) infinite}
+.rise{animation:rise 2.8s ease-in-out infinite}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 3s cubic-bezier(.45,0,.55,1) infinite}
+.eq{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1s cubic-bezier(.2,0,0,1) infinite}
+.flow,.glint,.glowpulse,.scan,.sweep,.led1,.led2{animation:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><g transform="translate(20 6)"><ellipse cx="150.0" cy="252.0" rx="82.0" ry="9.0" fill="#202124" opacity="0.10"/><g filter="url(#cut)"><g transform="translate(30.0 18.0) scale(1.0)" ><g transform="rotate(0 120 150)"><rect x="30.0" y="170.0" width="30.0" height="52.0" rx="15" fill="#3C4043" /><rect x="180.0" y="170.0" width="30.0" height="52.0" rx="15" fill="#3C4043" /><circle cx="45.0" cy="196.0" r="6.0" fill="#80868B" /><circle cx="195.0" cy="196.0" r="6.0" fill="#80868B" /><rect x="48.0" y="152.0" width="144.0" height="66.0" rx="26" fill="#F1F3F4" stroke="#DADCE0" stroke-width="2.2" /><circle cx="93.0" cy="186.0" r="5.5" fill="#4285F4" /><circle cx="111.0" cy="186.0" r="5.5" fill="#EA4335" /><circle cx="129.0" cy="186.0" r="5.5" fill="#FBBC04" /><circle cx="147.0" cy="186.0" r="5.5" fill="#34A853" /><rect x="110.0" y="140.0" width="20.0" height="16.0" rx="4" fill="#F1F3F4" /><line x1="120.0" y1="34.0" x2="120.0" y2="12.0" stroke="#9AA0A6" stroke-width="2.9" stroke-linecap="round" /><circle cx="120.0" cy="10.0" r="7.0" fill="#4285F4" class="ant"/><rect x="52.0" y="32.0" width="136.0" height="124.0" rx="34" fill="#F1F3F4" stroke="#DADCE0" stroke-width="2.2" /><rect x="66.0" y="50.0" width="108.0" height="90.0" rx="24" fill="#202124" /><g><text x="96.0" y="102.0" font-size="30.0" font-weight="600" fill="#FBBC04" text-anchor="middle" font-family="'Google Sans','Product Sans','Segoe UI',Roboto,'Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif" >$</text><text x="144.0" y="102.0" font-size="30.0" font-weight="600" fill="#FBBC04" text-anchor="middle" font-family="'Google Sans','Product Sans','Segoe UI',Roboto,'Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif" >$</text><path d="M108 115 h24 q0 14 -12 14 q-12 0 -12 -14 Z" fill="#8AB4F8" /></g></g></g><circle cx="42.0" cy="60.0" r="18.0" fill="#FBBC04" stroke="#5F6368" stroke-width="2.2" /><text x="42.0" y="67.6" font-size="22.5" font-weight="600" fill="#B06000" text-anchor="middle" font-family="'Google Sans','Product Sans','Segoe UI',Roboto,'Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif" >$</text><circle cx="66.0" cy="104.0" r="13.0" fill="#FBBC04" stroke="#5F6368" stroke-width="2.2" /><text x="66.0" y="109.5" font-size="16.2" font-weight="600" fill="#B06000" text-anchor="middle" font-family="'Google Sans','Product Sans','Segoe UI',Roboto,'Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif" >$</text><path d="M 246 50 q 0 -18 14 -18 q 14 0 14 18" fill="none" stroke="#5F6368" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M 232 48 h 56 l -5 50 h -46 Z" fill="#EA4335" stroke="#5F6368" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M 260 81.6 C 246.4 72.8, 254.0 63.2, 260 70.64 C 266.0 63.2, 273.6 72.8, 260 81.6 Z" fill="#FFFFFF" /><circle cx="270.0" cy="118.0" r="3.0" fill="#FBBC04" class="tw1" opacity="0.9"/><text x="150.0" y="312.0" font-size="31.3" font-weight="600" fill="#202124" text-anchor="middle" font-family="'Google Sans','Product Sans','Segoe UI',Roboto,'Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif" >Shopping</text></g></g></svg>

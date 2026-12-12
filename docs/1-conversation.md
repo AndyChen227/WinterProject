@@ -1,26 +1,28 @@
-<sub>[🏠 首页](../README.md) › [📖 图解](README.md) › ① 一次对话</sub>
+<p align="right"><a href="1-conversation.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-# ① 一次对话是怎么发生的
+<sub>[🏠 Home](../README.md) › [📖 Guide](README.md) › ① One conversation</sub>
 
-<img src="img/how-it-talks.svg" alt="一次对话：你说话，小车录音发给电脑，电脑识别、思考、合成，小车开口、换表情、动起来" width="100%">
+# ① How one conversation happens
 
-| 步骤 | 发生了什么 | 谁在干活 | 第几关做出来 |
+<img src="img/how-it-talks.en.svg" alt="One conversation: you speak, the car records and sends it to the computer, the computer recognizes, thinks, and synthesizes speech, then the car talks, changes its face, and moves" width="100%">
+
+| Step | What happens | Who does the work | Built in level |
 | :-: | --- | --- | :-: |
-| **①** | 你按住按键说话<br><sub>以后改成喊一声名字就醒</sub> | 🎤 麦克风 | [4 · 会听会说](../plan/4-voice.md)<br><sub>唤醒词在第 8 关</sub> |
-| **②** | 录音通过 Wi-Fi 发给电脑 | 🧠 ESP32-S3 | [5 · 会聊天](../plan/5-chat.md) |
-| **③** | 电脑把声音变成文字，大模型想好回答，再变回声音<br><sub>大模型还能决定让小车做什么动作</sub> | ☁️ 电脑上的 [AI 服务](../server) | [5 · 会聊天](../plan/5-chat.md)<br><sub>动作指令在第 6 关</sub> |
-| **④** | 喇叭播出回答，屏幕换表情，轮子动起来 | 🔊 喇叭 · 🖥️ 屏幕 · 🛞 电机 | [5 · 会聊天](../plan/5-chat.md)<br>[6 · 听指挥](../plan/6-command.md) |
+| **①** | You hold the button and talk<br><sub>Later: just call its name to wake it up</sub> | 🎤 Microphone | [4 · Hear & Speak](../plan/4-voice.md)<br><sub>Wake word comes in Level 8</sub> |
+| **②** | The recording goes to the computer over Wi-Fi | 🧠 ESP32-S3 | [5 · Chat](../plan/5-chat.md) |
+| **③** | The computer turns the voice into text, the LLM comes up with a reply, and it's turned back into speech<br><sub>The LLM can also decide what move the car makes</sub> | ☁️ The [AI Service](../server/README.md) on the computer | [5 · Chat](../plan/5-chat.md)<br><sub>Move commands come in Level 6</sub> |
+| **④** | The speaker plays the reply, the screen changes face, the wheels start moving | 🔊 Speaker · 🖥️ Screen · 🛞 Motors | [5 · Chat](../plan/5-chat.md)<br>[6 · Follow Orders](../plan/6-command.md) |
 
-## ⏱️ 最关心的一个数：延迟
+## ⏱️ The number that matters most: latency
 
-> 从你说完到它开口，这段时间叫**端到端延迟**。越短，越像真的在聊天。
+> The time from when you stop talking to when it starts answering is the **end-to-end latency**. The shorter it is, the more it feels like a real conversation.
 
-| 怎么对付它 | 第几关 |
+| How to tackle it | Level |
 | --- | :-: |
-| 先量出来：记录每一步花了多久 | 5 |
-| 流式识别和流式合成：边说边回 | 8 |
-| Opus 压缩：传得更少 | 8 |
+| Measure it first: log how long each step takes | 5 |
+| Streaming speech recognition and streaming TTS: reply while still processing | 8 |
+| Opus compression: send less data | 8 |
 
-<img src="../assets/deco/divider.svg" alt="" width="100%">
+<img src="../assets/deco/divider.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="README.md">← 📖 图解</a> &nbsp;·&nbsp; <a href="2-hardware.md">② 身体里有什么 →</a></sub></p>
+<p align="center"><sub><a href="README.md">← 📖 Guide</a> &nbsp;·&nbsp; <a href="2-hardware.md">② What's inside →</a></sub></p>
