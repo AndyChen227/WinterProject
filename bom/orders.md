@@ -6,16 +6,16 @@
 
 > **Update this page every time something is ordered or arrives.** Group items from the same store into one order to save on shipping.
 
-| 📍 Now (2026-12-06) |
+| 📍 Now (2026-12-12) |
 | --- |
-| Batch 1 is fully ordered. Pololu and DigiKey have shipped, Adafruit hasn't yet, and Mouser is waiting on the main board. Only a Micro-USB cable is still missing. Batch 2 gets bought near the end of Level 5. Holding off on soldering tools until I find out whether I can solder at school. |
+| Batch 1 is fully ordered. Pololu and DigiKey have arrived, Adafruit is on the way, and Mouser's ship date for the main board is now "to be advised". Only a Micro-USB cable is still missing. Batch 2 gets bought near the end of Level 5. Holding off on soldering tools until I find out whether I can solder at school. |
 
 | | Where | What | Date | Paid | Notes |
 | :-: | --- | --- | :-: | --: | --- |
-| 🟨 | **Adafruit** | Mic, amp, speaker, breadboard, practice board, pin headers | 12-03 | $47.71 | Includes $7.46 shipping, $4.55 tax. Jumper wires were out of stock, so I bought them at DigiKey instead. Not shipped as of 12-08 (site says USPS orders are slightly delayed). Shipping address was originally entered as room 1809; support replied on 12-06 and changed it to 1803 |
-| 🟨 | **Pololu** | Motor driver, motors ×2, encoder cables ×2, motor bracket | 12-03 | $88.72 | Includes $6.45 shipping, $8.47 tax. Shipped 12-04, USPS Ground Advantage `9300110579800001986980`. Out for delivery as of 12-08 |
-| 🟨 | **DigiKey** | Jumper wires ×2, flush cutters | 12-03 | $22.32 | Includes $4.99 shipping, $2.13 tax. Shipped 12-04, USPS Ground Advantage `9200190106460365807928`, USPS expects delivery by 12-11 |
-| 🟨 | **Mouser** | Main board (backorder), screen | 12-04 | $46.08 | Includes $8.49 shipping, $4.40 tax. The screen is in stock, but the whole order ships together once the main board arrives — expected to ship 12-11, UPS Ground. As of 12-06 the site still shows the main board out of stock, expected 12-11 |
+| 🟨 | **Adafruit** | Mic, amp, speaker, breadboard, practice board, pin headers | 12-03 | $47.71 | Includes $7.46 shipping, $4.55 tax. Jumper wires were out of stock, so I bought them at DigiKey instead. Shipping address was originally entered as room 1809; support replied on 12-06 and changed it to 1803. Shipped 12-09, USPS Ground Advantage `9200190323035504196871`, USPS expects delivery by 12-16 |
+| ✅ | **Pololu** | Motor driver, motors ×2, encoder cables ×2, motor bracket | 12-03 | $88.72 | Includes $6.45 shipping, $8.47 tax. Shipped 12-04, USPS Ground Advantage `9300110579800001986980`. Delivered to the building package locker on the evening of 12-08 |
+| ✅ | **DigiKey** | Jumper wires ×2, flush cutters | 12-03 | $22.32 | Includes $4.99 shipping, $2.13 tax. Shipped 12-04, USPS Ground Advantage `9200190106460365807928`, delivered to the mailbox (not the locker) on the afternoon of 12-09 |
+| 🟨 | **Mouser** | Main board (backorder), screen | 12-04 | $46.08 | Includes $8.49 shipping, $4.40 tax. The screen is in stock, but the whole order ships together once the main board arrives — expected to ship 12-11, UPS Ground. On 12-11 the main board's date changed from 12-11 to "Will Advise" (no date). Emailed Mouser on 12-09, no reply yet. Waiting until about 12-15 |
 | ⬜ | **Amazon** | Micro-USB data cable | | | Needed for [Level 1](../plan/1-light.md). Buy after the main board arrives; must say it supports data |
 | ⬜ | **Pololu** | Batch 2: wheels, ball caster, regulator module | | | Near the end of Level 5 |
 | ⬜ | **DigiKey** | Wire strippers; with batch 2, add capacitors, switch, connectors, flux pen | | | Buy the strippers in Level 3 when wiring the encoder cables |
