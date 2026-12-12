@@ -1,62 +1,64 @@
-<sub>[🏠 首页](../README.md) › [🗺️ 计划](README.md) › 第 6 关</sub>
+<p align="right"><a href="6-command.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-# 第 6 关 · 听指挥
+<sub>[🏠 Home](../README.md) › [🗺️ Roadmap](README.md) › Level 6</sub>
 
-<img src="../assets/home/roadmap/at-6.svg" alt="路线图：现在在第 6 关「听指挥」" width="100%">
+# Level 6 · Follow Orders
 
-> 🎯 **做完之后**：你说「转个圈」「往前走」，电机就照着转；听的时候、想的时候、说的时候，脸上的表情各不一样。这时它还在面包板上，下一关才装成车。
+<img src="../assets/home/roadmap/at-6.en.svg" alt="Roadmap: currently at Level 6, Follow Orders" width="100%">
 
-<img src="img/level-6.svg" alt="第 6 关：不加新零件，把前五关的脸、电机、耳朵、大脑串起来；只学 FreeRTOS 多任务，几件事同时做；做完说转个圈它就转，说话的时候表情跟着变" width="100%">
+> 🎯 **When it's done**: say "spin around" or "go forward" and the motors do it; its expression is different while listening, thinking and talking. It's still on the breadboard at this point; it becomes a car in the next level.
 
-| ⭐ 难度 | 📚 先学会 | 🧩 模块 |
+<img src="img/level-6.en.svg" alt="Level 6: no new parts, just tie together the face, motors, ears and brain from the first five levels; teaches only FreeRTOS multitasking, doing several things at once; when done, say spin around and it spins, and its expression changes as it talks" width="100%">
+
+| ⭐ Difficulty | 📚 Learn first | 🧩 Module |
 | :-: | --- | --- |
-| ★★★★ | [FreeRTOS](../study/04-freertos)：任务、队列、优先级<br>[C 进阶](../study/02-c-advanced)：函数指针、回调 | 🧠 6 AI 大脑<br>📡 5 网络与通信<br>🧩 7 系统集成 |
+| ★★★★ | [FreeRTOS](../study/04-freertos/README.md): tasks, queues, priorities<br>[Advanced C](../study/02-c-advanced/README.md): function pointers, callbacks | 🧠 6 AI brain<br>📡 5 Networking & communication<br>🧩 7 System integration |
 
-<sub>这一关搭出来的整体结构 → [③ 程序怎么分工](../docs/3-software.md)</sub>
+<sub>The overall structure this level builds → [③ How the software splits the work](../docs/3-software.md)</sub>
 
-## ✅ 清单
+## ✅ Checklist
 
-**① 让大模型能下指令**
+**① Let the LLM give commands**
 
-- [ ] function calling：定义 `move`、`spin`、`set_emotion` 等工具，大模型决定什么时候调用
+- [ ] Function calling: define tools like `move`, `spin`, `set_emotion`, and let the LLM decide when to call them
 
-**② 定好小车和电脑怎么说话**
+**② Decide how the car and computer talk**
 
-- [ ] 定一个简单协议：音频帧、文字、动作指令（JSON）、心跳各用什么格式
+- [ ] Define a simple protocol: formats for audio frames, text, action commands (JSON), and heartbeat
 
-**③ 把程序拆成几个任务**
+**③ Split the program into tasks**
 
-- [ ] FreeRTOS 拆成音频、网络、显示、电机几个任务，定好优先级并写下理由
-- [ ] 任务之间用队列传消息（例如服务端的动作指令 → 电机任务的动作队列）
+- [ ] Split into FreeRTOS tasks for audio, network, display and motors; set priorities and write down why
+- [ ] Pass messages between tasks with queues (e.g. server action command → the motor task's action queue)
 
-**④ 整台车只有一个状态**
+**④ One state for the whole car**
 
-- [ ] 整机状态机：待机 → 听 → 想 → 说 / 动 → 待机，每个状态有对应表情
+- [ ] Whole-car state machine: idle → listening → thinking → talking / moving → idle, each state with its own expression
 
-## 🧪 怎么算过关
+## 🧪 How to pass
 
-| | 看到什么 |
+| | What you see |
 | :-: | --- |
-| 🗣️ | 说「转个圈」，两个电机一正一反地转；说「往前走」，一起往前转，到时间自己停 |
-| 😊 | 听、想、说的时候，屏幕上的表情跟着换 |
-| 🔁 | 一边说话一边转电机，声音不卡 |
-| 🏆 | [首页成绩单](../README.md#results)填上了支持的动作 |
-| 📸 | 录一段，记进当天的[记录](../journal) |
+| 🗣️ | Say "spin around" and the two motors turn opposite ways; say "go forward" and they turn forward together, stopping on their own when time's up |
+| 😊 | The expression on screen changes while it listens, thinks and talks |
+| 🔁 | It can talk and run the motors at the same time without the audio stuttering |
+| 🏆 | The supported moves are filled in on the [Home Scorecard](../README.md#results) |
+| 📸 | Record a clip and log it in that day's [journal](../journal/README.md) |
 
-## ⚠️ 先知道这几个坑
+## ⚠️ Known pitfalls
 
-<sub>这一关还远，下面是推测，做到了再按实际情况改。</sub>
+<sub>This level is still far off; the following are guesses, to be revised once I get there.</sub>
 
-| 可能遇到 | 怎么办 |
+| You might hit | What to do |
 | --- | --- |
-| 一边播声音一边动，声音就卡 | 看看音频任务的优先级是不是太低 |
-| 跑一会儿就崩，日志里提到栈溢出 | 那个任务的栈给小了，调大再试 |
-| 没让它动，它也动 | 把每个工具「什么时候才该用」写进工具说明和 system prompt |
+| Audio stutters when it moves while playing sound | Check whether the audio task's priority is too low |
+| Crashes after a while, log mentions a stack overflow | That task's stack is too small; make it bigger and try again |
+| It moves without being told to | Write "when to use this" for each tool into the tool description and the system prompt |
 
-## 🪜 详细步骤
+## 🪜 Step-by-step
 
-_开始做这一关时，在这里一步一步补。_
+_When I start this level, I'll fill this in one step at a time._
 
-<img src="../assets/deco/divider-tracks.svg" alt="" width="100%">
+<img src="../assets/deco/divider-tracks.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="5-chat.md">← 第 5 关 · 会聊天</a> &nbsp;·&nbsp; <a href="README.md">🗺️ 计划</a> &nbsp;·&nbsp; <a href="7-drive.md">第 7 关 · 下地跑 →</a></sub></p>
+<p align="center"><sub><a href="5-chat.md">← Level 5 · Chat</a> &nbsp;·&nbsp; <a href="README.md">🗺️ Roadmap</a> &nbsp;·&nbsp; <a href="7-drive.md">Level 7 · Hit the Road →</a></sub></p>

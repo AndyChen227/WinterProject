@@ -1,35 +1,37 @@
 <!-- journal/ — Daily log and debugging notes -->
 
-<sub>[🏠 首页](../README.md) › 📅 每日记录</sub>
+<p align="right"><a href="README.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-<img src="img/cover.svg" alt="每日记录 journal/：每天几行，一周一页" width="100%">
+<sub>[🏠 Home](../README.md) › 📅 Journal</sub>
 
-## 🔁 每天三步
+<img src="img/cover.en.svg" alt="Journal journal/: a few lines a day, one page a week" width="100%">
 
-<img src="img/daily-loop.svg" alt="每天三步：放好，记一格，推上去" width="100%">
+## 🔁 Three steps a day
 
-## 📦 第 1 步：东西放哪
+<img src="img/daily-loop.en.svg" alt="Three steps a day: file it, log it, push it" width="100%">
 
-| 今天做了什么 | 放哪里 | 顺手更新 |
+## 📦 Step 1: Where things go
+
+| What I did today | Where it goes | Also update |
 | --- | --- | --- |
-| 🐱 写了小车的程序 | [`firmware/`](../firmware) 或 [`server/`](../server) | [`plan/`](../plan) 当前那一关打勾 |
-| 🧵 接了线、改了引脚 | [`hardware/wiring/`](../hardware/wiring) | |
-| 🛒 下了单、到了货 | [`bom/orders.md`](../bom/orders.md) | |
-| 🐛 踩了个值得记的坑 | [`pitfalls/`](pitfalls) 新开一篇 | 那里的索引表加一行 |
-| 📷 拍了照片 | 当月文件夹的 `img/` | 贴在当天那一格里 |
-| 📚 学了一个知识点 | [`study/`](../study) 对应课程的 `notes/` 和 `code/` | 课程页打勾 |
-| 🧩 刷了一道题 | [`study/leetcode/`](../study/leetcode) | 记录表加一行 |
+| 🐱 Wrote code for the car | [`firmware/`](../firmware/README.md) or [`server/`](../server/README.md) | Tick the current level in [`plan/`](../plan/README.md) |
+| 🧵 Wired things up, changed pins | [`hardware/wiring/`](../hardware/wiring/README.md) | |
+| 🛒 Placed an order, got a delivery | [`bom/orders.md`](../bom/orders.md) | |
+| 🐛 Hit a pitfall worth writing up | New note in [`pitfalls/`](pitfalls/README.md) | Add a row to its index table |
+| 📷 Took photos | `img/` in that month's folder | Embed them in that day's entry |
+| 📚 Learned a new topic | `notes/` and `code/` of the matching course in [`study/`](../study/README.md) | Tick it on the course page |
+| 🧩 Solved a problem | [`study/leetcode/`](../study/leetcode/README.md) | Add a row to the log table |
 
-## ✍️ 第 2 步：记一格
+## ✍️ Step 2: Log it
 
-| | 规则 |
+| | Rule |
 | --- | --- |
-| 📄 一周一个文件 | `journal/年-月/周一日期_周日日期.md`，例如 [`2026-11/11-30_12-06.md`](2026-11/11-30_12-06.md) |
-| 📁 放哪个月 | 看周一在哪个月 |
-| 🆕 新的一周 | 复制 [`TEMPLATE.md`](TEMPLATE.md) |
-| ✏️ 每天写什么 | 做了什么、卡在哪、明天干嘛。几行就够，没做事的日子不用写 |
+| 📄 One file per week | `journal/year-month/monday-date_sunday-date.md` (Chinese copy: `.zh.md`), e.g. [`2026-11/11-30_12-06.md`](2026-11/11-30_12-06.md) |
+| 📁 Which month folder | Whichever month the Monday falls in |
+| 🆕 New week | Copy [`TEMPLATE.md`](TEMPLATE.md) |
+| ✏️ What to write each day | What I did, where I got stuck, what's next. A few lines is enough; skip days with nothing done |
 
-## 🚀 第 3 步：推上去
+## 🚀 Step 3: Push it
 
 ```bash
 git add .
@@ -39,15 +41,15 @@ git push
 
 <a id="wall"></a>
 
-## 🧱 打卡墙
+## 🧱 Streak wall
 
-<sub>🐱 做小车 · 📚 学 · 🧩 刷题 · 🛒 采购 · 🎨 文档 · · 没记录。每天或者每周日填一次。</sub>
+<sub>🐱 car work · 📚 study · 🧩 LeetCode · 🛒 shopping · 🎨 docs · · nothing logged. Fill in daily, or once every Sunday.</sub>
 
-| 周 | 一 | 二 | 三 | 四 | 五 | 六 | 日 | 这周一句话 |
+| Week | Mon | Tue | Wed | Thu | Fri | Sat | Sun | Week in one line |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | --- |
-| [11-30 → 12-06](2026-11/11-30_12-06.md) | · | 🛒 | · | 🛒 | 🛒 | · | 🎨 | 第一批元件全部下单，仓库重新装修 |
-| [11-23 → 11-29](2026-11/11-23_11-29.md) | · | · | 🎨 | 📚 | 📚 | · | · | 建仓库，定下做小车，C 入门开了头 |
+| [11-30 → 12-06](2026-11/11-30_12-06.md) | · | 🛒 | · | 🛒 | 🛒 | · | 🎨 | All first-batch parts ordered; repo redesigned |
+| [11-23 → 11-29](2026-11/11-23_11-29.md) | · | · | 🎨 | 📚 | 📚 | · | · | Repo created, settled on the car, started C Basics |
 
-<img src="../assets/deco/divider-tracks.svg" alt="" width="100%">
+<img src="../assets/deco/divider-tracks.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="../README.md">← 🏠 首页</a> &nbsp;·&nbsp; <a href="pitfalls">🐛 踩坑记录 →</a></sub></p>
+<p align="center"><sub><a href="../README.md">← 🏠 Home</a> &nbsp;·&nbsp; <a href="pitfalls/README.md">🐛 Pitfalls →</a></sub></p>

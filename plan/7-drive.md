@@ -1,55 +1,57 @@
-<sub>[🏠 首页](../README.md) › [🗺️ 计划](README.md) › 第 7 关</sub>
+<p align="right"><a href="7-drive.zh.md"><img src="../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-# 第 7 关 · 下地跑
+<sub>[🏠 Home](../README.md) › [🗺️ Roadmap](README.md) › Level 7</sub>
 
-<img src="../assets/home/roadmap/at-7.svg" alt="路线图：现在在第 7 关「下地跑」" width="100%">
+# Level 7 · Hit the Road
 
-> 🎯 **做完之后**：装上底盘和电池，拔掉 USB，在桌上自己跑；电机启动时不重启，电脑一断它就自己停。
+<img src="../assets/home/roadmap/at-7.en.svg" alt="Roadmap: currently at Level 7, Hit the Road" width="100%">
 
-<img src="img/level-7.svg" alt="第 7 关：用到电池、5 V 降压、轮子、底盘这些第二批元件；只学供电，电池一路直接给电机，一路降压给主控；做完拔掉 USB 在桌上自己跑，不重启，断网自己停" width="100%">
+> 🎯 **When it's done**: with the chassis and battery on, unplug USB and it drives around the desk by itself; it doesn't reboot when the motors start, and it stops on its own if the computer goes away.
 
-| ⭐ 难度 | 📚 先学会 | 🧩 模块 |
+<img src="img/level-7.en.svg" alt="Level 7: uses second-batch parts like the battery, 5 V buck converter, wheels and chassis; teaches only power, with the battery feeding the motors directly on one path and stepped down for the main board on the other; when done, unplug USB and it drives around the desk by itself, doesn't reboot, and stops if the network drops" width="100%">
+
+| ⭐ Difficulty | 📚 Learn first | 🧩 Module |
 | :-: | --- | --- |
-| ★★★ | 没有对应的课<br>看懂 [🔋 供电图](../hardware/README.md#power)，会用万用表量电压和电流 | 🔋 8 电源与车身<br>🧩 7 系统集成 |
+| ★★★ | No matching course<br>Understand the [🔋 power diagram](../hardware/README.md#power), and know how to measure voltage and current with a multimeter | 🔋 8 Power & body<br>🧩 7 System integration |
 
-<sub>要用的元件 → [🚗 第二批](../bom/README.md#batch2)（第 5 关快做完时下单） ｜ 哪些要焊 → [🪛 哪些要焊](../bom/details.md#solder)</sub>
+<sub>Parts needed → [🚗 Second batch](../bom/README.md#batch2) (ordered when Level 5 is nearly done) ｜ What to solder → [🪛 What to solder](../bom/details.md#solder)</sub>
 
-## ✅ 清单
+## ✅ Checklist
 
-**① 下地之前，先装好保险**
+**① Before it hits the floor, set up the safety nets**
 
-- [ ] 心跳：收不到就让运动模块停车
-- [ ] 安全保护：动作限时、断网停车、看门狗
+- [ ] Heartbeat: if it stops arriving, the motion module stops the car
+- [ ] Safety: time limits on moves, stop when the network drops, watchdog
 
-**② 换成电池供电**
+**② Switch to battery power**
 
-- [ ] 电源方案：2S 锂电直供电机，Pololu 降压 5 V 给 ESP32 和功放，加总开关和去耦电容
-- [ ] 测电机启动时的峰值电流和电压跌落，确认不会触发 brownout
-- [ ] 电池电压检测（ADC 分压），低电量时换表情提醒
+- [ ] Power plan: 2S lithium battery feeds the motors directly, a Pololu 5 V buck converter powers the ESP32 and amp, plus a main switch and decoupling capacitors
+- [ ] Measure peak current and voltage drop at motor startup, and confirm it won't trigger a brownout
+- [ ] Battery voltage sensing (ADC voltage divider), with an expression change as a low-battery warning
 
-**③ 装上车身**
+**③ Put it in a body**
 
-- [ ] 底盘：固定电机、电池、主控、屏幕，麦克风和喇叭隔开 5 cm 以上
-- [ ] 电池压在底盘最低处，屏幕（2.0 寸，13.5 g）装在车头，实测重心和会不会翻
-- [ ] 测续航
+- [ ] Chassis: mount the motors, battery, main board and screen; keep the mic and speaker at least 5 cm apart
+- [ ] Battery at the lowest point of the chassis, screen (2.0", 13.5 g) at the front; measure the center of gravity and whether it tips over
+- [ ] Measure battery life
 
-## 🧪 怎么算过关
+## 🧪 How to pass
 
-| | 看到什么 |
+| | What you see |
 | :-: | --- |
-| 🗣️ | 在桌上说「转个圈」，整台车真的原地转起来 |
-| 📴 | 把电脑上的服务关掉，小车自己停下来 |
-| 🔋 | 拔掉 USB，只靠电池在桌上跑，电机启动时不重启 |
-| 🏆 | [首页成绩单](../README.md#results)填上了续航 |
-| 📸 | 录一段它在桌上跑的视频，记进当天的[记录](../journal) |
+| 🗣️ | Say "spin around" on the desk and the whole car really spins in place |
+| 📴 | Shut down the service on the computer and the car stops by itself |
+| 🔋 | Unplug USB and it drives around the desk on battery alone, without rebooting when the motors start |
+| 🏆 | Battery life is filled in on the [Home Scorecard](../README.md#results) |
+| 📸 | Record a video of it driving on the desk and log it in that day's [journal](../journal/README.md) |
 
 > [!WARNING]
-> **锂电池**：只用平衡充电器充，充的时候放在防爆袋里、人在旁边看着；鼓包的电池不要再用。
+> **Lithium batteries**: charge only with a balance charger, inside a fireproof bag, with someone watching; stop using any battery that swells.
 
-## 🪜 详细步骤
+## 🪜 Step-by-step
 
-_开始做这一关时，在这里一步一步补。_
+_When I start this level, I'll fill this in one step at a time._
 
-<img src="../assets/deco/divider-tracks.svg" alt="" width="100%">
+<img src="../assets/deco/divider-tracks.en.svg" alt="" width="100%">
 
-<p align="center"><sub><a href="6-command.md">← 第 6 关 · 听指挥</a> &nbsp;·&nbsp; <a href="README.md">🗺️ 计划</a> &nbsp;·&nbsp; <a href="8-pet.md">第 8 关 · 像宠物 →</a></sub></p>
+<p align="center"><sub><a href="6-command.md">← Level 6 · Follow Orders</a> &nbsp;·&nbsp; <a href="README.md">🗺️ Roadmap</a> &nbsp;·&nbsp; <a href="8-pet.md">Level 8 · Be a Pet →</a></sub></p>

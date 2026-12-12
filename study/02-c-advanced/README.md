@@ -1,60 +1,62 @@
-<sub>[🏠 首页](../../README.md) › [📚 学习](../README.md) › 02 · C 进阶</sub>
+<p align="right"><a href="README.zh.md"><img src="../../assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
-# 📗 02 · C 进阶
+<sub>[🏠 Home](../../README.md) › [📚 Study](../README.md) › 02 · Advanced C</sub>
 
-> 指针、内存、结构体、位运算。嵌入式面试的重点，几乎必考。
+# 📗 02 · Advanced C
 
-| 🗓️ 时间 | 🎬 课程 | 🎯 完成标准 |
+> Pointers, memory, structs, bitwise operations. The core of embedded interviews; almost always asked.
+
+| 🗓️ When | 🎬 Course | 🎯 Done when |
 | --- | --- | --- |
-| 寒假第 1 周 | CS50 Week 4 · Memory<br>CS50 Week 5 · Data Structures | 用指针写一个单链表（增删查）<br>用位运算设置、清除、翻转、读取某一位 |
+| Winter break week 1 | CS50 Week 4 · Memory<br>CS50 Week 5 · Data Structures | Write a singly linked list with pointers (insert, delete, search)<br>Set, clear, toggle, and read a single bit with bitwise ops |
 
-## 📒 笔记
+## 📒 Notes
 
-| # | 知识点 | 笔记 | 代码 | 日期 | 掌握 |
+| # | Topic | Note | Code | Date | Mastery |
 | :-: | --- | :-: | :-: | :-: | :-: |
-| | <sub>还没有笔记，学完第一个知识点后在这里加一行</sub> | | | | |
+| | <sub>No notes yet; add a row here after finishing the first topic</sub> | | | | |
 
-<sub>✍️ 新笔记从 [笔记模板](../NOTE_TEMPLATE.md) 复制，写完在这张表里加一行。完整流程见 [学习首页](../README.md#flow)。</sub>
+<sub>✍️ Start a new note by copying the [note template](../NOTE_TEMPLATE.md), then add a row to this table. Full flow on the [Study page](../README.md#flow).</sub>
 
-## 🧠 知识点
+## 🧠 Topics
 
-### 指针
-- [ ] 地址、`&` 和 `*`
-- [ ] 指针与数组的关系，指针运算
-- [ ] 指针作为函数参数（实现“传引用”，例如 `swap`）
-- [ ] 指向指针的指针
-- [ ] 函数指针、回调函数
-- [ ] `const` 与指针的几种组合（`const int *p` / `int *const p`）
-- [ ] 野指针、空指针、悬空指针
+### Pointers
+- [ ] Addresses, `&` and `*`
+- [ ] How pointers relate to arrays, pointer arithmetic
+- [ ] Pointers as function parameters (for "pass by reference", e.g. `swap`)
+- [ ] Pointers to pointers
+- [ ] Function pointers, callbacks
+- [ ] Combinations of `const` and pointers (`const int *p` / `int *const p`)
+- [ ] Wild pointers, null pointers, dangling pointers
 
-### 内存
-- [ ] 内存分区：栈、堆、全局/静态区、代码区
-- [ ] `malloc` / `calloc` / `free`，内存泄漏
-- [ ] `sizeof` 与结构体对齐（padding）
+### Memory
+- [ ] Memory regions: stack, heap, global/static, code
+- [ ] `malloc` / `calloc` / `free`, memory leaks
+- [ ] `sizeof` and struct alignment (padding)
 
-### 结构体与其他类型
-- [ ] `struct`、结构体指针、`->`
+### Structs and other types
+- [ ] `struct`, struct pointers, `->`
 - [ ] `typedef`
-- [ ] `union`、`enum`
-- [ ] 位域（bit field）
+- [ ] `union`, `enum`
+- [ ] Bit fields
 
-### 位运算
+### Bitwise operations
 - [ ] `&` `|` `^` `~` `<<` `>>`
-- [ ] 置位 / 清零 / 翻转 / 读取某一位
-- [ ] 掩码（mask）
-- [ ] 大端与小端
+- [ ] Set / clear / toggle / read a single bit
+- [ ] Masks
+- [ ] Big-endian vs. little-endian
 
-### 关键字与预处理
-- [ ] `volatile`：为什么中断里共享的变量要加
-- [ ] `static` 用在函数和全局变量上的含义
+### Keywords and the preprocessor
+- [ ] `volatile`: why variables shared with interrupts need it
+- [ ] What `static` means on functions and global variables
 - [ ] `extern`
-- [ ] 宏函数与它的坑（括号、副作用）
-- [ ] 条件编译 `#if` / `#ifdef`
+- [ ] Function-like macros and their pitfalls (parentheses, side effects)
+- [ ] Conditional compilation `#if` / `#ifdef`
 
-## 💪 练习建议
+## 💪 Practice ideas
 
-单链表、动态数组、用结构体存学生信息并排序、用位运算模拟一个 8 位寄存器的配置。
+Singly linked list, dynamic array, storing student records in structs and sorting them, simulating the configuration of an 8-bit register with bitwise ops.
 
 ---
 
-<p align="center"><sub><a href="../01-c-basics">← 📘 01 · C 入门</a> &nbsp;·&nbsp; <a href="../README.md">📚 学习</a> &nbsp;·&nbsp; <a href="../03-esp32-basics">🔌 03 · ESP32 入门 →</a></sub></p>
+<p align="center"><sub><a href="../01-c-basics/README.md">← 📘 01 · C Basics</a> &nbsp;·&nbsp; <a href="../README.md">📚 Study</a> &nbsp;·&nbsp; <a href="../03-esp32-basics/README.md">🔌 03 · ESP32 Basics →</a></sub></p>

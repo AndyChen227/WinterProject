@@ -16,10 +16,10 @@ def daily_loop():
         b += circle(x + 46, 96, 26, mid(c), INK, 3) + T(x + 46, 107, n, 30, 800, INK, "middle")
         b += T(x + 86, 110, name, 38, 800, INK)
         if l1:
-            b += T(x + 30, 222, l1, 19, 500, INK)
+            b += T(x + 30, 222, l1, 19, 500, INK, maxw=280)
         else:
             b += rect(x + 26, 198, 278, 36, 10, WHITE, mid(c), 2) + Tm(x + 165, 223, "git add · commit · push", 17, 700, deep(c), "middle")
-        b += T(x + 30, 256, l2, 19, 500, SUB)
+        b += T(x + 30, 256, l2, 19, 500, SUB, maxw=280)
         if i < 2:
             b += arrow(x + 344, 166, x + 361, 166, INK, 5, 14)
     b += ic_doc(104, 164, 0.7) + ic_doc(150, 164, 0.7, label="</>") + ic_camera(202, 166, 0.7)
