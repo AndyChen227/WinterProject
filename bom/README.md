@@ -27,7 +27,7 @@
 
 ## 📦 Batch 1: desktop stage
 
-<sub>Everything needed on the breadboard for Levels 1–6 (the motors just spin freely in Level 3). **All ordered** — see the [🧾 order log](orders.md) for progress.</sub>
+<sub>Everything needed on the breadboard for Levels 1–6 (the motors just spin freely in Level 3). **All ordered**, and everything has arrived except the Mouser order (main board pushed to 2027-03; plan is to buy Adafruit #5364 instead) — see the [🧾 order log](orders.md) for progress.</sub>
 
 | Part | What it's for | Model | Unit price | Qty |
 | --- | --- | --- | --: | :-: |
