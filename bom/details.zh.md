@@ -27,7 +27,7 @@
 - N16R8 是乐鑫官方新款：3.3 V、板载天线、16 MB Flash + 8 MB PSRAM。2026-12-04 Mouser 现货 0，在途 91 块预计 12-10，所以是预订。
 - 备选一：Waveshare `ESP32-S3-DEV-KIT-N16R8-M`（$10.99，和 DevKitC-1 引脚兼容、USB-C，但只能从深圳发，运费贵）。
 - 备选二：Adafruit Metro ESP32-S3 #5500（$24.95，有现货，但不能直接插面包板，小智要自己改引脚配置）。
-- 备选三（2026-12-17 选定）：Adafruit `ESP32-S3-DevKitC-1` WROOM-2 #5364（乐鑫官方板，32 MB Flash，$19.95 有现货，Micro-USB）。PSRAM 页面标题写 16 MB、正文写 8 MB，没核实。
+- 备选三（2026-12-16 已下单）：Adafruit `ESP32-S3-DevKitC-1` WROOM-2 #5364（乐鑫官方板，32 MB Flash，$19.95 有现货，Micro-USB）。PSRAM 页面标题写 16 MB、正文写 8 MB，没核实。
 
 </details>
 
