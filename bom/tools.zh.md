@@ -12,11 +12,11 @@
 
 | 工具 | 用来干嘛 | 型号 | 单价 | 数量 | 状态 |
 | --- | --- | --- | --: | :-: | --- |
-| 面包板 | 不焊接就能把模块插在一起测试 | [Adafruit 全尺寸 830 孔 #239](https://www.adafruit.com/product/239) | $5.95 | 1 | 🟨 已下单 |
-| 跳线 | 面包板上连线 | [Adafruit #758 公对公 40 根 × 150 mm](https://www.digikey.com/en/products/detail/adafruit-industries-llc/758/5353614) | $3.95 | 2 包 | 🟨 已下单 |
+| 面包板 | 不焊接就能把模块插在一起测试 | [Adafruit 全尺寸 830 孔 #239](https://www.adafruit.com/product/239) | $5.95 | 1 | ✅ 12-14 到货 |
+| 跳线 | 面包板上连线 | [Adafruit #758 公对公 40 根 × 150 mm](https://www.digikey.com/en/products/detail/adafruit-industries-llc/758/5353614) | $3.95 | 2 包 | ✅ 12-09 到货 |
 | USB 数据线 | 烧录程序、看串口日志 | USB-A 转 Micro-B，能传数据的<br><sub>参考价 [Adafruit #592](https://www.adafruit.com/product/592) $2.95</sub> | 约 $3 | 1 | ⬜ 主控到货后在 Amazon 买 |
 | 万用表 | 量电压、通断、电机电流，排查硬件问题全靠它 | 已有一个<br><sub>原推荐 [Fluke 106](https://www.homedepot.com/p/341461783) $78.47</sub> | 已有 | 1 | ✅ 不用买 |
-| 斜口钳 | 剪线、剪掉多余的引脚 | [Hakko CHP-170，DigiKey 1691-1037-ND](https://www.digikey.com/en/products/result?keywords=1691-1037-ND) | $7.30 | 1 | 🟨 已下单 |
+| 斜口钳 | 剪线、剪掉多余的引脚 | [Hakko CHP-170，DigiKey 1691-1037-ND](https://www.digikey.com/en/products/result?keywords=1691-1037-ND) | $7.30 | 1 | ✅ 12-09 到货 |
 | 剥线钳 | 剥细导线的皮 | [Jonard JIC-2030，DigiKey K604-ND](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356)<br><sub>20–30 AWG 细线，定尺孔不用调</sub> | $14.44 | 1 | ⬜ 第 3 关接编码器线时再买，或去 MILL 借 |
 
 > [!TIP]
@@ -33,8 +33,8 @@
 | 吸锡带 | 焊错了把锡吸掉 | [Adafruit 1.5 mm × 1.5 m #149](https://www.adafruit.com/product/149) | $3.50 | ⬜ |
 | 助焊剂笔 | 让焊锡更好流动，焊点更亮 | Kester 951 | 约 $10 | ⬜ |
 | 护目镜 | 剪引脚、焊接时防止东西弹进眼睛 | 任意 ANSI Z87.1 认证款 | 约 $8 | ⬜ |
-| 练习板 | 第一次焊接先在这上面练手 | [Adafruit Perma-Proto #723](https://www.adafruit.com/product/723) | $5.95 | 🟨 已下单 |
-| 排针 | 练习焊排针，也是备用排针 | [Adafruit 彩色 36 针 ×10 #4154](https://www.adafruit.com/product/4154) | $4.95 | 🟨 已下单 |
+| 练习板 | 第一次焊接先在这上面练手 | [Adafruit Perma-Proto #723](https://www.adafruit.com/product/723) | $5.95 | ✅ 12-14 到货 |
+| 排针 | 练习焊排针，也是备用排针 | [Adafruit 彩色 36 针 ×10 #4154](https://www.adafruit.com/product/4154) | $4.95 | ✅ 12-14 到货 |
 
 > [!NOTE]
 > **为什么先不买**：先去问学校能不能焊（MILL makerspace、ECE 教学实验室）。MILL（CoMotion 管理）有焊台，学生完成安全培训后免费使用（[UW ECE](https://ece.uw.edu/entrepreneurship/makerspace-accelerating-innovation)、[UW 工学院介绍](https://engr.washington.edu/news/article/2019-01-03/meet-the-mill)）。能用的话，第一批元件到货后把所有排针一次性去那里焊完，桌面阶段就不需要自己的烙铁了。
