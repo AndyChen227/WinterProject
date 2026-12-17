@@ -15,7 +15,7 @@
 | | Watch out for | What to do |
 | :-: | --- | --- |
 | 🎤 | The ICS-43434 mic is **marked discontinued by Adafruit**, though still in stock for now | If it's gone, switch to the Adafruit SPH0645 (#3421) — wiring and usage are basically the same |
-| 🧠 | Make sure the main board is exactly `ESP32-S3-DevKitC-1-N16R8` | **Don't get the N16R8V** (the 1.8 V WROOM-2 version), and don't get off-brand third-party boards |
+| 🧠 | Make sure the main board is exactly `ESP32-S3-DevKitC-1-N16R8` | Don't get off-brand third-party boards. On 2026-12-17, because Mouser is out of stock, switched to the WROOM-2 Adafruit #5364: its GPIO47 and 48 are 1.8 V ([Espressif WROOM-2 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)), so the screen MOSI on GPIO47 in the wiring table must move; fix the wiring table before it arrives |
 | 🔌 | This main board has a **Micro-USB** port | You need a Micro-USB cable that supports data |
 | 🔋 | This battery comes with a Deans (T-style) connector by default | Buy the matching male plug, or switch to the XT30 version — keep it consistent with the "capacitors, switch, connectors" item |
 | 🧯 | LiPo safety | Charge only with a balance charger, inside the safe bag, and never unattended; stop using any battery that swells |
@@ -27,6 +27,7 @@
 - The N16R8 is Espressif's newer official board: 3.3 V, onboard antenna, 16 MB Flash + 8 MB PSRAM. On 2026-12-04 Mouser had 0 in stock with 91 incoming, expected 12-10, so it's a backorder.
 - Backup 1: Waveshare `ESP32-S3-DEV-KIT-N16R8-M` ($10.99, pin-compatible with the DevKitC-1, USB-C, but only ships from Shenzhen, so shipping is expensive).
 - Backup 2: Adafruit Metro ESP32-S3 #5500 ($24.95, in stock, but it can't plug straight into a breadboard, and I'd have to change Xiaozhi's pin config myself).
+- Backup 3 (chosen 2026-12-17): Adafruit `ESP32-S3-DevKitC-1` WROOM-2 #5364 (official Espressif board, 32 MB flash, $19.95 in stock, Micro-USB). The page title says 16 MB PSRAM but the description says 8 MB — not verified.
 
 </details>
 
