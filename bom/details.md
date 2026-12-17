@@ -27,7 +27,7 @@
 - The N16R8 is Espressif's newer official board: 3.3 V, onboard antenna, 16 MB Flash + 8 MB PSRAM. On 2026-12-04 Mouser had 0 in stock with 91 incoming, expected 12-10, so it's a backorder.
 - Backup 1: Waveshare `ESP32-S3-DEV-KIT-N16R8-M` ($10.99, pin-compatible with the DevKitC-1, USB-C, but only ships from Shenzhen, so shipping is expensive).
 - Backup 2: Adafruit Metro ESP32-S3 #5500 ($24.95, in stock, but it can't plug straight into a breadboard, and I'd have to change Xiaozhi's pin config myself).
-- Backup 3 (chosen 2026-12-17): Adafruit `ESP32-S3-DevKitC-1` WROOM-2 #5364 (official Espressif board, 32 MB flash, $19.95 in stock, Micro-USB). The page title says 16 MB PSRAM but the description says 8 MB — not verified.
+- Backup 3 (ordered 2026-12-16): Adafruit `ESP32-S3-DevKitC-1` WROOM-2 #5364 (official Espressif board, 32 MB flash, $19.95 in stock, Micro-USB). The page title says 16 MB PSRAM but the description says 8 MB — not verified.
 
 </details>
 
