@@ -6,9 +6,9 @@
 
 > **Update this page every time something is ordered or arrives.** Group items from the same store into one order to save on shipping.
 
-| 📍 Now (2026-12-17) |
+| 📍 Now (2026-12-21) |
 | --- |
-| Batch 1 is fully ordered. Pololu, DigiKey and Adafruit have arrived, and Mouser's main board is now dated 2027-03-01, so on the evening of 12-16 I re-bought the main board and screen at Adafruit, and the whole Mouser order will be cancelled by phone. Still waiting on: the second Adafruit order and a Micro-USB cable. Batch 2 gets bought near the end of Level 5. Holding off on soldering tools until I find out whether I can solder at school. |
+| Batch 1 is fully ordered. In hand: everything from Pololu and DigiKey. On the way: the second Adafruit order (main board, screen) and the Adafruit replacement order (mic, amp, breadboard, pin headers). Waiting for restock: speaker #3351, practice board #723. To cancel: the whole Mouser order. Still missing a Micro-USB cable. Batch 2 gets bought near the end of Level 5. Holding off on soldering tools until I find out whether I can solder at school.<br><sub>Two pitfalls this time: [shown as delivered, never received](../journal/pitfalls/2026-12-21-package-not-received.md), [backordered main board kept slipping](../journal/pitfalls/2026-12-21-mouser-backorder.md)</sub> |
 
 | | Where | What | Date | Paid | Notes |
 | :-: | --- | --- | :-: | --: | --- |
