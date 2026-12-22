@@ -34,7 +34,7 @@ If you hit an unfamiliar word while reading the plans and checklists, look here 
 | --- | --- |
 | **单片机 (MCU, microcontroller)** | A tiny computer with the CPU, memory, and peripherals all on one chip; embedded development means writing programs for it |
 | **ESP32-S3** | A microcontroller from Espressif (乐鑫) with built-in Wi-Fi and Bluetooth; it's the car's main board chip |
-| **开发板 (dev board)** | A small board with the chip, a USB port, and pins, ready to plug into a computer and develop on. This project uses Espressif's ESP32-S3-DevKitC-1-N16R8 |
+| **开发板 (dev board)** | A small board with the chip, a USB port, and pins, ready to plug into a computer and develop on. This project uses Espressif's ESP32-S3-DevKitC-1 (WROOM-2 module) |
 | **N16R8** | Model suffix: 16 MB Flash + 8 MB PSRAM; an extra V at the end (N16R8V) means the 1.8 V version |
 | **Flash** | Storage that keeps its contents without power; holds the program and images |
 | **PSRAM** | Extra external working memory that's wiped when power is off; used for big chunks of data like a full screen image or audio |

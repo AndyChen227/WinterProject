@@ -8,7 +8,7 @@
 
 | | Part | Model | Connects to main board via | What it does on the car |
 | :-: | --- | --- | :-: | --- |
-| 🧠 | Main board | ESP32-S3-DevKitC-1-N16R8 | | Runs the whole body: listening, talking, display, wheels |
+| 🧠 | Main board | ESP32-S3-DevKitC-1 (WROOM-2, 32 MB flash) | | Runs the whole body: listening, talking, display, wheels |
 | 🎤 | Microphone | ICS-43434 | I2S | Hears you talk |
 | 🔊 | Amp + speaker | MAX98357A + 3 W 4 Ω speaker | I2S | Speaks the reply |
 | 🖥️ | Screen | 2.0" 320×240 IPS (ST7789) | SPI | Shows faces and animations |
