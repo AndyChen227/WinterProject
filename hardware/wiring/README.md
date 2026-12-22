@@ -28,20 +28,21 @@
 | 🖥️ **Screen**<br><sub>2.0" ST7789</sub> | `Vin` | `3V3` | Works on 3–5 V |
 | | `GND` | `GND` | |
 | | `SCK` | `GPIO21` | |
-| | `MOSI` | `GPIO47` | |
+| | `MOSI` | `GPIO39` | Xiaozhi defaults to GPIO47, but on this board that pin is only 1.8 V, so [change it](../../plan/1.5-checkout.md#flash) |
 | | `CS` | `GPIO41` | |
 | | `RST` | `GPIO45` | Strapping pin, see [Parts Check pitfalls](../../plan/1.5-checkout.md#pitfalls) |
 | | `D/C` | `GPIO40` | |
 | | `BL` | `GPIO42` | Backlight |
 | | `MISO` `SDCS` `3Vo` | Not connected | Only needed for the SD card |
 
-<sub>GPIO numbers come from the default config of the Xiaozhi firmware board <code>bread-compact-wifi-lcd</code>; the source and version are at the bottom of the <a href="../../plan/1.5-checkout.md">Parts Check</a> page.</sub>
+<sub>GPIO numbers come from the default config of the Xiaozhi firmware board <code>bread-compact-wifi-lcd</code>, with only the screen's MOSI changed; the source and version are at the bottom of the <a href="../../plan/1.5-checkout.md">Parts Check</a> page.</sub>
 
 ## 🚧 Avoid these when picking pins
 
 | Pin | Why |
 | --- | --- |
-| GPIO35, 36, 37 | Used by the PSRAM on this board (N16R8) |
+| GPIO35, 36, 37 | Used by the flash and PSRAM on this board |
+| GPIO47, 48 | Only 1.8 V on this board (WROOM-2), see the [datasheet](https://documentation.espressif.com/esp32-s3-wroom-2_datasheet_cn.pdf) |
 | GPIO0, 3, 45, 46 | Strapping pins — their level at power-on affects boot |
 | GPIO19, 20 | Used by the board's built-in USB port |
 
@@ -53,7 +54,7 @@
 | --- | --- | :-: | --- |
 | 🎤 Microphone | BCLK / DOUT / LRCL | 5 / 6 / 4 | Same as Parts Check |
 | 🔊 Amplifier | DIN / BCLK / LRC | 7 / 15 / 16 | Same as Parts Check |
-| 🖥️ Screen | SCK / MOSI / CS / RST / D/C / BL | 21 / 47 / 41 / 45 / 40 / 42 | Same as Parts Check |
+| 🖥️ Screen | SCK / MOSI / CS / RST / D/C / BL | 21 / 39 / 41 / 45 / 40 / 42 | Same as Parts Check |
 | 🛞 Motor driver | PWMA / AIN1 / AIN2 | TBD | Left motor, decided in Level 3 |
 | | PWMB / BIN1 / BIN2 | TBD | Right motor |
 | | STBY | TBD | |
