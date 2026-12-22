@@ -26,7 +26,7 @@
 | :-: | --- | --- | --- |
 | A | The dev board's `5V` pin (i.e. USB power) | Nothing to buy | Motors draw a lot of current at startup and might drag the board into a reboot |
 | B | 4×AA battery box (about 6 V) | A good match for 6 V motors; motor and main board power stay separate | Need to buy a battery box; its ground must be tied to the dev board's GND |
-| C | Buy the second batch's lithium battery and charger early | I'll need them later anyway | A lithium battery shorting on a breadboard is dangerous; at 7.4 V the duty cycle must be limited |
+| C | Buy the second batch's 6×AA NiMH cells, charger and box early | I'll need them later anyway; motor and main board power stay separate | At 7.2 V the duty cycle must be limited; its ground must be tied to the dev board's GND |
 
 <sub>Suggestion: try A first (free spinning only, low duty cycle), and switch to B if it reboots.</sub>
 
