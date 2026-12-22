@@ -13,7 +13,7 @@
 | 🔊 | Amp + speaker | MAX98357A + 3 W 4 Ω speaker | I2S | Speaks the reply |
 | 🖥️ | Screen | 2.0" 320×240 IPS (ST7789) | SPI | Shows faces and animations |
 | 🛞 | Motor driver + motors ×2 | TB6612FNG + 50:1 gear motors (with encoders) | PWM<br><sub>Encoders use PCNT</sub> | Forward, backward, spinning |
-| 🔋 | Battery + buck converter | 2S lithium battery 7.4 V + Pololu D24V50F5 | | Lets it go cordless |
+| 🔋 | Battery + buck converter | 6×AA NiMH 7.2 V + Pololu D24V50F5 | | Lets it go cordless |
 | ✨ | Optional sensors | LSM6DSOX · VL53L0X · touch module | I2C | Being picked up, obstacles, head pats |
 
 <sub>Prices and purchase links are in the [🛒 parts list](../bom/README.md); exactly which pin each wire goes to is in [🧵 Wiring](../hardware/wiring/README.md).</sub>

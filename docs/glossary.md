@@ -124,10 +124,10 @@ If you hit an unfamiliar word while reading the plans and checklists, look here 
 | **减速电机 (gear motor)** | A motor with a gearbox: slow but strong. 50:1 is the gear ratio |
 | **编码器 (encoder)** | A sensor on the motor that reports how far it has turned using pulses. CPR is counts per revolution |
 | **PID / 闭环 (closed loop)** | Closed loop means measuring while adjusting: keep correcting the output based on the gap between target and measurement. PID is the most common closed-loop algorithm |
-| **2S 锂电 (2S lithium battery)** | Two lithium-polymer cells in series, nominal 7.4 V |
+| **镍氢 AA (NiMH AA)** | Rechargeable AA cells, 1.2 V each. The car uses 6 in series for 7.2 V |
 | **降压模块 (buck converter module)** | A small board that steadily steps the battery voltage down to 5 V |
 | **去耦电容 (decoupling capacitor)** | A capacitor on the power line that absorbs sudden current swings to keep the voltage steady |
-| **平衡充电 (balance charging)** | Keeping every cell at the same voltage while charging; multi-cell lithium batteries need to be charged this way |
+| **内阻 (internal resistance)** | The resistance inside the battery itself. The higher it is, the more the voltage sags under a large current |
 | **IMU** | Inertial measurement unit (gyroscope + accelerometer); it can sense being picked up, tilted, or knocked over |
 
 <a id="net"></a>
