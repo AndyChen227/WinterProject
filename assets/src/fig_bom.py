@@ -86,15 +86,15 @@ def p_battery():
             + rect(-46, -22, 84, 44, 8, "#5B8DEF", INK, 3) + rect(-34, -13, 46, 26, 4, "#FFE07A", INK, 2.5) + bolt(-11, 0, 0.72, "#F6A06F"))
 
 
+def p_box():
+    cells = "".join(rect(-38, -21 + i * 15, 68, 12, 3, "#5B8DEF", INK, 2) + rect(30, -18 + i * 15, 4, 6, 1, STEEL) for i in range(3))
+    return rect(-46, -28, 92, 56, 6, "#3B3F58", INK, 3) + cells + rect(36, -8, 7, 16, 2, "#E8546B", INK, 2)
+
+
 def p_charger():
     return (rect(-42, -26, 84, 52, 9, "#3B3F58", INK, 3) + rect(-33, -17, 44, 30, 4, "#8FD0FF", INK, 2.5)
             + path("M -26 6 v -8 M -17 6 v -15 M -8 6 v -11 M 1 6 v -5", "none", WHITE, 3.5) + circle(27, -5, 8, STEEL, INK, 2.5)
             + circle(27, 14, 3, "#7FD6A8"))
-
-
-def p_bag():
-    return (path("M -38 -18 h 76 l -5 44 h -66 Z", STEEL, INK, 3) + path("M -40 -18 h 80 l -10 14 h -60 Z", "#C3C3D0", INK, 3)
-            + path("M 0 22 c -14 0 -15 -13 -7 -21 c 1 6 4 6 5 2 c 0 -8 3 -11 6 -13 c 1 9 10 13 9 21 c 0 7 -6 11 -13 11 Z", "#F6A06F", INK, 2.5))
 
 
 def p_buck():
@@ -105,9 +105,8 @@ def p_buck():
 def p_misc():
     cap = (path("M -36 14 v 14 M -26 14 v 14", "none", "#C9C9D6", 3) + rect(-42, -24, 22, 40, 5, "#34508C", INK, 3)
            + rect(-42, -24, 6, 40, 2, STEEL))
-    sw = rect(-12, -14, 30, 28, 5, PCB, INK, 3) + rect(-7, -9, 20, 18, 3, "#E8546B", INK, 2) + T(3, 5, "I", 13, 800, WHITE, "middle")
-    xt = rect(26, -10, 24, 26, 4, "#FFC94D", INK, 3) + circle(33, 3, 3, PCB) + circle(43, 3, 3, PCB)
-    return cap + sw + xt
+    wire = path("M -4 20 C 6 -30, 18 34, 30 -18", "none", "#E8546B", 5) + path("M 12 22 C 22 -26, 34 34, 46 -14", "none", INK, 5)
+    return cap + wire
 
 
 def p_chassis():
@@ -180,8 +179,8 @@ SHELVES = [
      [(p_mcu, "主控板"), (p_mic, "麦克风"), (p_amp, "功放"), (p_speaker, "喇叭"), (p_screen, "屏幕"), (p_driver, "电机驱动"),
       (p_motor, "电机 ×2"), (p_cable, "编码器线 ×2"), (p_bracket, "电机支架")]),
     ("第二批 · 装车阶段", "第 7 关装成一台车时用", "pink", 50, 1100, 276,
-     [(p_wheel, "轮子"), (p_caster, "万向球"), (p_battery, "电池"), (p_charger, "充电器"), (p_bag, "防爆袋"), (p_buck, "5 V 降压"),
-      (p_misc, "电容开关接头"), (p_chassis, "底盘")]),
+     [(p_wheel, "轮子"), (p_caster, "万向球"), (p_battery, "电池"), (p_charger, "充电器"), (p_box, "电池盒"), (p_buck, "5 V 降压"),
+      (p_misc, "电容和电线"), (p_chassis, "底盘")]),
     ("可选", "让它更像宠物", "purple", 50, 380, 494, [(p_imu, "陀螺仪"), (p_tof, "测距"), (p_touch, "触摸")]),
     ("基础工具", "天天用得上", "yellow", 450, 700, 494,
      [(p_breadboard, "面包板"), (p_jumper, "跳线"), (p_usb, "USB 线"), (p_meter, "万用表"), (p_cutter, "斜口钳"), (p_stripper, "剥线钳")]),

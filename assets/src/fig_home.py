@@ -55,7 +55,7 @@ def anatomy():
     b += circle(1000, 237, 30, PAPER, mid("green"), 3) + ic_wifi(1000, 230, 0.72)
     b += T(1044, 244, "Wi-Fi", 19, 700, deep("green"))
     b += _callout(270, 480, 320, 92, "yellow", lambda x, y: ic_speaker(x, y, 0.85), "喇叭", "= 嘴巴", "把回答说出来")
-    b += _callout(610, 480, 320, 92, "orange", lambda x, y: ic_battery(x, y, 0.85), "电池", "= 肚子", "7.4 V 锂电池，不用插线")
+    b += _callout(610, 480, 320, 92, "orange", lambda x, y: ic_battery(x, y, 0.85), "电池", "= 肚子", "6 节 AA，不用插线")
     b += _leader(470, 480, 594, 356, "yellow") + _leader(740, 480, 668, 392, "orange")
     return frame(1200, 600, b, back="paper", title="认识小车：麦克风是耳朵，屏幕是脸，喇叭是嘴巴，电机是腿，电池是肚子，ESP32-S3 是大脑")
 

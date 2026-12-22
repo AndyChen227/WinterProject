@@ -310,7 +310,7 @@ def d_power(c):
     b = ""
     for d in ("M 62 54 H 98 V 20 H 226", "M 62 54 H 98 V 88 H 226"):
         b += path(d, "none", INK, 11) + path(d, "none", Y, 6)
-    b += ic_battery(34, 54, 0.92) + _lab(160, 20, "7.4 V 直接给", D) + _lab(160, 88, "降到 5 V 再给", D)
+    b += ic_battery(34, 54, 0.92) + _lab(160, 20, "7.2 V 直接给", D) + _lab(160, 88, "降到 5 V 再给", D)
     b += ic_motor(256, 20, 0.78) + ic_chip(256, 88, 0.66)
     b += T(308, 25, "电机", 14, 800, INK, "middle") + T(308, 93, "主控", 14, 800, INK, "middle")
     return b

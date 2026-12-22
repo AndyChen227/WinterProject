@@ -91,9 +91,9 @@ def hardware():
     b += _part(860, 472, "purple", lambda x, y: ic_motor(x, y, 0.78), "电机驱动 + 电机 ×2", "TB6612 · 带编码器")
     b += _bus(756, 280, 854, 130, "I2S", "blue") + _bus(756, 332, 854, 332, "SPI", "purple") + _bus(756, 388, 854, 504, "PWM", "pink")
     # 下：电池
-    b += _part(470, 548, "orange", lambda x, y: ic_battery(x, y, 0.78), "电池", "2S 锂电 · 7.4 V", w=260, h=88)
+    b += _part(470, 548, "orange", lambda x, y: ic_battery(x, y, 0.78), "电池", "6 节 AA · 7.2 V", w=260, h=88)
     b += rect(528, 462, 144, 34, 17, bg("yellow"), deep("yellow"), 2) + T(600, 485, "降压到 5 V", 16, 800, deep("yellow"), "middle")
-    b += rect(782, 575, 176, 34, 17, bg("yellow"), deep("yellow"), 2) + T(870, 598, "7.4 V 直接给电机", 16, 800, deep("yellow"), "middle")
+    b += rect(782, 575, 176, 34, 17, bg("yellow"), deep("yellow"), 2) + T(870, 598, "7.2 V 直接给电机", 16, 800, deep("yellow"), "middle")
     # 图例
     for i, (label, c) in enumerate((("I2S 音频", "blue"), ("SPI 屏幕", "purple"), ("PWM 电机", "pink"), ("电源", "yellow"))):
         lx, ly = 56 + (i % 2) * 150, 600 + (i // 2) * 28
@@ -225,12 +225,12 @@ def power():
     Y = mid("yellow")
     b += path("M 330 190 H 420 V 104 H 512", "none", Y, 10) + path("M 330 190 H 420 V 276 H 512", "none", Y, 10)
     b += path("M 792 104 H 872", "none", Y, 10) + path("M 792 276 H 872", "none", Y, 10)
-    b += _part(50, 144, "orange", lambda x, y: ic_battery(x, y, 0.8), "电池", "2S 锂电 · 7.4 V", w=280)
+    b += _part(50, 144, "orange", lambda x, y: ic_battery(x, y, 0.8), "电池", "6 节 AA · 7.2 V", w=280)
     b += _part(512, 58, "purple", lambda x, y: ic_gear(x, y, 0.7, "#BBA2F2"), "电机驱动", "TB6612 的 VM 脚", w=280)
     b += _part(872, 58, "purple", lambda x, y: ic_motor(x, y, 0.8), "电机 ×2", "6 V 电机，限占空比", w=280)
     b += _part(512, 230, "yellow", lambda x, y: at(x, y, 1.0, bolt(0, 0, 1.3)), "降压模块", "Pololu D24V50F5", w=280)
     b += _part(872, 230, "green", lambda x, y: ic_chip(x, y, 0.8), "主控 + 功放", "稳稳的 5 V", w=280)
-    b += pill(420, 60, "7.4 V 直供", "yellow", 16, 12) + pill(420, 320, "先降到 5 V", "yellow", 16, 12)
+    b += pill(420, 60, "7.2 V 直供", "yellow", 16, 12) + pill(420, 320, "先降到 5 V", "yellow", 16, 12)
     b += rect(50, 284, 280, 62, 18, PAPER, FAINT, 2.5, extra='stroke-dasharray="7 7"')
     b += T(190, 310, "桌面调试时", 16, 700, INK, "middle") + T(190, 333, "主控用 USB 供电就行", 16, 500, SUB, "middle")
     return frame(1200, 380, b, back="paper", title="供电：电池直接给电机驱动，另一路降压到 5 V 给主控和功放")
