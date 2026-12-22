@@ -15,13 +15,13 @@
 | 买什么 | 大约 |
 | --- | --: |
 | 📦 [第一批](#batch1)：在桌上用的 | $126 |
-| 🚗 [第二批](#batch2)：装车用的 | $155 |
+| 🚗 [第二批](#batch2)：装车用的 | $99 |
 | 🧰 [基础工具](tools.zh.md)<br><sub>万用表已经有了，没算</sub> | $39 |
-| **合计**<br><sub>焊接去学校 MILL 免费做</sub> | **$320**<br><sub>含税和运费按 $365 准备</sub> |
-| 🔥 如果自己买一套[焊接工具](tools.zh.md#solder-tools) | +$215<br><sub>合计 $535，按 $600 准备</sub> |
+| **合计**<br><sub>焊接去学校 MILL 免费做</sub> | **$264**<br><sub>含税和运费按 $300 准备</sub> |
+| 🔥 如果自己买一套[焊接工具](tools.zh.md#solder-tools) | +$215<br><sub>合计 $479，按 $540 准备</sub> |
 | ✨ [可选传感器](#optional) | +$33 |
 
-<sub>单价是下单前在官网或授权店查到的（美元，不含税和运费，2026-11-26 到 12-04 查的），标「约」的是还没核实的估价。</sub>
+<sub>单价是下单前在官网或授权店查到的（美元，不含税和运费，2026-11-26 到 12-04 查的，电池那几样是 12-21 查的），标「约」的是还没核实的估价。</sub>
 
 <a id="batch1"></a>
 
@@ -46,19 +46,19 @@
 
 ## 🚗 第二批：装车阶段
 
-<sub>第 7 关装车才用，**做到第 5 关快结束时再下单**。</sub>
+<sub>第 7 关装车才用，**做到第 5 关快结束时再下单**。电池 2026-12-21 从锂电池改成 6 节 AA，[为什么](details.zh.md#battery)。</sub>
 
 | 元件 | 用来干嘛 | 型号 | 单价 | 数量 |
 | --- | --- | --- | --: | :-: |
 | 轮子 | 驱动轮 | [Pololu 32×7 mm 轮子 #1087](https://www.pololu.com/product/1087) | $4.45 | 1 对 |
 | 万向球 | 第三个支点 | [Pololu 3/8" 金属万向球 #951](https://www.pololu.com/product/951) | $2.95 | 1 |
-| 电池 | 整车供电 | [Gens ace 2S 7.4 V 1000 mAh](https://genstattu.com/gens-ace-2s-1000mah-45c-lipo-battery-pack-with-deans-plug/) | $13.19 | 1 |
-| 充电器 | 安全地给锂电池充电 | [ISDT 608AC 平衡充电器](https://www.getfpv.com/isdt-608ac-smart-battery-charger-ac-50w-dc-200w-8a-w-detachable-power-supply.html) | $64.99 | 1 |
-| 防爆袋 | 充电和存放电池 | 锂电池防爆袋 | 约 $10 | 1 |
+| 电池 + 充电器 | 整车供电，能反复充 | [eneloop AA 镍氢 4 节 + 充电器套装 K-KJ17MCA4BA](https://www.bhphotovideo.com/c/product/1047698-REG/panasonic_k_kj17mca4ba_eneloop_4_place_charger_4.html) | $17.99 | 1 |
+| 电池（再加 4 节） | 车上用 6 节，剩 2 节备用 | [eneloop AA 镍氢 4 节装 BK-3MCCA4BA](https://www.bhphotovideo.com/c/product/1047689-REG/panasonic_bk_3mcca4ba_eneloop_aa_4_pack_2100.html) | 约 $15 | 1 |
+| 电池盒 | 装 6 节 AA，自带总开关 | [Pololu 6 节 AA 带开关电池盒 #1771](https://www.pololu.com/product/1771) | $5.69 | 1 |
 | 5 V 降压 | 电池电压 → 5 V 给主控和功放 | [Pololu D24V50F5 #2851](https://www.pololu.com/product/2851) | $32.95 | 1 |
-| 电容、开关、接头 | 稳压、总开关、接电池 | 470 µF 和 100 µF 电解电容、船型开关、XT30 / Deans 接头 | 约 $15 | 若干 |
+| 电容、电线 | 稳压、接电池 | 470 µF 和 100 µF 电解电容（耐压 16 V 以上）、红黑电线 | 约 $10 | 若干 |
 | 底盘 | 把所有东西固定在一起 | 亚克力板或 3D 打印 + 铜柱螺丝 | 约 $10 | 1 |
-| | | | **约 $155** | |
+| | | | **约 $99** | |
 
 <a id="optional"></a>
 
