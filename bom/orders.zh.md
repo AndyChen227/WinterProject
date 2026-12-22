@@ -16,7 +16,7 @@
 | ✅ | **Pololu** | 电机驱动、电机 ×2、编码器线 ×2、电机支架 | 12-03 | $88.72 | 含运费 $6.45、税 $8.47。12-04 发货，USPS Ground Advantage。12-08 晚送到楼里快递柜 |
 | ✅ | **DigiKey** | 跳线 ×2、斜口钳 | 12-03 | $22.32 | 含运费 $4.99、税 $2.13。12-04 发货，USPS Ground Advantage，12-09 下午送到信箱（不是快递柜） |
 | 🟨 | **Mouser** | 主控（预订）、屏幕 | 12-04 | $46.08 | 含运费 $8.49、税 $4.40。屏幕有现货，但整单等主控到齐一起发，预计 12-11 发货，UPS Ground。12-11 官网主控的日期从 12-11 改成「Will Advise」（待定）；12-09、12-12 发邮件问了，都没回。12-16 官网主控日期变成 2027-03-01（Production in Process），屏幕仍有现货但被整单压着。屏幕和主控都改在 Adafruit 买了，**整单要打电话取消**（官网订单页没有取消按钮）。12-17 Mouser 来信问要不要先发现货，别点，不然屏幕会重复 |
-| 🟨 | **Adafruit** | 主控 ESP32-S3-DevKitC-1 WROOM-2 [#5364](https://www.adafruit.com/product/5364)、屏幕 [#4311](https://www.adafruit.com/product/4311) | 12-16 | $52.80 | 含运费 $7.86、税 $5.04，USPS Ground Advantage，还没发货。代替 Mouser 那单。Adafruit 提醒圣诞前 USPS 有延误，12-25 前不一定到。主控也是 Micro-USB 口；WROOM-2 的 GPIO47、48 是 1.8 V，屏幕 MOSI 要换引脚，见[细节](details.zh.md#notice) |
+| 🟨 | **Adafruit** | 主控 ESP32-S3-DevKitC-1 WROOM-2 [#5364](https://www.adafruit.com/product/5364)、屏幕 [#4311](https://www.adafruit.com/product/4311) | 12-16 | $52.80 | 含运费 $7.86、税 $5.04，USPS Ground Advantage，12-22 发货。代替 Mouser 那单。Adafruit 提醒圣诞前 USPS 有延误，12-25 前不一定到。主控也是 Micro-USB 口；WROOM-2 的 GPIO47、48 是 1.8 V，屏幕 MOSI 要换引脚，见[细节](details.zh.md#notice) |
 | ⬜ | **Amazon** | Micro-USB 数据线 | | | [第 1 关](../plan/1-light.zh.md)就要用。主控到货后再买，要写明能传数据的 |
 | ⬜ | **Pololu** | 第二批：轮子、万向球、降压模块 | | | 第 5 关快结束时 |
 | ⬜ | **DigiKey** | 剥线钳；第二批再加电容、开关、接头、助焊剂笔 | | | 剥线钳等第 3 关接编码器线时买 |
