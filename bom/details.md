@@ -15,7 +15,7 @@
 | | Watch out for | What to do |
 | :-: | --- | --- |
 | 🎤 | The ICS-43434 mic is **marked discontinued by Adafruit**, though still in stock for now | If it's gone, switch to the Adafruit SPH0645 (#3421) — wiring and usage are basically the same |
-| 🧠 | Make sure the main board is exactly `ESP32-S3-DevKitC-1-N16R8` | Don't get off-brand third-party boards. On 2026-12-17, because Mouser is out of stock, switched to the WROOM-2 Adafruit #5364: its GPIO47 and 48 are 1.8 V ([Espressif WROOM-2 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)), so the screen MOSI on GPIO47 in the wiring table must move; fix the wiring table before it arrives |
+| 🧠 | Make sure the main board is exactly `ESP32-S3-DevKitC-1-N16R8` | Don't get off-brand third-party boards. On 2026-12-17, because Mouser is out of stock, switched to the WROOM-2 Adafruit #5364: its GPIO47 and 48 are 1.8 V ([Espressif WROOM-2 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)), so the screen MOSI now goes to GPIO39 — see the [wiring table](../hardware/wiring/README.md); flashing Xiaozhi also needs two changes, see [Parts Check](../plan/1.5-checkout.md#flash) |
 | 🔌 | This main board has a **Micro-USB** port | You need a Micro-USB cable that supports data |
 | 🔋 | Buy **rechargeable NiMH AA** cells, not alkaline AA or 1.5 V lithium AA | Alkaline cells have high internal resistance, so the voltage sags a lot when the motors start; see [why 6×AA](#battery) |
 | 🧯 | NiMH safety | Use the matching NiMH charger, swap and charge all 6 together, and never reverse or short them |

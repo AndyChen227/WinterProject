@@ -15,7 +15,7 @@
 | | 注意什么 | 怎么办 |
 | :-: | --- | --- |
 | 🎤 | 麦克风 ICS-43434 **已被 Adafruit 标为停产**，目前还有库存 | 买不到就换 Adafruit SPH0645（#3421），接线和用法基本一样 |
-| 🧠 | 主控认准 `ESP32-S3-DevKitC-1-N16R8` | 别买第三方杂牌板。2026-12-17 因 Mouser 缺货改买 WROOM-2 版 Adafruit #5364：它的 GPIO47、48 是 1.8 V（[乐鑫 WROOM-2 数据手册](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)），接线表里屏幕 MOSI 用的 GPIO47 要换，到货前改好接线表 |
+| 🧠 | 主控认准 `ESP32-S3-DevKitC-1-N16R8` | 别买第三方杂牌板。2026-12-17 因 Mouser 缺货改买 WROOM-2 版 Adafruit #5364：它的 GPIO47、48 是 1.8 V（[乐鑫 WROOM-2 数据手册](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)），所以屏幕 MOSI 改接 GPIO39，见[接线表](../hardware/wiring/README.zh.md)；烧小智时也要改两处，见[验货](../plan/1.5-checkout.zh.md#flash) |
 | 🔌 | 这块主控是 **Micro-USB** 口 | 要一根能传数据的 Micro-USB 线 |
 | 🔋 | 电池要买**镍氢充电 AA**，不要用碱性 AA 或 1.5 V 锂 AA | 碱性内阻大，电机启动时电压掉得多，见[为什么换成 6 节 AA](#battery) |
 | 🧯 | 镍氢电池安全 | 用配套的镍氢充电器，6 节一起换、一起充，正负极别装反、别短路 |

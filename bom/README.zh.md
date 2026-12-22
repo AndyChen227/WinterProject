@@ -14,11 +14,11 @@
 
 | 买什么 | 大约 |
 | --- | --: |
-| 📦 [第一批](#batch1)：在桌上用的 | $126 |
+| 📦 [第一批](#batch1)：在桌上用的 | $133 |
 | 🚗 [第二批](#batch2)：装车用的 | $99 |
 | 🧰 [基础工具](tools.zh.md)<br><sub>万用表已经有了，没算</sub> | $39 |
-| **合计**<br><sub>焊接去学校 MILL 免费做</sub> | **$264**<br><sub>含税和运费按 $300 准备</sub> |
-| 🔥 如果自己买一套[焊接工具](tools.zh.md#solder-tools) | +$215<br><sub>合计 $479，按 $540 准备</sub> |
+| **合计**<br><sub>焊接去学校 MILL 免费做</sub> | **$271**<br><sub>含税和运费按 $310 准备</sub> |
+| 🔥 如果自己买一套[焊接工具](tools.zh.md#solder-tools) | +$215<br><sub>合计 $486，按 $545 准备</sub> |
 | ✨ [可选传感器](#optional) | +$33 |
 
 <sub>单价是下单前在官网或授权店查到的（美元，不含税和运费，2026-11-26 到 12-04 查的，电池那几样是 12-21 查的），标「约」的是还没核实的估价。</sub>
@@ -31,7 +31,7 @@
 
 | 元件 | 用来干嘛 | 型号 | 单价 | 数量 |
 | --- | --- | --- | --: | :-: |
-| 主控板 | 小车的「大脑」 | [乐鑫 ESP32-S3-DevKitC-1-N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D) | $13.24 | 1 |
+| 主控板 | 小车的「大脑」 | [乐鑫 ESP32-S3-DevKitC-1（WROOM-2），Adafruit #5364](https://www.adafruit.com/product/5364) | $19.95 | 1 |
 | 麦克风 | 听你说话 | [Adafruit ICS-43434 #6049](https://www.adafruit.com/product/6049) | $8.95 | 1 |
 | 功放 | 推动喇叭 | [Adafruit MAX98357A #3006](https://www.adafruit.com/products/3006) | $5.95 | 1 |
 | 喇叭 | 说话 | [Adafruit 带腔体喇叭 3 W 4 Ω #3351](https://www.adafruit.com/products/3351) | $3.95 | 1 |
@@ -40,7 +40,7 @@
 | 电机 | 让轮子转，编码器测转速 | [Pololu 50:1 微型减速电机，带编码器 #5160](https://www.pololu.com/product/5160) | $29.95 | 2 |
 | 编码器线 | 连接电机和编码器 | [Pololu 6 芯 JST SH 线 30 cm #4763](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | $3.00 | 2 |
 | 电机支架 | 把两个电机固定在底盘上 | [Pololu 电机支架 #989](https://www.pololu.com/product/989) | $2.95 | 1 对 |
-| | | | **约 $126** | |
+| | | | **约 $133** | |
 
 <a id="batch2"></a>
 
