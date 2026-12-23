@@ -27,7 +27,7 @@
 
 ## 📦 Batch 1: desktop stage
 
-<sub>Everything needed on the breadboard for Levels 1–6 (the motors just spin freely in Level 3). **All ordered**: Pololu and DigiKey have arrived; the first Adafruit order shows delivered but was not received, being looked into; Mouser pushed the main board to 2027-03, so the main board and screen were re-ordered at Adafruit on 12-16 — see the [🧾 order log](orders.md) for progress.</sub>
+<sub>Everything needed on the breadboard for Levels 1–6 (the motors just spin freely in Level 3). **All ordered**: Pololu and DigiKey have arrived; the first Adafruit order was lost, so the mic and amp are being re-sent and the out-of-stock speaker has to be bought again; the main board and screen were re-ordered at Adafruit on 12-16 and shipped 12-22 — see the [🧾 order log](orders.md) for progress.</sub>
 
 | Part | What it's for | Model | Unit price | Qty |
 | --- | --- | --- | --: | :-: |

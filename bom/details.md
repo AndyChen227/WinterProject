@@ -15,19 +15,19 @@
 | | Watch out for | What to do |
 | :-: | --- | --- |
 | 🎤 | The ICS-43434 mic is **marked discontinued by Adafruit**, though still in stock for now | If it's gone, switch to the Adafruit SPH0645 (#3421) — wiring and usage are basically the same |
-| 🧠 | Make sure the main board is exactly `ESP32-S3-DevKitC-1-N16R8` | Don't get off-brand third-party boards. On 2026-12-17, because Mouser is out of stock, switched to the WROOM-2 Adafruit #5364: its GPIO47 and 48 are 1.8 V ([Espressif WROOM-2 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)), so the screen MOSI now goes to GPIO39 — see the [wiring table](../hardware/wiring/README.md); flashing Xiaozhi also needs two changes, see [Parts Check](../plan/1.5-checkout.md#flash) |
+| 🧠 | The main board is the WROOM-2 version of `ESP32-S3-DevKitC-1` (Adafruit #5364) | Don't get off-brand third-party boards. The original N16R8 was out of stock, so it was swapped for this one on 2026-12-16. Its GPIO47 and 48 are 1.8 V ([Espressif WROOM-2 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)), so the screen MOSI now goes to GPIO39 — see the [wiring table](../hardware/wiring/README.md); flashing Xiaozhi also needs two changes, see [Parts Check](../plan/1.5-checkout.md#flash) |
 | 🔌 | This main board has a **Micro-USB** port | You need a Micro-USB cable that supports data |
 | 🔋 | Buy **rechargeable NiMH AA** cells, not alkaline AA or 1.5 V lithium AA | Alkaline cells have high internal resistance, so the voltage sags a lot when the motors start; see [why 6×AA](#battery) |
 | 🧯 | NiMH safety | Use the matching NiMH charger, swap and charge all 6 together, and never reverse or short them |
 
 <details>
-<summary>🧠 <b>Why the N16R8 main board, and what the backups are</b></summary>
+<summary>🧠 <b>Why the main board changed from N16R8 to WROOM-2</b></summary>
 
 - The originally planned N8R8 is discontinued, and the external-antenna 1U-N8R8 is out of stock at DigiKey until 2027-02.
-- The N16R8 is Espressif's newer official board: 3.3 V, onboard antenna, 16 MB Flash + 8 MB PSRAM. On 2026-12-04 Mouser had 0 in stock with 91 incoming, expected 12-10, so it's a backorder.
+- Next pick was the N16R8, Espressif's newer official board: 3.3 V, onboard antenna, 16 MB Flash + 8 MB PSRAM. On 2026-12-04 Mouser had 0 in stock with 91 incoming, expected 12-10, so it was a backorder; on 12-16 it slipped to 2027-03-01, hence the switch.
 - Backup 1: Waveshare `ESP32-S3-DEV-KIT-N16R8-M` ($10.99, pin-compatible with the DevKitC-1, USB-C, but only ships from Shenzhen, so shipping is expensive).
 - Backup 2: Adafruit Metro ESP32-S3 #5500 ($24.95, in stock, but it can't plug straight into a breadboard, and I'd have to change Xiaozhi's pin config myself).
-- Backup 3 (ordered 2026-12-16): Adafruit `ESP32-S3-DevKitC-1` WROOM-2 #5364 (official Espressif board, 32 MB flash, $19.95 in stock, Micro-USB). The page title says 16 MB PSRAM but the description says 8 MB — not verified.
+- **Final choice** (ordered 2026-12-16): Adafruit `ESP32-S3-DevKitC-1` WROOM-2 #5364 (official Espressif board, 32 MB flash, $19.95 in stock, Micro-USB). The page title says 16 MB PSRAM but the description says 8 MB — not verified.
 
 </details>
 
@@ -73,7 +73,7 @@
 
 | Part | Fine print |
 | --- | --- |
-| Main board | Module WROOM-1-N16R8; Mouser part no. 356-ESP32S3DKC1N16R8 |
+| Main board | Adafruit #5364, ESP32-S3-WROOM-2 module, 32 MB flash; PSRAM size not verified |
 | Screen | Adafruit #4311, ST7789 driver, SPI; 59.2 × 35.5 × 3.7 mm, 13.5 g; Mouser part no. 485-4311 |
 | Motor | Pololu #5160: 50:1 Micro Metal Gearmotor HP 6V, 12 CPR encoder (back connector) |
 | Encoder cable | Pololu #4763, connector on one end, loose wires on the other |

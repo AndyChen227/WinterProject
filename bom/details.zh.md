@@ -15,19 +15,19 @@
 | | 注意什么 | 怎么办 |
 | :-: | --- | --- |
 | 🎤 | 麦克风 ICS-43434 **已被 Adafruit 标为停产**，目前还有库存 | 买不到就换 Adafruit SPH0645（#3421），接线和用法基本一样 |
-| 🧠 | 主控认准 `ESP32-S3-DevKitC-1-N16R8` | 别买第三方杂牌板。2026-12-17 因 Mouser 缺货改买 WROOM-2 版 Adafruit #5364：它的 GPIO47、48 是 1.8 V（[乐鑫 WROOM-2 数据手册](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)），所以屏幕 MOSI 改接 GPIO39，见[接线表](../hardware/wiring/README.zh.md)；烧小智时也要改两处，见[验货](../plan/1.5-checkout.zh.md#flash) |
+| 🧠 | 主控用 WROOM-2 版 `ESP32-S3-DevKitC-1`（Adafruit #5364） | 别买第三方杂牌板。原定的 N16R8 缺货，2026-12-16 换成这块。它的 GPIO47、48 是 1.8 V（[乐鑫 WROOM-2 数据手册](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)），所以屏幕 MOSI 改接 GPIO39，见[接线表](../hardware/wiring/README.zh.md)；烧小智时也要改两处，见[验货](../plan/1.5-checkout.zh.md#flash) |
 | 🔌 | 这块主控是 **Micro-USB** 口 | 要一根能传数据的 Micro-USB 线 |
 | 🔋 | 电池要买**镍氢充电 AA**，不要用碱性 AA 或 1.5 V 锂 AA | 碱性内阻大，电机启动时电压掉得多，见[为什么换成 6 节 AA](#battery) |
 | 🧯 | 镍氢电池安全 | 用配套的镍氢充电器，6 节一起换、一起充，正负极别装反、别短路 |
 
 <details>
-<summary>🧠 <b>主控为什么是 N16R8，还有哪些备选</b></summary>
+<summary>🧠 <b>主控为什么从 N16R8 换成 WROOM-2 版</b></summary>
 
 - 原定的 N8R8 已停产，外接天线的 1U-N8R8 在 DigiKey 缺货到 2027-02。
-- N16R8 是乐鑫官方新款：3.3 V、板载天线、16 MB Flash + 8 MB PSRAM。2026-12-04 Mouser 现货 0，在途 91 块预计 12-10，所以是预订。
+- 后来定了 N16R8，乐鑫官方新款：3.3 V、板载天线、16 MB Flash + 8 MB PSRAM。2026-12-04 Mouser 现货 0，在途 91 块预计 12-10，所以是预订；12-16 又推到 2027-03-01，于是换板。
 - 备选一：Waveshare `ESP32-S3-DEV-KIT-N16R8-M`（$10.99，和 DevKitC-1 引脚兼容、USB-C，但只能从深圳发，运费贵）。
 - 备选二：Adafruit Metro ESP32-S3 #5500（$24.95，有现货，但不能直接插面包板，小智要自己改引脚配置）。
-- 备选三（2026-12-16 已下单）：Adafruit `ESP32-S3-DevKitC-1` WROOM-2 #5364（乐鑫官方板，32 MB Flash，$19.95 有现货，Micro-USB）。PSRAM 页面标题写 16 MB、正文写 8 MB，没核实。
+- **最后选的**（2026-12-16 已下单）：Adafruit `ESP32-S3-DevKitC-1` WROOM-2 #5364（乐鑫官方板，32 MB Flash，$19.95 有现货，Micro-USB）。PSRAM 页面标题写 16 MB、正文写 8 MB，没核实。
 
 </details>
 
@@ -73,7 +73,7 @@
 
 | 元件 | 小字 |
 | --- | --- |
-| 主控板 | 模组 WROOM-1-N16R8；Mouser 货号 356-ESP32S3DKC1N16R8 |
+| 主控板 | Adafruit #5364，模组 ESP32-S3-WROOM-2，32 MB Flash；PSRAM 大小没核实 |
 | 屏幕 | Adafruit #4311，驱动 ST7789，SPI；59.2 × 35.5 × 3.7 mm，13.5 g；Mouser 货号 485-4311 |
 | 电机 | Pololu #5160：50:1 Micro Metal Gearmotor HP 6V，12 CPR 编码器（后接口） |
 | 编码器线 | Pololu #4763，一头是插头，另一头是散线 |
