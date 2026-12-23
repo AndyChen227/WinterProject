@@ -17,18 +17,18 @@
 | Where I looked | Result |
 | --- | --- |
 | My mailbox | Empty |
-| Building package locker  | The two packages there were from Amazon, judging by the label photos |
-| Room *** (the room number once mistyped on the order) | Not there |
+| Building package locker | The two packages there were from Amazon, judging by the label photos |
+| The room number once mistyped on the order | Not there |
 | Front desk | Not there |
-| Adafruit support | Confirmed the label said ******* — the address was right |
-| USPS Missing Mail search | Filed (MRC ***); auto-reply said it shows as delivered |
+| Adafruit support | Confirmed the address on the label was right |
+| USPS Missing Mail search | Filed; auto-reply said it shows as delivered |
 
 Conclusion: the address was right; the package was lost at the delivery step, and the cause couldn't be found.
 
 ## 🛠️ Fix
 
 - On 12-21 Adafruit agreed to a **free replacement**: place a new order yourself, pay with PURCHASE ORDER → REPLACEMENT ORDER, and enter the RMA number.
-- Replacement order ***: mic, amp, breadboard, pin headers.
+- The replacement order has: mic, amp, breadboard, pin headers.
 - Speaker #3351 and practice board #723 are out of stock; on 12-23 Adafruit gave $11.16 store credit for them instead, to buy again later.
 
 **How to avoid it next time**

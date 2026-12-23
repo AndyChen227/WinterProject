@@ -47,6 +47,9 @@ git push
 
 | Week | Mon | Tue | Wed | Thu | Fri | Sat | Sun | Week in one line |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | --- |
+| [12-21 → 12-27](2026-12/12-21_12-27.md) | 🛒 | 🛒 | 🛒 | | | | | In progress: main board shipped, lost parts re-sent, battery now 6×AA |
+| [12-14 → 12-20](2026-12/12-14_12-20.md) | · | · | 🛒 | · | · | 🛒 | · | Main board now from Adafruit; one package lost |
+| [12-07 → 12-13](2026-12/12-07_12-13.md) | · | 🛒 | 🛒 | 🎨 | 🛒 | 🛒 | · | Motors and jumper wires arrived; repo made bilingual |
 | [11-30 → 12-06](2026-11/11-30_12-06.md) | · | 🛒 | · | 🛒 | 🛒 | · | 🎨 | All first-batch parts ordered; repo redesigned |
 | [11-23 → 11-29](2026-11/11-23_11-29.md) | · | · | 🎨 | 📚 | 📚 | · | · | Repo created, settled on the car, started C Basics |
 
