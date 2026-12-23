@@ -34,7 +34,7 @@
 
 | 📍 The car | 🛒 Parts | 📚 Learning by doing |
 | :-: | :-: | :-: |
-| Getting ready; [Level 1](plan/1-light.md) starts as soon as the main board and USB cable arrive | First batch ordered, [Mouser expects to ship 12-11](bom/orders.md) | [C Basics](study/01-c-basics/README.md), course 1 of 5 |
+| Getting ready; [Level 1](plan/1-light.md) starts as soon as the main board and USB cable arrive | Motors, driver and jumper wires are here; [main board and screen on the way](bom/orders.md), mic and amp being re-sent | [C Basics](study/01-c-basics/README.md), course 1 of 5 |
 
 <sub>Updated every Sunday · How the eight levels are split: [🗺️ Roadmap](plan/README.md) · What I did each day: [📅 streak wall](journal/README.md#wall)</sub>
 
