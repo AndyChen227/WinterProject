@@ -29,7 +29,7 @@ Conclusion: the address was right; the package was lost at the delivery step, an
 
 - On 12-21 Adafruit agreed to a **free replacement**: place a new order yourself, pay with PURCHASE ORDER → REPLACEMENT ORDER, and enter the RMA number.
 - Replacement order ***: mic, amp, breadboard, pin headers.
-- Speaker #3351 and practice board #723 are out of stock; signed up for restock emails, to be reordered once back.
+- Speaker #3351 and practice board #723 are out of stock; on 12-23 Adafruit gave $11.16 store credit for them instead, to buy again later.
 
 **How to avoid it next time**
 
