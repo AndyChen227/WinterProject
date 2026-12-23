@@ -41,7 +41,7 @@
 
 | Pin | Why |
 | --- | --- |
-| GPIO35, 36, 37 | Used by the flash and PSRAM on this board |
+| GPIO33–37 | Used by the flash and PSRAM on this board |
 | GPIO47, 48 | Only 1.8 V on this board (WROOM-2), see the [datasheet](https://documentation.espressif.com/esp32-s3-wroom-2_datasheet_cn.pdf) |
 | GPIO0, 3, 45, 46 | Strapping pins — their level at power-on affects boot |
 | GPIO19, 20 | Used by the board's built-in USB port |

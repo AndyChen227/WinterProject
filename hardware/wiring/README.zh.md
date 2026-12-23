@@ -41,7 +41,7 @@
 
 | 引脚 | 为什么 |
 | --- | --- |
-| GPIO35、36、37 | 这块板的 Flash 和 PSRAM 占着 |
+| GPIO33–37 | 这块板的 Flash 和 PSRAM 占着 |
 | GPIO47、48 | 这块板（WROOM-2）上只有 1.8 V，见[数据手册](https://documentation.espressif.com/esp32-s3-wroom-2_datasheet_cn.pdf) |
 | GPIO0、3、45、46 | 启动配置脚，上电那一刻的电平会影响启动 |
 | GPIO19、20 | 板子自带的 USB 口占着 |
