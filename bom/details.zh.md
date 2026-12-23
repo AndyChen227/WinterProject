@@ -6,7 +6,7 @@
 
 > 清单那一页只说「买什么、多少钱、干嘛用」。型号的细枝末节、踩过的缺货坑、到货后要做的事，都收在这里。
 
-[下单前注意](#notice) · [为什么屏幕换成 2.0 寸](#screen) · [型号小字](#fine) · [到货后哪些要焊](#solder)
+[下单前注意](#notice) · [为什么屏幕换成 2.0 寸](#screen) · [为什么电池换成 6 节 AA](#battery) · [型号小字](#fine) · [到货后哪些要焊](#solder)
 
 <a id="notice"></a>
 
@@ -15,10 +15,10 @@
 | | 注意什么 | 怎么办 |
 | :-: | --- | --- |
 | 🎤 | 麦克风 ICS-43434 **已被 Adafruit 标为停产**，目前还有库存 | 买不到就换 Adafruit SPH0645（#3421），接线和用法基本一样 |
-| 🧠 | 主控认准 `ESP32-S3-DevKitC-1-N16R8` | 别买第三方杂牌板。2026-12-17 因 Mouser 缺货改买 WROOM-2 版 Adafruit #5364：它的 GPIO47、48 是 1.8 V（[乐鑫 WROOM-2 数据手册](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)），接线表里屏幕 MOSI 用的 GPIO47 要换，到货前改好接线表 |
+| 🧠 | 主控认准 `ESP32-S3-DevKitC-1-N16R8` | 别买第三方杂牌板。2026-12-17 因 Mouser 缺货改买 WROOM-2 版 Adafruit #5364：它的 GPIO47、48 是 1.8 V（[乐鑫 WROOM-2 数据手册](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)），所以屏幕 MOSI 改接 GPIO39，见[接线表](../hardware/wiring/README.zh.md)；烧小智时也要改两处，见[验货](../plan/1.5-checkout.zh.md#flash) |
 | 🔌 | 这块主控是 **Micro-USB** 口 | 要一根能传数据的 Micro-USB 线 |
-| 🔋 | 电池这款默认是 Deans（T 型）接头 | 买对应的公头，或者换成 XT30 版本，和「电容、开关、接头」那一项保持一致 |
-| 🧯 | 锂电池安全 | 只用平衡充电器充，充的时候放防爆袋里、有人看着；鼓包的电池不要再用 |
+| 🔋 | 电池要买**镍氢充电 AA**，不要用碱性 AA 或 1.5 V 锂 AA | 碱性内阻大，电机启动时电压掉得多，见[为什么换成 6 节 AA](#battery) |
+| 🧯 | 镍氢电池安全 | 用配套的镍氢充电器，6 节一起换、一起充，正负极别装反、别短路 |
 
 <details>
 <summary>🧠 <b>主控为什么是 N16R8，还有哪些备选</b></summary>
@@ -47,6 +47,26 @@
 
 <sub>对比过的同类小屏（都是 Adafruit、小智都有现成选项）：1.54" 240×240 #3787、1.69" 280×240 圆角 #5206、1.28" 圆屏 GC9A01 #6178。</sub>
 
+<a id="battery"></a>
+
+## 🔋 为什么电池换成 6 节 AA
+
+<sub>2026-12-21 改的。原定 Gens ace 2S 7.4 V 锂电池，加 ISDT 608AC 充电器和防爆袋。下面除了标来源的，都是估算，没实测。</sub>
+
+| | 6 节镍氢 AA | 原定的 2S 锂电池 |
+| --- | --- | --- |
+| 电压 | 7.2 V | 7.4 V |
+| 重量 | 约 215 g：[电池](https://manualmachine.com/panasonic/eneloopaa/24864319-datasheet) 162 g + [电池盒](https://pololu.com/product/1771/specs) 53 g | [64 g](https://amainhobbies.com/gens-ace-2s-lipo-battery-45c-7.4v-1000mah-gea2s100045d/p1336215) |
+| 能量 | 约 14.4 Wh | 约 7.4 Wh |
+| 价钱 | 约 $39 | 约 $88 |
+| 充电 | 镍氢 AA 充电器 | 专用平衡充电器，要有人看着 |
+
+**电机带得动吗**：按整车 700 g 算（实际估约 500 g），平地每个电机约 0.03 kg·cm，爬 10° 坡约 0.13 kg·cm。电机[效率最高点](https://www.pololu.com/product/5160/specs)是 0.15 kg·cm，堵转 0.86 kg·cm。余量够。
+
+**为什么不用碱性 AA**：新电池每节内阻[150–300 mΩ](https://data.energizer.com/pdfs/E91_Max_NA.pdf)，镍氢约 [25 mΩ](https://manualmachine.com/panasonic/eneloopaa/24864319-datasheet)。电机启动时碱性掉压多，主控容易重启。
+
+**以后想减重**：可以换回 2S 锂电池，电压接近，降压和电机驱动不用换，要另买平衡充电器和防爆袋。
+
 <a id="fine"></a>
 
 ## 🔎 型号小字
@@ -58,7 +78,8 @@
 | 电机 | Pololu #5160：50:1 Micro Metal Gearmotor HP 6V，12 CPR 编码器（后接口） |
 | 编码器线 | Pololu #4763，一头是插头，另一头是散线 |
 | 电机支架 | Pololu #989，黑色一对，带 4 套 #2-56 螺丝螺母；32 mm 轮子不是内凹轮毂，用普通款即可 |
-| 电池 | Gens ace 2S 7.4 V 1000 mAh 45C 锂聚合物电池 |
+| 电池 | Panasonic eneloop AA，镍氢，1.2 V 2000 mAh，每节约 27 g；6 节串联 7.2 V |
+| 电池盒 | Pololu #1771，72 × 96 × 19 mm，53 g，带开关，引线 24 AWG、15 cm，线头已剥皮 |
 | 跳线 | Adafruit #758；官网缺货，同款走 DigiKey 1528-1154-ND |
 | 剥线钳 | 原定的 Klein 11057 在 DigiKey 已涨到 $31.45，所以换成 Jonard |
 
@@ -78,8 +99,8 @@
 | 电机驱动 | 🔥 要 | 焊附带的 1×16 排针 |
 | 电机 + 编码器 | 🔥 要 | 编码器线一头是插头，另一头是 28 AWG 散线，要焊到排针上才能插面包板。电机电源也走这根线：红 M1、黑 M2，所以第 3 关让电机空转就要用到它 |
 | 5 V 降压 | 🔥 要 | 焊附带的 5 针排针，或者直接焊输入 / 输出线 |
-| 电池 | 🔥 要 | 电池是 Deans（T 型）插头，要把对应的公头焊到电源线上 |
-| 电容、开关、接头 | 🔥 要 | 装车时焊到电源线上 |
+| 电池盒 | 🔥 要 | 两根引线焊到电源线上；电池本身不焊 |
+| 电容 | 🔥 要 | 装车时焊到电源线上 |
 | 陀螺仪（可选） | ✅ 不用 | 用 STEMMA QT 线免焊连接（线要另买，约 $1） |
 
 <img src="../assets/deco/divider.svg" alt="" width="100%">

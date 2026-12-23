@@ -6,7 +6,7 @@
 
 > The main parts page only covers "what to buy, what it costs, what it's for." The fine print on models, the out-of-stock traps I hit, and what to do when things arrive all live here.
 
-[Before you order](#notice) · [Why the screen changed to 2.0"](#screen) · [Model fine print](#fine) · [What needs soldering on arrival](#solder)
+[Before you order](#notice) · [Why the screen changed to 2.0"](#screen) · [Why the battery became 6×AA](#battery) · [Model fine print](#fine) · [What needs soldering on arrival](#solder)
 
 <a id="notice"></a>
 
@@ -15,10 +15,10 @@
 | | Watch out for | What to do |
 | :-: | --- | --- |
 | 🎤 | The ICS-43434 mic is **marked discontinued by Adafruit**, though still in stock for now | If it's gone, switch to the Adafruit SPH0645 (#3421) — wiring and usage are basically the same |
-| 🧠 | Make sure the main board is exactly `ESP32-S3-DevKitC-1-N16R8` | Don't get off-brand third-party boards. On 2026-12-17, because Mouser is out of stock, switched to the WROOM-2 Adafruit #5364: its GPIO47 and 48 are 1.8 V ([Espressif WROOM-2 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)), so the screen MOSI on GPIO47 in the wiring table must move; fix the wiring table before it arrives |
+| 🧠 | Make sure the main board is exactly `ESP32-S3-DevKitC-1-N16R8` | Don't get off-brand third-party boards. On 2026-12-17, because Mouser is out of stock, switched to the WROOM-2 Adafruit #5364: its GPIO47 and 48 are 1.8 V ([Espressif WROOM-2 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf)), so the screen MOSI now goes to GPIO39 — see the [wiring table](../hardware/wiring/README.md); flashing Xiaozhi also needs two changes, see [Parts Check](../plan/1.5-checkout.md#flash) |
 | 🔌 | This main board has a **Micro-USB** port | You need a Micro-USB cable that supports data |
-| 🔋 | This battery comes with a Deans (T-style) connector by default | Buy the matching male plug, or switch to the XT30 version — keep it consistent with the "capacitors, switch, connectors" item |
-| 🧯 | LiPo safety | Charge only with a balance charger, inside the safe bag, and never unattended; stop using any battery that swells |
+| 🔋 | Buy **rechargeable NiMH AA** cells, not alkaline AA or 1.5 V lithium AA | Alkaline cells have high internal resistance, so the voltage sags a lot when the motors start; see [why 6×AA](#battery) |
+| 🧯 | NiMH safety | Use the matching NiMH charger, swap and charge all 6 together, and never reverse or short them |
 
 <details>
 <summary>🧠 <b>Why the N16R8 main board, and what the backups are</b></summary>
@@ -47,6 +47,26 @@
 
 <sub>Similar small screens I compared (all Adafruit, all with ready-made Xiaozhi options): 1.54" 240×240 #3787, 1.69" 280×240 rounded #5206, 1.28" round GC9A01 #6178.</sub>
 
+<a id="battery"></a>
+
+## 🔋 Why the battery became 6×AA
+
+<sub>Changed on 2026-12-21. Originally a Gens ace 2S 7.4 V LiPo, plus an ISDT 608AC charger and a safe bag. Everything below without a source is an estimate, not measured.</sub>
+
+| | 6×AA NiMH | Original 2S LiPo |
+| --- | --- | --- |
+| Voltage | 7.2 V | 7.4 V |
+| Weight | About 215 g: [cells](https://manualmachine.com/panasonic/eneloopaa/24864319-datasheet) 162 g + [box](https://pololu.com/product/1771/specs) 53 g | [64 g](https://amainhobbies.com/gens-ace-2s-lipo-battery-45c-7.4v-1000mah-gea2s100045d/p1336215) |
+| Energy | About 14.4 Wh | About 7.4 Wh |
+| Cost | ~$39 | ~$88 |
+| Charging | NiMH AA charger | Dedicated balance charger, never unattended |
+
+**Can the motors move it?** Assuming a 700 g car (my estimate is about 500 g), each motor needs about 0.03 kg·cm on flat ground and about 0.13 kg·cm up a 10° slope. The motor's [peak-efficiency point](https://www.pololu.com/product/5160/specs) is 0.15 kg·cm and stall is 0.86 kg·cm. That is enough margin.
+
+**Why not alkaline AA?** A fresh cell's internal resistance is [150–300 mΩ](https://data.energizer.com/pdfs/E91_Max_NA.pdf), against about [25 mΩ](https://manualmachine.com/panasonic/eneloopaa/24864319-datasheet) for NiMH. Alkaline voltage sags more when the motors start, so the main board could reboot.
+
+**To save weight later**: a 2S LiPo can go back in. The voltage is close, so the regulator and motor driver stay; it needs a balance charger and safe bag.
+
 <a id="fine"></a>
 
 ## 🔎 Model fine print
@@ -58,7 +78,8 @@
 | Motor | Pololu #5160: 50:1 Micro Metal Gearmotor HP 6V, 12 CPR encoder (back connector) |
 | Encoder cable | Pololu #4763, connector on one end, loose wires on the other |
 | Motor bracket | Pololu #989, black pair, with 4 sets of #2-56 screws and nuts; the 32 mm wheels don't have recessed hubs, so the standard version works |
-| Battery | Gens ace 2S 7.4 V 1000 mAh 45C LiPo battery |
+| Battery | Panasonic eneloop AA, NiMH, 1.2 V 2000 mAh, about 27 g each; 6 in series make 7.2 V |
+| Battery box | Pololu #1771, 72 × 96 × 19 mm, 53 g, with switch; 24 AWG leads, 15 cm, ends already stripped |
 | Jumper wires | Adafruit #758; out of stock on Adafruit's site, same part via DigiKey 1528-1154-ND |
 | Wire strippers | The originally planned Klein 11057 went up to $31.45 at DigiKey, so I switched to Jonard |
 
@@ -78,8 +99,8 @@
 | Motor driver | 🔥 Yes | Solder the included 1×16 header |
 | Motor + encoder | 🔥 Yes | The encoder cable has a connector on one end and loose 28 AWG wires on the other; solder those to headers to use the breadboard. Motor power also runs through this cable (red M1, black M2), so you need it even just to spin the motors in Level 3 |
 | 5 V regulator | 🔥 Yes | Solder the included 5-pin header, or solder input / output wires directly |
-| Battery | 🔥 Yes | The battery has a Deans (T-style) plug; solder the matching male plug onto the power leads |
-| Capacitors, switch, connectors | 🔥 Yes | Soldered onto the power leads when building the car |
+| Battery box | 🔥 Yes | Solder its two leads to the power wires; never solder the cells themselves |
+| Capacitors | 🔥 Yes | Soldered onto the power leads when building the car |
 | IMU (optional) | ✅ No | Solder-free via a STEMMA QT cable (sold separately, ~$1) |
 
 <img src="../assets/deco/divider.en.svg" alt="" width="100%">

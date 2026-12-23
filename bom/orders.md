@@ -18,9 +18,9 @@
 | 🟨 | **Mouser** | Main board (backorder), screen | 12-04 | $46.08 | Includes $8.49 shipping, $4.40 tax. The screen is in stock, but the whole order ships together once the main board arrives — expected to ship 12-11, UPS Ground. On 12-11 the main board's date changed from 12-11 to "Will Advise" (no date). Emailed Mouser on 12-09 and 12-12, no reply to either. On 12-16 the main board's date became 2027-03-01 (Production in Process); the screen is still in stock but held for the whole order. The screen and main board were both re-bought at Adafruit, so **the whole order will be cancelled by phone** (the order page has no cancel button). On 12-17 Mouser emailed asking whether to ship available stock — don't click it, or the screen would be a duplicate |
 | 🟨 | **Adafruit** | Main board ESP32-S3-DevKitC-1 WROOM-2 [#5364](https://www.adafruit.com/product/5364), screen [#4311](https://www.adafruit.com/product/4311) | 12-16 | $52.80 | Includes $7.86 shipping, $5.04 tax, USPS Ground Advantage, shipped 12-22. Replaces the Mouser order. Adafruit warns USPS is delayed before the holidays and may not arrive by 12-25. The main board is also Micro-USB; on WROOM-2, GPIO47 and 48 are 1.8 V, so the screen's MOSI needs a different pin — see [details](details.md#notice) |
 | ⬜ | **Amazon** | Micro-USB data cable | | | Needed for [Level 1](../plan/1-light.md). Buy after the main board arrives; must say it supports data |
-| ⬜ | **Pololu** | Batch 2: wheels, ball caster, regulator module | | | Near the end of Level 5 |
-| ⬜ | **DigiKey** | Wire strippers; with batch 2, add capacitors, switch, connectors, flux pen | | | Buy the strippers in Level 3 when wiring the encoder cables |
-| ⬜ | **RC hobby shop**<br><sub>GetFPV / GensTattu</sub> | Batch 2: battery, charger, LiPo safe bag | | | Near the end of Level 5 |
+| ⬜ | **Pololu** | Batch 2: wheels, ball caster, regulator module, battery box | | | Near the end of Level 5 |
+| ⬜ | **DigiKey** | Wire strippers; with batch 2, add capacitors, wire, flux pen | | | Buy the strippers in Level 3 when wiring the encoder cables |
+| ⬜ | **B&H** | Batch 2: eneloop AA NiMH 4-pack with charger, plus 4 more cells | | | Near the end of Level 5 |
 | ⬜ | **SparkFun / TEquipment** | Soldering station, solder | | | Not yet — waiting to find out whether I can solder at school |
 
 <sub>⬜ Not ordered · 🟨 Ordered · ✅ Arrived · ❓ Shown delivered but not received. Already have a multimeter, no need to order one.</sub>

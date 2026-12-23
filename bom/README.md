@@ -14,14 +14,14 @@
 
 | What | About |
 | --- | --: |
-| 📦 [Batch 1](#batch1): for the desk | $126 |
-| 🚗 [Batch 2](#batch2): for building the car | $155 |
+| 📦 [Batch 1](#batch1): for the desk | $133 |
+| 🚗 [Batch 2](#batch2): for building the car | $99 |
 | 🧰 [Basic tools](tools.md)<br><sub>Already have a multimeter, not counted</sub> | $39 |
-| **Total**<br><sub>Soldering done for free at the school's MILL</sub> | **$320**<br><sub>Budgeting $365 with tax and shipping</sub> |
-| 🔥 If I buy my own [soldering tools](tools.md#solder-tools) | +$215<br><sub>$535 total, budgeting $600</sub> |
+| **Total**<br><sub>Soldering done for free at the school's MILL</sub> | **$271**<br><sub>Budgeting $310 with tax and shipping</sub> |
+| 🔥 If I buy my own [soldering tools](tools.md#solder-tools) | +$215<br><sub>$486 total, budgeting $545</sub> |
 | ✨ [Optional sensors](#optional) | +$33 |
 
-<sub>Unit prices were checked on official sites or authorized stores before ordering (USD, before tax and shipping, checked 2026-11-26 to 12-04). Prices marked "~" are unverified estimates.</sub>
+<sub>Unit prices were checked on official sites or authorized stores before ordering (USD, before tax and shipping, checked 2026-11-26 to 12-04; the battery items on 12-21). Prices marked "~" are unverified estimates.</sub>
 
 <a id="batch1"></a>
 
@@ -31,7 +31,7 @@
 
 | Part | What it's for | Model | Unit price | Qty |
 | --- | --- | --- | --: | :-: |
-| Main board | The car's "brain" | [Espressif ESP32-S3-DevKitC-1-N16R8](https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1-N16R8?qs=LnCj936TGbUBJEUUxFQ%252B%252BQ%3D%3D) | $13.24 | 1 |
+| Main board | The car's "brain" | [Espressif ESP32-S3-DevKitC-1 (WROOM-2), Adafruit #5364](https://www.adafruit.com/product/5364) | $19.95 | 1 |
 | Microphone | Hears you talk | [Adafruit ICS-43434 #6049](https://www.adafruit.com/product/6049) | $8.95 | 1 |
 | Amplifier | Drives the speaker | [Adafruit MAX98357A #3006](https://www.adafruit.com/products/3006) | $5.95 | 1 |
 | Speaker | Talks | [Adafruit enclosed speaker 3 W 4 Ω #3351](https://www.adafruit.com/products/3351) | $3.95 | 1 |
@@ -40,25 +40,25 @@
 | Motor | Turns the wheels; encoder measures speed | [Pololu 50:1 micro metal gearmotor with encoder #5160](https://www.pololu.com/product/5160) | $29.95 | 2 |
 | Encoder cable | Connects motor and encoder | [Pololu 6-pin JST SH cable 30 cm #4763](https://www.pololu.com/category/277/6-pin-jst-sh-style-cables-for-micro-metal-gearmotor-encoders) | $3.00 | 2 |
 | Motor bracket | Holds both motors on the chassis | [Pololu motor bracket #989](https://www.pololu.com/product/989) | $2.95 | 1 pair |
-| | | | **~$126** | |
+| | | | **~$133** | |
 
 <a id="batch2"></a>
 
 ## 🚗 Batch 2: building the car
 
-<sub>Only needed for Level 7 when the car gets built. **Order near the end of Level 5.**</sub>
+<sub>Only needed for Level 7 when the car gets built. **Order near the end of Level 5.** On 2026-12-21 the battery changed from LiPo to 6×AA — [why](details.md#battery).</sub>
 
 | Part | What it's for | Model | Unit price | Qty |
 | --- | --- | --- | --: | :-: |
 | Wheels | Drive wheels | [Pololu 32×7 mm wheels #1087](https://www.pololu.com/product/1087) | $4.45 | 1 pair |
 | Ball caster | Third point of support | [Pololu 3/8" metal ball caster #951](https://www.pololu.com/product/951) | $2.95 | 1 |
-| Battery | Powers the whole car | [Gens ace 2S 7.4 V 1000 mAh](https://genstattu.com/gens-ace-2s-1000mah-45c-lipo-battery-pack-with-deans-plug/) | $13.19 | 1 |
-| Charger | Charges the LiPo safely | [ISDT 608AC balance charger](https://www.getfpv.com/isdt-608ac-smart-battery-charger-ac-50w-dc-200w-8a-w-detachable-power-supply.html) | $64.99 | 1 |
-| LiPo safe bag | For charging and storing the battery | LiPo fireproof bag | ~$10 | 1 |
+| Batteries + charger | Power the whole car, rechargeable | [eneloop AA NiMH 4-pack with charger K-KJ17MCA4BA](https://www.bhphotovideo.com/c/product/1047698-REG/panasonic_k_kj17mca4ba_eneloop_4_place_charger_4.html) | $17.99 | 1 |
+| Batteries (4 more) | The car uses 6, leaving 2 spares | [eneloop AA NiMH 4-pack BK-3MCCA4BA](https://www.bhphotovideo.com/c/product/1047689-REG/panasonic_bk_3mcca4ba_eneloop_aa_4_pack_2100.html) | ~$15 | 1 |
+| Battery box | Holds 6×AA, with a built-in main switch | [Pololu 6-AA holder with switch #1771](https://www.pololu.com/product/1771) | $5.69 | 1 |
 | 5 V regulator | Battery voltage → 5 V for the main board and amp | [Pololu D24V50F5 #2851](https://www.pololu.com/product/2851) | $32.95 | 1 |
-| Capacitors, switch, connectors | Smoothing, main power switch, battery hookup | 470 µF and 100 µF electrolytic caps, rocker switch, XT30 / Deans connectors | ~$15 | Several |
+| Capacitors, wire | Smoothing, battery hookup | 470 µF and 100 µF electrolytic caps (rated 16 V or more), red and black wire | ~$10 | Several |
 | Chassis | Holds everything together | Acrylic plate or 3D print + brass standoffs and screws | ~$10 | 1 |
-| | | | **~$155** | |
+| | | | **~$99** | |
 
 <a id="optional"></a>
 

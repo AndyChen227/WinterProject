@@ -28,20 +28,21 @@
 | 🖥️ **屏幕**<br><sub>2.0 寸 ST7789</sub> | `Vin` | `3V3` | 3–5 V 都能用 |
 | | `GND` | `GND` | |
 | | `SCK` | `GPIO21` | |
-| | `MOSI` | `GPIO47` | |
+| | `MOSI` | `GPIO39` | 小智默认是 GPIO47，这块板上它只有 1.8 V，[要改](../../plan/1.5-checkout.zh.md#flash) |
 | | `CS` | `GPIO41` | |
 | | `RST` | `GPIO45` | 启动配置脚，见[验货的坑](../../plan/1.5-checkout.zh.md#pitfalls) |
 | | `D/C` | `GPIO40` | |
 | | `BL` | `GPIO42` | 背光 |
 | | `MISO` `SDCS` `3Vo` | 不接 | 读 SD 卡才用 |
 
-<sub>GPIO 号来自小智固件 <code>bread-compact-wifi-lcd</code> 的默认配置，来源和版本写在<a href="../../plan/1.5-checkout.zh.md">验货</a>那一页最下面。</sub>
+<sub>GPIO 号来自小智固件 <code>bread-compact-wifi-lcd</code> 的默认配置，只有屏幕 MOSI 改过；来源和版本写在<a href="../../plan/1.5-checkout.zh.md">验货</a>那一页最下面。</sub>
 
 ## 🚧 挑引脚时绕开这些
 
 | 引脚 | 为什么 |
 | --- | --- |
-| GPIO35、36、37 | 这块板（N16R8）的 PSRAM 占着 |
+| GPIO35、36、37 | 这块板的 Flash 和 PSRAM 占着 |
+| GPIO47、48 | 这块板（WROOM-2）上只有 1.8 V，见[数据手册](https://documentation.espressif.com/esp32-s3-wroom-2_datasheet_cn.pdf) |
 | GPIO0、3、45、46 | 启动配置脚，上电那一刻的电平会影响启动 |
 | GPIO19、20 | 板子自带的 USB 口占着 |
 
@@ -53,7 +54,7 @@
 | --- | --- | :-: | --- |
 | 🎤 麦克风 | BCLK / DOUT / LRCL | 5 / 6 / 4 | 沿用验货时的 |
 | 🔊 功放 | DIN / BCLK / LRC | 7 / 15 / 16 | 沿用验货时的 |
-| 🖥️ 屏幕 | SCK / MOSI / CS / RST / D/C / BL | 21 / 47 / 41 / 45 / 40 / 42 | 沿用验货时的 |
+| 🖥️ 屏幕 | SCK / MOSI / CS / RST / D/C / BL | 21 / 39 / 41 / 45 / 40 / 42 | 沿用验货时的 |
 | 🛞 电机驱动 | PWMA / AIN1 / AIN2 | 待定 | 左电机，第 3 关定 |
 | | PWMB / BIN1 / BIN2 | 待定 | 右电机 |
 | | STBY | 待定 | |
