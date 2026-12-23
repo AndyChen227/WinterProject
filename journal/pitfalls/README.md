@@ -24,7 +24,8 @@
 
 | Date | Problem | Module | Note |
 | :-: | --- | --- | :-: |
-| | <sub>Nothing yet; add a row here after the first problem</sub> | | |
+| 12-21 | Shown as delivered, never received | Buying parts | [📄](2026-12-21-package-not-received.md) |
+| 12-21 | Backordered main board kept slipping | Buying parts | [📄](2026-12-21-mouser-backorder.md) |
 
 <img src="../../assets/deco/divider.en.svg" alt="" width="100%">
 

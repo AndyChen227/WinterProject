@@ -24,7 +24,7 @@
 | 📡&nbsp;5 | **Network & communication** | A stable two-way channel between the car and the computer that carries both audio and commands | ESP32-S3's built-in Wi-Fi | Wi-Fi event handling, WebSocket, protocol design, JSON parsing |
 | 🧠&nbsp;6 | **AI brain (server side)** | A Python service on the computer that understands what you say and comes back with a reply and moves | Your computer | Async Python services, LLM APIs, function calling |
 | 🧩&nbsp;7 | **System integration & pet behavior** | Tie all modules into one whole, so it feels like a pet, not a remote-control car | Everything; optional gyroscope, distance sensor, touch | FreeRTOS tasks, queues, priorities, state machines<br><sub>The part interviewers dig into most</sub> |
-| 🔋&nbsp;8 | **Power & chassis** | Off USB, running freely on the desk on battery, without rebooting while it moves | 2S lithium battery, charger, 5 V buck converter, capacitors, switch, chassis | Power design, ADC, PCB layout<br><sub>My RF board design experience comes in handy</sub> |
+| 🔋&nbsp;8 | **Power & chassis** | Off USB, running freely on the desk on battery, without rebooting while it moves | 6×AA NiMH, charger, 5 V buck converter, capacitors, switch, chassis | Power design, ADC, PCB layout<br><sub>My RF board design experience comes in handy</sub> |
 | 🎬&nbsp;9 | **Docs & demo** | Whatever stage it's at, it can be shown and explained; an interviewer gets what was built within 2 minutes | | Explaining technical work clearly |
 
 > [!TIP]

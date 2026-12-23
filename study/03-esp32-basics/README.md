@@ -8,7 +8,7 @@
 
 | 🗓️ When | 🔧 Hardware | 🧰 Tools | 🎯 Done when |
 | --- | --- | --- | --- |
-| Winter break weeks 1–3 | ESP32-S3-DevKitC-1-N16R8<br><sub>Purchase info in the [parts list](../../bom/README.md)</sub> | ESP-IDF<br><sub>Official framework, installed via the VS Code extension</sub> | The screen shows faces<br>The motors go forward, backward, and in circles<br>Buttons switch between them |
+| Winter break weeks 1–3 | ESP32-S3-DevKitC-1 (WROOM-2)<br><sub>Purchase info in the [parts list](../../bom/README.md)</sub> | ESP-IDF<br><sub>Official framework, installed via the VS Code extension</sub> | The screen shows faces<br>The motors go forward, backward, and in circles<br>Buttons switch between them |
 
 > [!TIP]
 > **Why not STM32**: The pet car needs Wi-Fi to hold conversations with a large language model (LLM). The ESP32-S3 has Wi-Fi built in and enough memory for audio and the screen. Concepts like interrupts, timers, and I2C/SPI carry over between both chips, so you can still talk about them when an interview asks about STM32.

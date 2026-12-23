@@ -64,7 +64,7 @@
 | | |
 | --- | --- |
 | One full screen | 320×240 × 2 bytes (RGB565) ≈ 150 KB |
-| Where it goes | It fits in the chip's internal 512 KB RAM but would be tight, so the frame buffer goes in PSRAM (the N16R8 has 8 MB, plenty) |
+| Where it goes | It fits in the chip's internal 512 KB RAM but would be tight, so the frame buffer goes in PSRAM (the main board has at least 8 MB, plenty) |
 | How fast | At 40 MHz SPI, a full-screen refresh tops out around 30 fps; refreshing only the small eye and mouth areas easily gets several tens of fps |
 | Where images live | Character images are compressed and stored in Flash; if there are too many, use the microSD slot on the screen board |
 | How many wires | 6 for the screen (SCK, MOSI, CS, DC, RST, backlight). The screen has no touch; "head pats" use the optional capacitive touch module |

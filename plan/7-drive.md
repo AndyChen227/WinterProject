@@ -25,7 +25,8 @@
 
 **② Switch to battery power**
 
-- [ ] Power plan: 2S lithium battery feeds the motors directly, a Pololu 5 V buck converter powers the ESP32 and amp, plus a main switch and decoupling capacitors
+- [ ] Power plan: 6×AA NiMH (7.2 V) feeds the motors directly, a Pololu 5 V buck converter powers the ESP32 and amp, the battery box's built-in switch is the main switch, plus decoupling capacitors
+- [ ] Ramp the motors up slowly (soft start) and cap the top speed so it doesn't drive off the desk
 - [ ] Measure peak current and voltage drop at motor startup, and confirm it won't trigger a brownout
 - [ ] Battery voltage sensing (ADC voltage divider), with an expression change as a low-battery warning
 
@@ -46,7 +47,7 @@
 | 📸 | Record a video of it driving on the desk and log it in that day's [journal](../journal/README.md) |
 
 > [!WARNING]
-> **Lithium batteries**: charge only with a balance charger, inside a fireproof bag, with someone watching; stop using any battery that swells.
+> **Batteries**: use rechargeable NiMH AA, not alkaline ([why](../bom/details.md#battery)). Charge and swap all 6 together, and never reverse or short them.
 
 ## 🪜 Step-by-step
 

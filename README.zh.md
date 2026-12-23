@@ -34,7 +34,7 @@
 
 | 📍 小车 | 🛒 元件 | 📚 边学边做 |
 | :-: | :-: | :-: |
-| 准备中，主控板和数据线一到就开[第 1 关](plan/1-light.zh.md) | 第一批已下单，[Mouser 预计 12-11 发货](bom/orders.zh.md) | [C 入门](study/01-c-basics/README.zh.md)，5 门里的第 1 门 |
+| 准备中，主控板和数据线一到就开[第 1 关](plan/1-light.zh.md) | 电机、驱动、跳线已到；[主控、屏幕在路上](bom/orders.zh.md)，麦克风、功放补发中 | [C 入门](study/01-c-basics/README.zh.md)，5 门里的第 1 门 |
 
 <sub>每周日更新一次 · 八关怎么分的看 [🗺️ 计划](plan/README.zh.md) · 每天做了什么看 [📅 打卡墙](journal/README.zh.md#wall)</sub>
 

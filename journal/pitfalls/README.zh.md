@@ -24,7 +24,8 @@
 
 | 日期 | 问题 | 模块 | 记录 |
 | :-: | --- | --- | :-: |
-| | <sub>还没有记录，遇到第一个问题后在这里加一行</sub> | | |
+| 12-21 | 显示送达，但没收到 | 采购 | [📄](2026-12-21-package-not-received.zh.md) |
+| 12-21 | 预订的主控一拖再拖 | 采购 | [📄](2026-12-21-mouser-backorder.zh.md) |
 
 <img src="../../assets/deco/divider.svg" alt="" width="100%">
 

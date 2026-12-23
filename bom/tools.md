@@ -12,7 +12,7 @@
 
 | Tool | What it's for | Model | Unit price | Qty | Status |
 | --- | --- | --- | --: | :-: | --- |
-| Breadboard | Plug modules together and test without soldering | [Adafruit full-size 830-hole #239](https://www.adafruit.com/product/239) | $5.95 | 1 | ✅ Arrived 12-14 |
+| Breadboard | Plug modules together and test without soldering | [Adafruit full-size 830-hole #239](https://www.adafruit.com/product/239) | $5.95 | 1 | 🟨 Lost; replacement ordered 12-21 |
 | Jumper wires | Connections on the breadboard | [Adafruit #758 male-to-male, 40 × 150 mm](https://www.digikey.com/en/products/detail/adafruit-industries-llc/758/5353614) | $3.95 | 2 packs | ✅ Arrived 12-09 |
 | USB data cable | Flashing firmware, reading serial logs | USB-A to Micro-B, must support data<br><sub>Reference: [Adafruit #592](https://www.adafruit.com/product/592) $2.95</sub> | ~$3 | 1 | ⬜ Buy on Amazon after the main board arrives |
 | Multimeter | Measures voltage, continuity, motor current — the go-to tool for debugging hardware | Already have one<br><sub>Originally recommended: [Fluke 106](https://www.homedepot.com/p/341461783) $78.47</sub> | Have it | 1 | ✅ No need to buy |
@@ -33,8 +33,8 @@
 | Desoldering braid | Wicks away solder when you make a mistake | [Adafruit 1.5 mm × 1.5 m #149](https://www.adafruit.com/product/149) | $3.50 | ⬜ |
 | Flux pen | Helps solder flow, gives shinier joints | Kester 951 | ~$10 | ⬜ |
 | Safety glasses | Keeps things out of your eyes when trimming leads or soldering | Any ANSI Z87.1-rated pair | ~$8 | ⬜ |
-| Practice board | Practice on this before the first real soldering | [Adafruit Perma-Proto #723](https://www.adafruit.com/product/723) | $5.95 | ✅ Arrived 12-14 |
-| Pin headers | For practicing header soldering, and as spares | [Adafruit colorful 36-pin ×10 #4154](https://www.adafruit.com/product/4154) | $4.95 | ✅ Arrived 12-14 |
+| Practice board | Practice on this before the first real soldering | [Adafruit Perma-Proto #723](https://www.adafruit.com/product/723) | $5.95 | ⬜ Lost and out of stock; re-buy with store credit |
+| Pin headers | For practicing header soldering, and as spares | [Adafruit colorful 36-pin ×10 #4154](https://www.adafruit.com/product/4154) | $4.95 | 🟨 Lost; replacement ordered 12-21 |
 
 > [!NOTE]
 > **Why not buy yet**: First I'll ask whether I can solder at school (the MILL makerspace, ECE teaching labs). The MILL (run by CoMotion) has soldering stations that students can use for free after safety training ([UW ECE](https://ece.uw.edu/entrepreneurship/makerspace-accelerating-innovation), [UW College of Engineering article](https://engr.washington.edu/news/article/2019-01-03/meet-the-mill)). If that works, once batch 1 arrives I'll solder all the pin headers there in one go, and I won't need my own iron for the desktop stage.

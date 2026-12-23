@@ -23,7 +23,7 @@
 | | Why |
 | --- | --- |
 | **Two separate branches** | Motors draw a big surge the moment they start. Keeping them separate stops that from dragging the voltage down and resetting the main board |
-| **The motors are 6 V** | The battery is 7.4 V, so the PWM duty cycle is limited in software to protect the motors |
+| **The motors are 6 V** | The battery is 7.2 V (6×AA NiMH), so the PWM duty cycle is limited in software to protect the motors |
 | **While still on the desk** | The main board runs on USB power. The battery doesn't come until Level 7; where the motors get power before then is decided in [Level 3](../plan/3-wheels.md#motor-power) |
 
 <img src="../assets/deco/divider.en.svg" alt="" width="100%">
