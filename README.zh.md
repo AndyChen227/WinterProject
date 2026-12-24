@@ -23,6 +23,20 @@
 
 <sub>还想看硬件怎么连、程序怎么分工 → [📖 图解](docs/README.zh.md)。整体思路参考开源项目「小智 AI」，代码全部自己写。</sub>
 
+<a id="face"></a>
+
+## 🎭 屏幕上住着谁
+
+<div align="center">
+
+| <img src="assets/characters/misaka/anim/01-idle.gif" alt="待机" width="110"> | <img src="assets/characters/misaka/anim/02-listen.gif" alt="听" width="110"> | <img src="assets/characters/misaka/anim/03-think.gif" alt="想" width="110"> | <img src="assets/characters/misaka/anim/04-talk.gif" alt="说" width="110"> | <img src="assets/characters/misaka/anim/05-happy.gif" alt="开心" width="110"> | <img src="assets/characters/misaka/anim/24-railgun.gif" alt="放电" width="110"> |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| 待机 | 听 | 想 | 说 | 开心 | 放电 |
+
+<sub>她听你说话、想一想、再开口，心情都写在脸上。一共 24 个表情，都在 [🎭 屏幕上的角色](assets/characters/README.zh.md)；把她放进小车是[第 2 关](plan/2-face.zh.md)的事。</sub>
+
+</div>
+
 <a id="now"></a>
 
 ## 🚦 现在到哪了

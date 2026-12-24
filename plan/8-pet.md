@@ -22,7 +22,7 @@
 
 **😊 More alive**
 
-- [ ] Character art and more animations, stored in Flash (find artwork online when the time comes, put it in `assets/characters/`, and note the source and license)
+- [ ] Character art and more animations, stored in Flash (the character and the animations of her 24 expressions are already drawn, in [`assets/characters/`](../assets/characters/README.md))
 - [ ] Local pet behavior: when ignored it zones out, blinks, moves a little now and then, and still reacts with no network
 - [ ] Sensor reactions: being picked up (IMU), obstacle ahead (distance), head pat (touch)
 
