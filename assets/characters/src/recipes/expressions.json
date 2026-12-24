@@ -1,0 +1,410 @@
+[
+ {
+  "n": 1,
+  "id": "idle",
+  "zh": "待机",
+  "face": {
+   "eye": 12,
+   "brow": "own",
+   "mouth": 2,
+   "rot": -5,
+   "ms": 0.8
+  },
+  "bg": [
+   "#DDEBFB",
+   "#B4D0F2"
+  ]
+ },
+ {
+  "n": 2,
+  "id": "listen",
+  "zh": "听",
+  "face": {
+   "eye": 1,
+   "dy": 2,
+   "mouth": 2,
+   "ms": 0.6
+  },
+  "bg": [
+   "#DDF2E3",
+   "#B7E0C5"
+  ],
+  "sym": "bars"
+ },
+ {
+  "n": 3,
+  "id": "think",
+  "zh": "想",
+  "face": {
+   "eye": 2,
+   "dy": 6,
+   "mouth": 1,
+   "ms": 0.7
+  },
+  "bg": [
+   "#FBF1D3",
+   "#F3DFA6"
+  ],
+  "sym": "dots"
+ },
+ {
+  "n": 4,
+  "id": "talk",
+  "zh": "说",
+  "face": {
+   "eye": 1,
+   "dy": 2,
+   "mouth": 5,
+   "ms": 0.75
+  },
+  "bg": [
+   "#DDEBFB",
+   "#B4D0F2"
+  ]
+ },
+ {
+  "n": 5,
+  "id": "happy",
+  "zh": "开心",
+  "face": {
+   "eye": 1,
+   "mouth": 8,
+   "ms": 0.5,
+   "blush": 0.12
+  },
+  "bg": [
+   "#FFEADD",
+   "#FACDB6"
+  ]
+ },
+ {
+  "n": 6,
+  "id": "sad",
+  "zh": "难过",
+  "face": {
+   "eye": 2,
+   "brow": "sad",
+   "dy": 10,
+   "mouth": 3
+  },
+  "bg": [
+   "#DFE4EC",
+   "#BCC7D8"
+  ]
+ },
+ {
+  "n": 7,
+  "id": "sleepy",
+  "zh": "困",
+  "face": {
+   "eye": 3,
+   "brow": "own",
+   "mouth": 1,
+   "ms": 0.7
+  },
+  "bg": [
+   "#E3DFF4",
+   "#C8C1E6"
+  ],
+  "sym": "zzz"
+ },
+ {
+  "n": 8,
+  "id": "angry",
+  "zh": "生气",
+  "face": {
+   "eye": 5,
+   "brow": "own",
+   "mouth": 9
+  },
+  "bg": [
+   "#FADAD6",
+   "#F1B3AC"
+  ],
+  "sym": "spark"
+ },
+ {
+  "n": 9,
+  "id": "gentle",
+  "zh": "温柔地笑",
+  "face": {
+   "eye": 3,
+   "mouth": 2,
+   "blush": 0.15
+  },
+  "bg": [
+   "#FFEADD",
+   "#FACDB6"
+  ]
+ },
+ {
+  "n": 10,
+  "id": "wink",
+  "zh": "眨单眼",
+  "face": {
+   "eye": 10,
+   "brow": "own",
+   "mouth": 2,
+   "rot": 5,
+   "ms": 0.85
+  },
+  "bg": [
+   "#DDEBFB",
+   "#B4D0F2"
+  ]
+ },
+ {
+  "n": 11,
+  "id": "surprised",
+  "zh": "惊讶",
+  "face": {
+   "eye": 4,
+   "dy": -6,
+   "mouth": 4
+  },
+  "bg": [
+   "#FBF1D3",
+   "#F3DFA6"
+  ],
+  "sym": "bang"
+ },
+ {
+  "n": 12,
+  "id": "startled",
+  "zh": "吓一跳",
+  "face": {
+   "eye": 4,
+   "tiny": 13,
+   "dy": -4,
+   "mouth": 4
+  },
+  "bg": [
+   "#DFE4EC",
+   "#BCC7D8"
+  ],
+  "sym": "shock"
+ },
+ {
+  "n": 13,
+  "id": "smug",
+  "zh": "得意",
+  "face": {
+   "eye": 6,
+   "brow": "own",
+   "mouth": 2,
+   "rot": -8
+  },
+  "bg": [
+   "#DDEBFB",
+   "#B4D0F2"
+  ]
+ },
+ {
+  "n": 14,
+  "id": "serious",
+  "zh": "认真",
+  "face": {
+   "eye": 11,
+   "brow": "own",
+   "mouth": 1
+  },
+  "bg": [
+   "#DFE4EC",
+   "#BCC7D8"
+  ]
+ },
+ {
+  "n": 15,
+  "id": "speechless",
+  "zh": "无语",
+  "face": {
+   "eye": 2,
+   "dy": 9,
+   "mouth": 3,
+   "ms": 0.85
+  },
+  "bg": [
+   "#DFE4EC",
+   "#BCC7D8"
+  ],
+  "sym": "sweat"
+ },
+ {
+  "n": 16,
+  "id": "hmph",
+  "zh": "哼",
+  "face": {
+   "eye": 7,
+   "brow": "own",
+   "mouth": 9,
+   "blush": 0.35
+  },
+  "bg": [
+   "#FADAD6",
+   "#F1B3AC"
+  ]
+ },
+ {
+  "n": 17,
+  "id": "shy",
+  "zh": "害羞",
+  "face": {
+   "eye": 1,
+   "gaze": [
+    [
+     7,
+     2
+    ],
+    [
+     10,
+     2
+    ]
+   ],
+   "brow": "sad",
+   "dy": 6,
+   "mouth": 3,
+   "blush": 0.55
+  },
+  "bg": [
+   "#FFEADD",
+   "#FACDB6"
+  ]
+ },
+ {
+  "n": 18,
+  "id": "pout",
+  "zh": "委屈",
+  "face": {
+   "eye": 1,
+   "brow": "sad",
+   "dy": 6,
+   "mouth": 9,
+   "blush": 0.2,
+   "tears": [
+    "drop",
+    [
+     [
+      30,
+      101
+     ],
+     [
+      226,
+      101
+     ]
+    ]
+   ]
+  },
+  "bg": [
+   "#DFE4EC",
+   "#BCC7D8"
+  ]
+ },
+ {
+  "n": 19,
+  "id": "cry",
+  "zh": "掉眼泪",
+  "face": {
+   "eye": 2,
+   "brow": "sad",
+   "dy": 10,
+   "mouth": 9,
+   "blush": 0.25,
+   "tears": [
+    "stream",
+    [
+     [
+      60,
+      101
+     ],
+     [
+      196,
+      101
+     ]
+    ]
+   ]
+  },
+  "bg": [
+   "#DFE4EC",
+   "#BCC7D8"
+  ]
+ },
+ {
+  "n": 20,
+  "id": "effort",
+  "zh": "咬牙用力",
+  "face": {
+   "eye": 11,
+   "brow": "own",
+   "mouth": 7
+  },
+  "bg": [
+   "#FADAD6",
+   "#F1B3AC"
+  ],
+  "sym": "spark"
+ },
+ {
+  "n": 21,
+  "id": "puzzled",
+  "zh": "疑惑",
+  "face": {
+   "eye": 1,
+   "brow": "quirk",
+   "mouth": 3,
+   "ms": 0.8
+  },
+  "bg": [
+   "#E3DFF4",
+   "#C8C1E6"
+  ],
+  "sym": "question"
+ },
+ {
+  "n": 22,
+  "id": "yawn",
+  "zh": "打哈欠",
+  "face": {
+   "eye": 3,
+   "dy": 2,
+   "mouth": 6,
+   "ms": 0.85
+  },
+  "bg": [
+   "#E3DFF4",
+   "#C8C1E6"
+  ]
+ },
+ {
+  "n": 23,
+  "id": "love",
+  "zh": "喜欢",
+  "face": {
+   "eye": 1,
+   "brow": "sad",
+   "dy": 5,
+   "mouth": 2,
+   "blush": 0.4
+  },
+  "bg": [
+   "#FFEADD",
+   "#FACDB6"
+  ],
+  "sym": "heart"
+ },
+ {
+  "n": 24,
+  "id": "railgun",
+  "zh": "放电",
+  "face": {
+   "eye": 11,
+   "brow": "own",
+   "mouth": 2,
+   "rot": -7
+  },
+  "bg": [
+   "#CFE7FB",
+   "#9BCBF1"
+  ],
+  "sym": "spark"
+ }
+]
