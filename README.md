@@ -23,6 +23,20 @@
 
 <sub>Want to see how the hardware connects and how the software is split up? → [📖 Guide](docs/README.md). The overall design is inspired by the open-source project Xiaozhi AI (xiaozhi-esp32); all the code is my own.</sub>
 
+<a id="face"></a>
+
+## 🎭 Who lives on the screen
+
+<div align="center">
+
+| <img src="assets/characters/misaka/anim/01-idle.gif" alt="Idle" width="110"> | <img src="assets/characters/misaka/anim/02-listen.gif" alt="Listening" width="110"> | <img src="assets/characters/misaka/anim/03-think.gif" alt="Thinking" width="110"> | <img src="assets/characters/misaka/anim/04-talk.gif" alt="Talking" width="110"> | <img src="assets/characters/misaka/anim/05-happy.gif" alt="Happy" width="110"> | <img src="assets/characters/misaka/anim/24-railgun.gif" alt="Railgun" width="110"> |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| Idle | Listening | Thinking | Talking | Happy | Railgun |
+
+<sub>She listens while you talk, thinks it over, then answers, and her mood shows on her face. All 24 expressions are in [🎭 On-screen character](assets/characters/README.md); getting her onto the car is [Level 2](plan/2-face.md) work.</sub>
+
+</div>
+
 <a id="now"></a>
 
 ## 🚦 Where it's at
