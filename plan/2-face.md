@@ -16,6 +16,12 @@
 
 <sub>No need to touch the screen wiring; it stays [as wired for the Parts Check](../hardware/wiring/README.md).</sub>
 
+<p align="center">
+<a href="../assets/characters/README.md"><img src="../assets/characters/misaka/anim/05-happy.gif" alt="Happy" width="96"><img src="../assets/characters/misaka/anim/06-sad.gif" alt="Sad" width="96"><img src="../assets/characters/misaka/anim/03-think.gif" alt="Thinking" width="96"><img src="../assets/characters/misaka/anim/07-sleepy.gif" alt="Sleepy" width="96"></a>
+</p>
+
+<p align="center"><sub>Happy · Sad · Thinking · Sleepy ｜ The character is already drawn: stills and animations of all 24 expressions are in <a href="../assets/characters/README.md">🎭 On-screen character</a></sub></p>
+
 ## ✅ Checklist
 
 **① Get the screen to light up**

@@ -16,6 +16,12 @@
 
 <sub>屏幕的线不用动，还是[验货时的接法](../hardware/wiring/README.zh.md)。</sub>
 
+<p align="center">
+<a href="../assets/characters/README.zh.md"><img src="../assets/characters/misaka/anim/05-happy.gif" alt="开心" width="96"><img src="../assets/characters/misaka/anim/06-sad.gif" alt="难过" width="96"><img src="../assets/characters/misaka/anim/03-think.gif" alt="思考" width="96"><img src="../assets/characters/misaka/anim/07-sleepy.gif" alt="困" width="96"></a>
+</p>
+
+<p align="center"><sub>开心 · 难过 · 思考 · 困 ｜ 要显示的角色已经画好，24 个表情的静态图和动图都在 <a href="../assets/characters/README.zh.md">🎭 屏幕上的角色</a></sub></p>
+
 ## ✅ 清单
 
 **① 让屏幕亮**
