@@ -1,4 +1,4 @@
-<!-- WinterProject — Home page: meet the AI pet car -->
+<!-- AI-Pet-Car — Home page: meet the AI pet car -->
 
 <p align="right"><a href="README.md"><img src="assets/deco/lang-zh.svg" alt="中文 · Switch to English" height="38"></a></p>
 
@@ -75,5 +75,5 @@
 <img src="assets/deco/footer.svg" alt="明天接着开" width="100%">
 
 <div align="center">
-<sub>插图都是为这个项目用代码画的，脚本在 <a href="assets/src/README.zh.md">assets/src</a>。</sub>
+<sub>插图都是为这个项目用代码画的，脚本在 <a href="assets/src/README.zh.md">assets/src</a>。屏幕上的角色是非商用的同人渲染：<a href="assets/characters/misaka/README.zh.md#credits">来源和授权</a>。</sub>
 </div>

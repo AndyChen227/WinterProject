@@ -1,4 +1,4 @@
-<!-- WinterProject — Home page: meet the AI pet car -->
+<!-- AI-Pet-Car — Home page: meet the AI pet car -->
 
 <p align="right"><a href="README.zh.md"><img src="assets/deco/lang-en.svg" alt="English · 切换到中文" height="38"></a></p>
 
@@ -75,5 +75,5 @@
 <img src="assets/deco/footer.en.svg" alt="Back at it tomorrow" width="100%">
 
 <div align="center">
-<sub>All illustrations were drawn in code for this project; the scripts are in <a href="assets/src/README.md">assets/src</a>.</sub>
+<sub>All illustrations were drawn in code for this project; the scripts are in <a href="assets/src/README.md">assets/src</a>. The character on the screen is a non-commercial fan render: <a href="assets/characters/misaka/README.md#credits">source and rights</a>.</sub>
 </div>
